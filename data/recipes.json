@@ -3148,7 +3148,7 @@
           "usedCost": 9.93
         },
         {
-          "item": "Turkey bacon",
+          "item": "Center-cut pork bacon",
           "quantity": "56",
           "unit": "slices",
           "category": "Protein",
@@ -3210,7 +3210,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Turkey bacon",
+          "item": "Center-cut pork bacon",
           "category": "Protein",
           "buyQuantity": "56",
           "unit": "slices",
@@ -3267,7 +3267,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "tags": [
+        "chicken",
+        "pork",
+        "wrap"
+      ]
     },
     {
       "id": "crispy-chicken-tender-rice-bowls",
