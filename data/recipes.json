@@ -2353,7 +2353,7 @@
     },
     {
       "id": "breakfast-fried-rice",
-      "name": "Breakfast Fried Rice with Eggs & Turkey Sausage",
+      "name": "Breakfast Fried Rice with Eggs & Pork Sausage",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
       "photo": "images/fuelr-breakfast.svg",
@@ -2363,10 +2363,10 @@
       "checkoutTotal": 84.37,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 650,
-        "protein": 44,
+        "calories": 670,
+        "protein": 43,
         "carbs": 78,
-        "fat": 18
+        "fat": 20
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
@@ -2388,7 +2388,7 @@
           "usedCost": 21.7
         },
         {
-          "item": "Turkey sausage",
+          "item": "Lean pork breakfast sausage",
           "quantity": "4.375",
           "unit": "lb",
           "category": "Protein",
@@ -2450,7 +2450,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Turkey sausage",
+          "item": "Lean pork breakfast sausage",
           "category": "Protein",
           "buyQuantity": "4.375",
           "unit": "lb",
@@ -2507,7 +2507,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "tags": [
+        "pork",
+        "breakfast",
+        "rice"
+      ]
     },
     {
       "id": "cinnamon-french-toast-protein-bake",
@@ -10107,8 +10112,8 @@
       "mealType": "main"
     },
     {
-      "id": "turkey-sausage-peppers-penne",
-      "name": "Turkey Sausage Peppers & Penne",
+      "id": "pork-sausage-peppers-penne",
+      "name": "Italian Pork Sausage Peppers & Penne",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "cuisine": "italian",
@@ -10116,7 +10121,8 @@
         "italian",
         "budget",
         "sausage",
-        "pasta"
+        "pasta",
+        "pork"
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
@@ -10127,16 +10133,16 @@
       "checkoutTotal": 36.19,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
-        "calories": 710,
-        "protein": 43,
-        "carbs": 85,
-        "fat": 21
+        "calories": 760,
+        "protein": 42,
+        "carbs": 84,
+        "fat": 26
       },
       "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
       "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
       "ingredients": [
         {
-          "item": "Turkey Italian sausage",
+          "item": "Lean Italian pork sausage",
           "quantity": "4.5",
           "unit": "lb",
           "category": "Protein",
@@ -10186,7 +10192,7 @@
       ],
       "shopping": [
         {
-          "item": "Turkey Italian sausage",
+          "item": "Lean Italian pork sausage",
           "category": "Protein",
           "buyQuantity": "4.5",
           "unit": "lb",
