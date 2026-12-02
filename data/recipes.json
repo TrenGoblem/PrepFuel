@@ -795,7 +795,7 @@
     },
     {
       "id": "turkey-egg-breakfast-burritos",
-      "name": "Turkey Egg Breakfast Burritos",
+      "name": "Ground Beef Egg Breakfast Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
       "photo": "images/fuelr-breakfast.svg",
@@ -805,16 +805,16 @@
       "checkoutTotal": 84.37,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 650,
-        "protein": 50,
-        "carbs": 69,
-        "fat": 20
+        "calories": 680,
+        "protein": 51,
+        "carbs": 68,
+        "fat": 23
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
       "ingredients": [
         {
-          "item": "Lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "5.25",
           "unit": "lb",
           "category": "Protein",
@@ -864,7 +864,7 @@
       ],
       "shopping": [
         {
-          "item": "Lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "5.25",
           "unit": "lb",
@@ -931,7 +931,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "tags": [
+        "beef",
+        "breakfast",
+        "burrito"
+      ]
     },
     {
       "id": "chicken-sausage-egg-potato-bowls",
@@ -2073,7 +2078,7 @@
     },
     {
       "id": "turkey-bacon-egg-bagels",
-      "name": "Turkey Bacon Egg Bagels",
+      "name": "Bacon Egg & Cheese Bagels",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
       "photo": "images/fuelr-breakfast.svg",
@@ -2083,10 +2088,10 @@
       "checkoutTotal": 84.36,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 640,
-        "protein": 45,
-        "carbs": 70,
-        "fat": 20
+        "calories": 660,
+        "protein": 42,
+        "carbs": 69,
+        "fat": 23
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
@@ -2100,7 +2105,7 @@
           "usedCost": 10.56
         },
         {
-          "item": "Turkey bacon",
+          "item": "Center-cut pork bacon",
           "quantity": "56",
           "unit": "slices",
           "category": "Protein",
@@ -2152,7 +2157,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Turkey bacon",
+          "item": "Center-cut pork bacon",
           "category": "Protein",
           "buyQuantity": "56",
           "unit": "slices",
@@ -2209,11 +2214,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "tags": [
+        "pork",
+        "breakfast",
+        "bagel"
+      ]
     },
     {
       "id": "sweet-potato-egg-scramble-bowls",
-      "name": "Sweet Potato Egg Scramble Bowls",
+      "name": "Chicken Sweet Potato Egg Scramble Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
       "photo": "images/fuelr-breakfast.svg",
@@ -2240,7 +2250,7 @@
           "usedCost": 22.11
         },
         {
-          "item": "Lean ground turkey",
+          "item": "Lean ground chicken",
           "quantity": "4.375",
           "unit": "lb",
           "category": "Protein",
@@ -2292,7 +2302,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Lean ground turkey",
+          "item": "Lean ground chicken",
           "category": "Protein",
           "buyQuantity": "4.375",
           "unit": "lb",
@@ -2349,7 +2359,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "tags": [
+        "chicken",
+        "breakfast",
+        "sweet potato"
+      ]
     },
     {
       "id": "breakfast-fried-rice",
@@ -3712,7 +3727,7 @@
     },
     {
       "id": "turkey-taco-burrito-bowls",
-      "name": "Turkey Taco Burrito Bowls",
+      "name": "Ground Beef Taco Burrito Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
       "photo": "images/fuelr-lunch.svg",
@@ -3722,16 +3737,16 @@
       "checkoutTotal": 84.36,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 740,
-        "protein": 57,
-        "carbs": 92,
-        "fat": 16
+        "calories": 770,
+        "protein": 56,
+        "carbs": 91,
+        "fat": 20
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "6.125",
           "unit": "lb",
           "category": "Protein",
@@ -3789,7 +3804,7 @@
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "6.125",
           "unit": "lb",
@@ -3866,7 +3881,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "tags": [
+        "beef",
+        "rice",
+        "burrito bowl"
+      ]
     },
     {
       "id": "buffalo-chicken-burritos",
@@ -4660,7 +4680,7 @@
     },
     {
       "id": "turkey-pesto-mozzarella-sandwiches",
-      "name": "Turkey Pesto Mozzarella Sandwiches",
+      "name": "Chicken Pesto Mozzarella Sandwiches",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
       "photo": "images/fuelr-lunch.svg",
@@ -4670,10 +4690,10 @@
       "checkoutTotal": 84.38,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 680,
-        "protein": 52,
+        "calories": 700,
+        "protein": 57,
         "carbs": 67,
-        "fat": 22
+        "fat": 21
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
@@ -4687,7 +4707,7 @@
           "usedCost": 12.34
         },
         {
-          "item": "Sliced turkey breast",
+          "item": "Sliced grilled chicken breast",
           "quantity": "7",
           "unit": "lb",
           "category": "Protein",
@@ -4747,7 +4767,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Sliced turkey breast",
+          "item": "Sliced grilled chicken breast",
           "category": "Protein",
           "buyQuantity": "7",
           "unit": "lb",
@@ -4814,7 +4834,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "tags": [
+        "chicken",
+        "sandwich",
+        "italian"
+      ]
     },
     {
       "id": "philly-cheesesteak-rice-bowls",
@@ -6470,7 +6495,7 @@
     },
     {
       "id": "turkey-meatballs-marinara-pasta-zucchini",
-      "name": "Turkey Meatballs Marinara Pasta & Zucchini",
+      "name": "Beef Meatballs Marinara Pasta & Zucchini",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "images/fuelr-dinner.svg",
@@ -6480,16 +6505,16 @@
       "checkoutTotal": 84.36,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 780,
-        "protein": 59,
-        "carbs": 91,
-        "fat": 20
+        "calories": 800,
+        "protein": 58,
+        "carbs": 90,
+        "fat": 23
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "6.125",
           "unit": "lb",
           "category": "Protein",
@@ -6547,7 +6572,7 @@
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "6.125",
           "unit": "lb",
@@ -6627,7 +6652,9 @@
       "mealType": "main",
       "cuisine": "italian",
       "tags": [
-        "italian"
+        "beef",
+        "italian",
+        "pasta"
       ]
     },
     {
@@ -7544,7 +7571,7 @@
     },
     {
       "id": "turkey-chili-rice-bowls",
-      "name": "Turkey Chili Rice Bowls",
+      "name": "Ground Beef Chili Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "images/fuelr-dinner.svg",
@@ -7554,16 +7581,16 @@
       "checkoutTotal": 84.35,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 760,
-        "protein": 57,
-        "carbs": 99,
-        "fat": 15
+        "calories": 790,
+        "protein": 56,
+        "carbs": 98,
+        "fat": 20
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "6.125",
           "unit": "lb",
           "category": "Protein",
@@ -7629,7 +7656,7 @@
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "6.125",
           "unit": "lb",
@@ -7716,7 +7743,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "tags": [
+        "beef",
+        "rice",
+        "chili"
+      ]
     },
     {
       "id": "beef-bulgogi-rice-bowl",
@@ -8270,7 +8302,7 @@
     },
     {
       "id": "turkey-burger-potato-bowls-broccoli",
-      "name": "Turkey Burger Potato Bowls & Broccoli",
+      "name": "Beef Burger Potato Bowls & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "images/fuelr-dinner.svg",
@@ -8280,16 +8312,16 @@
       "checkoutTotal": 84.37,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
-        "calories": 740,
-        "protein": 57,
-        "carbs": 74,
-        "fat": 22
+        "calories": 770,
+        "protein": 56,
+        "carbs": 73,
+        "fat": 25
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
       "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "6.125",
           "unit": "lb",
           "category": "Protein",
@@ -8347,7 +8379,7 @@
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "6.125",
           "unit": "lb",
@@ -8424,7 +8456,12 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "tags": [
+        "beef",
+        "potatoes",
+        "burger bowl"
+      ]
     },
     {
       "id": "chicken-curry-rice-peas-carrots",
@@ -9535,40 +9572,40 @@
     },
     {
       "id": "turkey-baked-ziti-bulk",
-      "name": "Turkey Baked Ziti",
+      "name": "Ground Beef Baked Ziti",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "cuisine": "italian",
       "tags": [
         "italian",
         "budget",
-        "pasta",
-        "turkey"
+        "beef",
+        "pasta"
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
       "photo": "images/fuelr-italian.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.45,
-      "checkoutTotal": 37.73,
+      "costPerMeal": 2.75,
+      "checkoutTotal": 42.34,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
-        "calories": 740,
-        "protein": 50,
-        "carbs": 91,
-        "fat": 17
+        "calories": 770,
+        "protein": 49,
+        "carbs": 90,
+        "fat": 22
       },
       "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
       "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "quantity": "4.375",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 13.58
+          "usedCost": 15.24
         },
         {
           "item": "Dry ziti",
@@ -9576,7 +9613,7 @@
           "unit": "lb",
           "category": "Grains",
           "note": "",
-          "usedCost": 6.79
+          "usedCost": 7.62
         },
         {
           "item": "Marinara sauce",
@@ -9584,7 +9621,7 @@
           "unit": "oz",
           "category": "Sauces",
           "note": "",
-          "usedCost": 4.08
+          "usedCost": 4.58
         },
         {
           "item": "Part-skim mozzarella",
@@ -9592,7 +9629,7 @@
           "unit": "oz",
           "category": "Dairy",
           "note": "",
-          "usedCost": 4.41
+          "usedCost": 4.95
         },
         {
           "item": "Low-fat ricotta",
@@ -9600,7 +9637,7 @@
           "unit": "oz",
           "category": "Dairy",
           "note": "",
-          "usedCost": 3.4
+          "usedCost": 3.82
         },
         {
           "item": "Spinach",
@@ -9608,18 +9645,18 @@
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.04
+          "usedCost": 2.29
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "93% lean ground beef",
           "category": "Protein",
           "buyQuantity": "4.375",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 14.94,
+          "checkoutCost": 16.77,
           "priceStatus": "estimated"
         },
         {
@@ -9629,7 +9666,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.47,
+          "checkoutCost": 8.38,
           "priceStatus": "estimated"
         },
         {
@@ -9639,7 +9676,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 4.49,
+          "checkoutCost": 5.04,
           "priceStatus": "estimated"
         },
         {
@@ -9649,7 +9686,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 4.85,
+          "checkoutCost": 5.44,
           "priceStatus": "estimated"
         },
         {
@@ -9659,7 +9696,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.74,
+          "checkoutCost": 4.2,
           "priceStatus": "estimated"
         },
         {
@@ -9669,7 +9706,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.24,
+          "checkoutCost": 2.51,
           "priceStatus": "estimated"
         }
       ],
@@ -11549,13 +11586,13 @@
     },
     {
       "id": "budget-turkey-rice-peas",
-      "name": "Turkey Rice & Peas Pot",
+      "name": "Chicken Rice & Peas Pot",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
       "cuisine": null,
       "tags": [
         "budget",
-        "turkey",
+        "chicken",
         "rice"
       ],
       "budgetTier": "bulk",
@@ -11563,25 +11600,25 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.1,
-      "checkoutTotal": 32.34,
+      "costPerMeal": 1.95,
+      "checkoutTotal": 30.03,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
-        "calories": 650,
-        "protein": 47,
+        "calories": 640,
+        "protein": 48,
         "carbs": 84,
-        "fat": 12
+        "fat": 10
       },
       "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
       "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
       "ingredients": [
         {
-          "item": "93% lean ground turkey",
+          "item": "Lean ground chicken",
           "quantity": "4.375",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 14.34
+          "usedCost": 13.32
         },
         {
           "item": "Dry rice",
@@ -11589,7 +11626,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 7.18
+          "usedCost": 6.67
         },
         {
           "item": "Frozen peas",
@@ -11597,7 +11634,7 @@
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 3.23
+          "usedCost": 3
         },
         {
           "item": "Carrots",
@@ -11605,7 +11642,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.51
+          "usedCost": 2.33
         },
         {
           "item": "Low-sodium chicken broth",
@@ -11613,18 +11650,18 @@
           "unit": "cups",
           "category": "Pantry",
           "note": "",
-          "usedCost": 2.15
+          "usedCost": 2
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground turkey",
+          "item": "Lean ground chicken",
           "category": "Protein",
           "buyQuantity": "4.375",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 15.77,
+          "checkoutCost": 14.64,
           "priceStatus": "estimated"
         },
         {
@@ -11634,7 +11671,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.9,
+          "checkoutCost": 7.34,
           "priceStatus": "estimated"
         },
         {
@@ -11644,7 +11681,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.55,
+          "checkoutCost": 3.3,
           "priceStatus": "estimated"
         },
         {
@@ -11654,7 +11691,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.76,
+          "checkoutCost": 2.56,
           "priceStatus": "estimated"
         },
         {
@@ -11664,7 +11701,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.36,
+          "checkoutCost": 2.19,
           "priceStatus": "estimated"
         }
       ],
