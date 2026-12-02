@@ -1261,3 +1261,42 @@ body[data-appearance="dark"] .cookbook-quick-filters button b{
   .detail-favorite{min-height:32px;padding:0 9px;font-size:7.5px}
   .cookbook-quick-filters button{min-height:32px;padding:0 9px;font-size:8px}
 }
+
+
+/* FUELR SEMESTER SAVER */
+.semester-saver-card{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:16px;
+  align-items:center;
+  margin:12px 0;
+  padding:16px;
+  border:1px solid color-mix(in srgb,var(--school-primary) 24%,#e2e6ec);
+  border-radius:20px;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--school-primary) 7%,white),#fff 62%);
+  box-shadow:0 12px 28px rgba(43,51,62,.05);
+}
+.semester-saver-card span{display:block;font-size:8px;font-weight:950;letter-spacing:.12em;color:var(--school-primary)}
+.semester-saver-card h3{margin:4px 0 4px;font-size:16px;color:#2b3440}
+.semester-saver-card p{margin:0;max-width:610px;font-size:9.5px;line-height:1.45;color:#8e98a3}
+.semester-saver-card button{
+  min-height:42px;
+  padding:0 14px;
+  border:0;
+  border-radius:13px;
+  background:var(--school-secondary);
+  color:var(--school-accent);
+  font-size:9px;
+  font-weight:950;
+  cursor:pointer;
+}
+body[data-appearance="dark"] .semester-saver-card{
+  background:linear-gradient(135deg,color-mix(in srgb,var(--school-primary) 13%,#171d24),#171d24 62%);
+  border-color:#303945;
+}
+body[data-appearance="dark"] .semester-saver-card h3{color:#eef2f6}
+body[data-appearance="dark"] .semester-saver-card p{color:#9aa6b2}
+@media(max-width:560px){
+  .semester-saver-card{grid-template-columns:1fr}
+  .semester-saver-card button{width:100%}
+}
