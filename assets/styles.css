@@ -1300,3 +1300,37 @@ body[data-appearance="dark"] .semester-saver-card p{color:#9aa6b2}
   .semester-saver-card{grid-template-columns:1fr}
   .semester-saver-card button{width:100%}
 }
+
+
+/* FUELR CREATOR RECIPE ATTRIBUTION */
+.creator-source{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin:10px 0 12px;
+  padding:11px 12px;
+  border:1px solid color-mix(in srgb,var(--school-primary) 25%,#dfe4ea);
+  border-radius:14px;
+  background:color-mix(in srgb,var(--school-primary) 5%,#fff);
+}
+.creator-source>div{min-width:0}
+.creator-source span{display:block;font-size:7px;font-weight:950;letter-spacing:.12em;color:var(--school-primary)}
+.creator-source strong{display:block;margin:2px 0;font-size:10px;color:#303944}
+.creator-source small{display:block;font-size:7.5px;line-height:1.35;color:#8b96a1}
+.creator-source a{
+  flex:0 0 auto;
+  padding:8px 10px;
+  border-radius:10px;
+  background:var(--school-secondary);
+  color:var(--school-accent);
+  text-decoration:none;
+  font-size:7.5px;
+  font-weight:950;
+}
+body[data-appearance="dark"] .creator-source{
+  background:color-mix(in srgb,var(--school-primary) 10%,#171d24);
+  border-color:#303a45;
+}
+body[data-appearance="dark"] .creator-source strong{color:#eef2f6}
+body[data-appearance="dark"] .creator-source small{color:#9aa6b2}
