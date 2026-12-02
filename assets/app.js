@@ -88,7 +88,10 @@ const mealsPerDay = () => weeklyMealTarget()/7;
 const remainingMeals = () => Math.max(0, weeklyMealTarget()-plannedMeals());
 const recipeBudgetFactor = r => {
   const base=Number(r?.costPerMeal);
-  return Number.isFinite(base) && base>0 ? mealTarget()/base : 1;
+  if(!Number.isFinite(base) || base<=0) return 1;
+  const ratio=mealTarget()/base;
+  const maxUp=Number(r?.maxUpScale)||1.6;
+  return ratio>1 ? Math.min(ratio,maxUp) : ratio;
 };
 const recipeBatchFactor = (r,count) => (Number(count)/Number(r?.servings||14))*recipeBudgetFactor(r);
 const macroFor = (r,key) => {
@@ -1057,6 +1060,7 @@ function compactCookbookCard(r){
       '<div class="compact-recipe-meta">'+
         (protein?'<span><b>'+esc(protein)+'g</b> P</span>':'')+
         (calories?'<span><b>'+esc(calories)+'</b> cal</span>':'')+
+        (r.budgetTier==='bulk'?'<span class="value-cost"><b>'+money(r.costPerMeal)+'</b> base</span>':'')+
       '</div>'+
       '<div class="compact-recipe-footer">'+
         '<div class="compact-plan-buttons">'+planButtons+'</div>'+
@@ -1649,7 +1653,7 @@ function renderRecipeDetail(r){
           <div class="compare-arrow">→</div>
           <div><span>FUELR</span><strong>${count} meals</strong><small>${esc(r.portion||'optimized portion')}</small></div>
         </div>`:''}
-        <div class="detail-price">${money(mealTarget())} <small>/ meal target · ${esc(r.priceStatus||'estimated')}</small></div>
+        <div class="detail-price">${money(mealTarget())} <small>/ meal target · ${r.budgetTier==='bulk'?'base recipe estimate '+money(r.costPerMeal)+' / meal · ':''}${esc(r.priceStatus||'estimated')}</small></div>
         <div class="macro-grid clean-macros">
           <div class="macro"><strong>${esc(macroFor(r,'calories') ?? '—')}</strong><small>Calories</small></div>
           <div class="macro"><strong>${esc(macroFor(r,'protein') ?? '—')}${macroFor(r,'protein')?'g':''}</strong><small>Protein</small></div>
