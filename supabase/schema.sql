@@ -391,3 +391,25 @@ alter table public.recipes
 -- The production project also seeds the expanded campus theme catalog from
 -- assets/schools.js. School colors are used as visual theme data; official
 -- university/athletics logos are intentionally not bundled without licensing.
+
+
+-- Recipe favorites
+create table if not exists public.recipe_favorites (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  recipe_key text not null,
+  created_at timestamptz not null default now(),
+  unique(user_id, recipe_key)
+);
+
+alter table public.recipe_favorites enable row level security;
+
+drop policy if exists "users manage own recipe favorites" on public.recipe_favorites;
+create policy "users manage own recipe favorites"
+on public.recipe_favorites
+for all
+using (user_id = (select auth.uid()))
+with check (user_id = (select auth.uid()));
+
+create index if not exists idx_recipe_favorites_user_id
+on public.recipe_favorites(user_id);
