@@ -1878,10 +1878,15 @@ function renderBudget(){
         <article><span>Your week</span><strong>${money(weekly)}</strong><small>${weeklyMeals} prepared meals</small></article>
       </div>
     </section>
+    <section class="semester-saver-card">
+      <div><span>BUDGET MODE</span><h3>$500 semester example</h3><p>A 16-week semester at $500 is about $31.25/week. At 14 prepared meals/week, that is about $2.23 per meal — exactly what the Budget Bulk cookbook is built to support.</p></div>
+      <button data-budget-preset="semester-saver">Use $500 / semester</button>
+    </section>
     <section class="section"><div class="card budget-breakdown"><div class="card-body">
       <div class="budget-row"><div class="name">Weekly target</div><div class="amount">${weeklyMeals} meals</div><small>${weeklyMealDescription(weeklyMeals)}. Valid batch combinations: ${planExamples(weeklyMeals)}.</small></div>
       <div class="budget-row"><div class="name">Dynamic recipe target</div><div class="amount">${money(target)}/meal</div><small>Fuelr adjusts optimized recipe quantities when the user's weekly meal count changes.</small></div>
-      <div class="budget-row"><div class="name">Optimization rule</div><div class="amount">scale to cap</div><small>If a source meal costs less, Fuelr increases useful ingredient quantities toward the cap. If it costs more, it scales back while protecting useful food and nutrition.</small></div>
+      <div class="budget-row"><div class="name">Budget Bulk range</div><div class="amount">$1.85–$2.95</div><small>Base used-cost estimates for the new value-focused recipes before any personal scaling.</small></div>
+      <div class="budget-row"><div class="name">Optimization rule</div><div class="amount">smart scale</div><small>Fuelr scales recipes down when needed and caps upward scaling on very cheap recipes so portions get bigger without becoming unrealistic.</small></div>
     </div></div></section>`;
 }
 
@@ -2032,6 +2037,16 @@ function bindDynamic(){
   }));
   app.querySelectorAll('[data-prep-style]').forEach(el=>el.addEventListener('click',()=>{state.profile.prepStyle=el.dataset.prepStyle;saveProfile();if(state.onboardingComplete)persistProfileToCloud();render();}));
   app.querySelectorAll('[data-weekly-meals]').forEach(el=>el.addEventListener('click',()=>setWeeklyMealsTarget(Number(el.dataset.weeklyMeals))));
+  app.querySelectorAll('[data-budget-preset]').forEach(el=>el.addEventListener('click',()=>{
+    if(el.dataset.budgetPreset==='semester-saver'){
+      state.settings.schoolYearBudget=1000;
+      state.settings.academicWeeks=32;
+      saveSettings();
+      persistProfileToCloud();
+      showToast('Budget set to $500 per 16-week semester');
+      render();
+    }
+  }));
   app.querySelectorAll('[data-goal]').forEach(el=>el.addEventListener('click',()=>{state.profile.goal=el.dataset.goal;saveProfile();render();}));
   const refreshOnboardBudget=()=>{
     const budget=Number(document.getElementById('obBudget')?.value)||state.settings.schoolYearBudget;
