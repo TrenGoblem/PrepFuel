@@ -30,7 +30,7 @@
       "name": "High-Protein Greek Yogurt Crunch Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/15801885/pexels-photo-15801885.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Greek yogurt, berries, granola and peanut butter",
       "costPerMeal": 5.58,
@@ -145,14 +145,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "blueberry-protein-overnight-oats",
       "name": "Blueberry Protein Overnight Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/27850091/pexels-photo-27850091.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Creamy overnight oats with blueberries",
       "costPerMeal": 5.58,
@@ -285,14 +287,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chocolate-pb-overnight-oats",
       "name": "Chocolate Peanut Butter Overnight Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/36518834/pexels-photo-36518834.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chocolate oats with banana and peanut butter",
       "costPerMeal": 5.58,
@@ -425,14 +429,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "banana-protein-pancakes",
       "name": "Banana Protein Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/31556296/pexels-photo-31556296.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Protein pancakes with banana and yogurt",
       "costPerMeal": 5.58,
@@ -547,14 +553,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chocolate-chip-protein-pancakes",
       "name": "Chocolate Chip Protein Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/5419280/pexels-photo-5419280.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Protein pancakes with mini chocolate chips",
       "costPerMeal": 5.58,
@@ -669,14 +677,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "berry-cottage-cheese-pancakes",
       "name": "Berry Cottage Cheese Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/11881477/pexels-photo-11881477.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Cottage-cheese pancakes with berries",
       "costPerMeal": 5.58,
@@ -791,14 +801,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-egg-breakfast-burritos",
       "name": "Ground Beef Egg Breakfast Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/5848084/pexels-photo-5848084.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Egg, turkey, potato and cheese burrito",
       "costPerMeal": 5.58,
@@ -936,14 +948,16 @@
         "beef",
         "breakfast",
         "burrito"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-sausage-egg-potato-bowls",
       "name": "Chicken Sausage Egg Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Eggs, chicken sausage, potatoes and peppers",
       "costPerMeal": 5.58,
@@ -1076,14 +1090,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "spinach-feta-egg-white-wraps",
       "name": "Spinach Feta Egg White Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Egg whites, spinach and feta wrap",
       "costPerMeal": 5.58,
@@ -1216,14 +1232,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "steak-egg-breakfast-hash",
       "name": "Steak & Egg Breakfast Hash",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean steak, eggs, potatoes and peppers",
       "costPerMeal": 5.58,
@@ -1356,14 +1374,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "southwest-egg-black-bean-bowls",
       "name": "Southwest Egg & Black Bean Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Eggs, black beans, potatoes, corn and salsa",
       "costPerMeal": 5.58,
@@ -1514,14 +1534,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "apple-cinnamon-protein-oats",
       "name": "Apple Cinnamon Protein Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/27850091/pexels-photo-27850091.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Protein oats with apples and cinnamon",
       "costPerMeal": 5.58,
@@ -1654,14 +1676,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "strawberry-cheesecake-yogurt-oats",
       "name": "Strawberry Cheesecake Yogurt Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/8805122/pexels-photo-8805122.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Strawberry yogurt oats with graham crunch",
       "costPerMeal": 5.58,
@@ -1794,14 +1818,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "pb-banana-yogurt-parfaits",
       "name": "Peanut Butter Banana Yogurt Parfaits",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/15801885/pexels-photo-15801885.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Greek yogurt, banana, oats and peanut butter",
       "costPerMeal": 5.58,
@@ -1934,14 +1960,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "ham-egg-cheese-english-muffins",
       "name": "Ham Egg & Cheese English Muffins",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/19471374/pexels-photo-19471374.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Two egg-and-ham breakfast sandwiches",
       "costPerMeal": 5.58,
@@ -2074,14 +2102,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-bacon-egg-bagels",
       "name": "Bacon Egg & Cheese Bagels",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/5848088/pexels-photo-5848088.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Egg, turkey bacon and cheese bagel",
       "costPerMeal": 5.58,
@@ -2219,14 +2249,16 @@
         "pork",
         "breakfast",
         "bagel"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "sweet-potato-egg-scramble-bowls",
       "name": "Chicken Sweet Potato Egg Scramble Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Egg scramble with sweet potato, turkey and spinach",
       "costPerMeal": 5.58,
@@ -2364,14 +2396,16 @@
         "chicken",
         "breakfast",
         "sweet potato"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "breakfast-fried-rice",
       "name": "Breakfast Fried Rice with Eggs & Pork Sausage",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Rice, egg, turkey sausage and vegetables",
       "costPerMeal": 5.58,
@@ -2527,14 +2561,16 @@
         "pork",
         "breakfast",
         "rice"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "cinnamon-french-toast-protein-bake",
       "name": "Cinnamon French Toast Protein Bake",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Baked French toast with berries and yogurt",
       "costPerMeal": 5.58,
@@ -2685,14 +2721,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "breakfast-quesadillas",
       "name": "Breakfast Quesadillas with Eggs & Chicken Sausage",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "images/fuelr-breakfast.svg",
+      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Egg, chicken sausage, pepper and cheese quesadilla",
       "costPerMeal": 5.58,
@@ -2825,14 +2863,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "breakfast"
+      "mealType": "breakfast",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "buffalo-chicken-mac",
       "name": "Buffalo Chicken Mac & Cheese",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "High-protein buffalo chicken macaroni",
       "costPerMeal": 5.58,
@@ -2965,14 +3005,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-alfredo-broccoli-pasta",
       "name": "Chicken Alfredo Broccoli Pasta",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken Alfredo with broccoli",
       "costPerMeal": 5.58,
@@ -3109,14 +3151,16 @@
       "cuisine": "italian",
       "tags": [
         "italian"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-bacon-ranch-wraps",
       "name": "Chicken Bacon Ranch Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken, turkey bacon, lettuce and ranch wraps",
       "costPerMeal": 5.58,
@@ -3272,14 +3316,16 @@
         "chicken",
         "pork",
         "wrap"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "crispy-chicken-tender-rice-bowls",
       "name": "Crispy Chicken Tender Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/30153914/pexels-photo-30153914.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Crispy chicken, rice, corn and green beans",
       "costPerMeal": 5.58,
@@ -3412,14 +3458,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-quesadillas-salsa-corn",
       "name": "Chicken Quesadillas with Salsa Corn",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken and cheese quesadillas with corn",
       "costPerMeal": 5.58,
@@ -3570,14 +3618,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "beef-bean-burritos",
       "name": "Beef & Bean Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, beans, rice and cheese burrito",
       "costPerMeal": 5.58,
@@ -3728,14 +3778,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-taco-burrito-bowls",
       "name": "Ground Beef Taco Burrito Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Turkey, rice, black beans, corn and salsa",
       "costPerMeal": 5.58,
@@ -3891,14 +3943,16 @@
         "beef",
         "rice",
         "burrito bowl"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "buffalo-chicken-burritos",
       "name": "Buffalo Chicken Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Buffalo chicken, rice, cheese and crunchy vegetables",
       "costPerMeal": 5.58,
@@ -4049,14 +4103,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "bbq-chicken-mac-bowls",
       "name": "BBQ Chicken Mac Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "BBQ chicken, macaroni, corn and broccoli",
       "costPerMeal": 5.58,
@@ -4189,14 +4245,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "teriyaki-chicken-rice-bowls",
       "name": "Teriyaki Chicken Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/28442544/pexels-photo-28442544.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Teriyaki chicken, rice and mixed vegetables",
       "costPerMeal": 5.58,
@@ -4347,14 +4405,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "honey-garlic-chicken-noodles",
       "name": "Honey Garlic Chicken Noodles",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken noodles with broccoli and carrots",
       "costPerMeal": 5.58,
@@ -4523,14 +4583,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-caesar-pasta-salad",
       "name": "Chicken Caesar Pasta Salad",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/37336685/pexels-photo-37336685.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken Caesar pasta salad",
       "costPerMeal": 5.58,
@@ -4681,14 +4743,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-pesto-mozzarella-sandwiches",
       "name": "Chicken Pesto Mozzarella Sandwiches",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Turkey pesto sandwiches with spinach and tomato",
       "costPerMeal": 5.58,
@@ -4844,14 +4908,16 @@
         "chicken",
         "sandwich",
         "italian"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "philly-cheesesteak-rice-bowls",
       "name": "Philly Cheesesteak Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, rice, peppers, onions and provolone",
       "costPerMeal": 5.58,
@@ -4984,14 +5050,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "cheeseburger-wraps",
       "name": "Cheeseburger Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, cheese and burger vegetables in wraps",
       "costPerMeal": 5.58,
@@ -5142,14 +5210,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "greek-chicken-pita-bowls",
       "name": "Greek Chicken Pita Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Greek chicken, pita, rice and cucumber tomato salad",
       "costPerMeal": 5.58,
@@ -5300,14 +5370,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-fajita-burrito-bowls",
       "name": "Chicken Fajita Burrito Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Fajita chicken, rice, beans and peppers",
       "costPerMeal": 5.58,
@@ -5458,14 +5530,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "beef-enchilada-rice-bowls",
       "name": "Ground Beef Enchilada Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, enchilada rice, beans and peppers",
       "costPerMeal": 5.58,
@@ -5598,14 +5672,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "tuna-pasta-power-bowls",
       "name": "Tuna Pasta Power Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/40798215/pexels-photo-40798215.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Tuna pasta with peas, spinach and yogurt dressing",
       "costPerMeal": 5.58,
@@ -5756,14 +5832,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-parmesan-pasta-bowls",
       "name": "Chicken Parmesan Pasta Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "images/fuelr-lunch.svg",
+      "photo": "https://images.pexels.com/photos/40867456/pexels-photo-40867456.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Breaded chicken, marinara, pasta and broccoli",
       "costPerMeal": 5.58,
@@ -5900,14 +5978,16 @@
       "cuisine": "italian",
       "tags": [
         "italian"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "lemon-pepper-chicken-rice-broccoli",
       "name": "Lemon Pepper Chicken Rice & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken, rice and broccoli",
       "costPerMeal": 5.58,
@@ -6040,14 +6120,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "garlic-herb-chicken-potatoes-green-beans",
       "name": "Garlic Herb Chicken Potatoes & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken, roasted potatoes and green beans",
       "costPerMeal": 5.58,
@@ -6180,14 +6262,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "ground-beef-rice-broccoli",
       "name": "Ground Beef Rice & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, rice and broccoli",
       "costPerMeal": 5.58,
@@ -6338,14 +6422,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "ground-beef-potatoes-green-beans",
       "name": "Ground Beef Potatoes & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, roasted potatoes and green beans",
       "costPerMeal": 5.58,
@@ -6496,14 +6582,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-meatballs-marinara-pasta-zucchini",
       "name": "Beef Meatballs Marinara Pasta & Zucchini",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/19119681/pexels-photo-19119681.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Turkey meatballs, pasta, marinara and zucchini",
       "costPerMeal": 5.58,
@@ -6660,14 +6748,16 @@
         "beef",
         "italian",
         "pasta"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "steak-rice-peppers-broccoli",
       "name": "Steak Rice Peppers & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/31299650/pexels-photo-31299650.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean steak, rice, peppers and broccoli",
       "costPerMeal": 5.58,
@@ -6818,14 +6908,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "honey-garlic-salmon-rice-green-beans",
       "name": "Honey Garlic Salmon Rice & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/14542171/pexels-photo-14542171.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Salmon, rice and green beans",
       "costPerMeal": 5.58,
@@ -6976,14 +7068,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "teriyaki-beef-rice-stir-fry",
       "name": "Teriyaki Beef Rice Stir-Fry",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/11787138/pexels-photo-11787138.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, rice and stir-fry vegetables",
       "costPerMeal": 5.58,
@@ -7134,14 +7228,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "taco-beef-potato-bowls",
       "name": "Taco Beef Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Taco beef, potatoes, peppers and corn",
       "costPerMeal": 5.58,
@@ -7292,14 +7388,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-sweet-potato-broccoli",
       "name": "Chicken Sweet Potato & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken, sweet potato and broccoli",
       "costPerMeal": 5.58,
@@ -7432,14 +7530,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "cajun-chicken-rice-green-beans",
       "name": "Cajun Chicken Rice & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Cajun chicken, rice and green beans",
       "costPerMeal": 5.58,
@@ -7572,14 +7672,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-chili-rice-bowls",
       "name": "Ground Beef Chili Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Turkey chili over rice",
       "costPerMeal": 5.58,
@@ -7753,14 +7855,16 @@
         "beef",
         "rice",
         "chili"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "beef-bulgogi-rice-bowl",
       "name": "Beef Bulgogi Rice Bowl",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean bulgogi-style beef, jasmine rice, broccoli and carrots",
       "costPerMeal": 5.58,
@@ -7983,14 +8087,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "garlic-parmesan-chicken-orzo-spinach",
       "name": "Garlic Parmesan Chicken Orzo & Spinach",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken, orzo, spinach and parmesan",
       "costPerMeal": 5.58,
@@ -8145,14 +8251,16 @@
       "cuisine": "italian",
       "tags": [
         "italian"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "lean-beef-meatballs-mashed-potatoes-peas",
       "name": "Lean Beef Meatballs Mashed Potatoes & Peas",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/25315519/pexels-photo-25315519.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Beef meatballs, mashed potatoes and peas",
       "costPerMeal": 5.58,
@@ -8303,14 +8411,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-burger-potato-bowls-broccoli",
       "name": "Beef Burger Potato Bowls & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Turkey burger crumbles, potatoes and broccoli",
       "costPerMeal": 5.58,
@@ -8466,14 +8576,16 @@
         "beef",
         "potatoes",
         "burger bowl"
-      ]
+      ],
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-curry-rice-peas-carrots",
       "name": "Chicken Curry Rice Peas & Carrots",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/36086703/pexels-photo-36086703.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Chicken curry, rice, peas and carrots",
       "costPerMeal": 5.58,
@@ -8624,14 +8736,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "salmon-potatoes-asparagus",
       "name": "Salmon Potatoes & Asparagus",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/36009489/pexels-photo-36009489.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Roasted salmon, potatoes and asparagus",
       "costPerMeal": 5.58,
@@ -8764,14 +8878,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "beef-burrito-bowls-veg",
       "name": "Beef Burrito Bowls with Beans Peppers & Corn",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Lean beef, rice, beans, peppers and corn",
       "costPerMeal": 5.58,
@@ -8922,14 +9038,16 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "greek-chicken-rice-tzatziki",
       "name": "Greek Chicken Rice Tzatziki Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "images/fuelr-dinner.svg",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Greek chicken, rice, cucumber tomato salad and tzatziki",
       "costPerMeal": 5.58,
@@ -9080,13 +9198,15 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "hot-honey-steak-hash-brown-burritos",
       "name": "Hot Honey Steak Hash Brown Burritos",
       "sourceName": "Noah Perlo Fit",
-      "photo": "images/featured-steak-burrito.svg",
+      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "1 extra-loaded large burrito",
       "costPerMeal": 5.58,
@@ -9251,13 +9371,15 @@
       ],
       "scaleFactor": 1.13,
       "mealType": "main",
-      "catalogCategory": "featured"
+      "catalogCategory": "featured",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "buffalo-chicken-subs",
       "name": "Loaded Buffalo Chicken Subs",
       "sourceName": "Noah Perlo Fit",
-      "photo": "images/featured-buffalo-subs.svg",
+      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "2 heavily stuffed sub segments per meal",
       "costPerMeal": 5.58,
@@ -9406,7 +9528,9 @@
       ],
       "scaleFactor": 1.15,
       "mealType": "main",
-      "catalogCategory": "featured"
+      "catalogCategory": "featured",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-beef-bolognese",
@@ -9422,7 +9546,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/12214722/pexels-photo-12214722.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.95,
@@ -9573,7 +9697,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "turkey-baked-ziti-bulk",
@@ -9589,7 +9715,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/36591295/pexels-photo-36591295.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.75,
@@ -9722,7 +9848,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-alfredo-bake-bulk",
@@ -9738,7 +9866,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -9871,7 +9999,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "italian-chicken-potatoes-green-beans",
@@ -9887,7 +10017,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -10020,7 +10150,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-pesto-penne-broccoli",
@@ -10036,7 +10168,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/4730680/pexels-photo-4730680.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.25,
@@ -10151,7 +10283,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "pork-sausage-peppers-penne",
@@ -10168,7 +10302,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/30323136/pexels-photo-30323136.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -10301,7 +10435,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "beef-marinara-pasta-pot",
@@ -10317,7 +10453,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/40798215/pexels-photo-40798215.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.75,
@@ -10450,7 +10586,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "lasagna-bowl-skillet",
@@ -10466,7 +10604,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/12214722/pexels-photo-12214722.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.65,
@@ -10599,7 +10737,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-white-bean-tomato-pasta",
@@ -10616,7 +10756,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/37336685/pexels-photo-37336685.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -10749,7 +10889,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "cheesy-beef-spinach-rigatoni",
@@ -10765,7 +10907,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/36591295/pexels-photo-36591295.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.85,
@@ -10898,7 +11040,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "chicken-parmesan-rice-bowls",
@@ -10914,7 +11058,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/5836771/pexels-photo-5836771.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.05,
@@ -11047,7 +11191,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "creamy-tomato-chicken-pasta",
@@ -11063,7 +11209,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-italian.svg",
+      "photo": "https://images.pexels.com/photos/40867456/pexels-photo-40867456.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -11196,7 +11342,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-chicken-rice-broccoli-pot",
@@ -11211,7 +11359,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/24738519/pexels-photo-24738519.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.85,
@@ -11326,7 +11474,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-ground-beef-rice-beans",
@@ -11342,7 +11492,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.45,
@@ -11457,7 +11607,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-ground-beef-potato-skillet",
@@ -11472,7 +11624,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.5,
@@ -11587,7 +11739,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-turkey-rice-peas",
@@ -11602,7 +11756,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.95,
@@ -11717,7 +11871,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-chicken-bean-burrito-bowls",
@@ -11733,7 +11889,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.95,
@@ -11866,7 +12022,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-chicken-egg-fried-rice",
@@ -11882,7 +12040,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.85,
@@ -12015,7 +12173,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-beef-macaroni-tomato",
@@ -12030,7 +12190,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/30323136/pexels-photo-30323136.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -12163,7 +12323,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     },
     {
       "id": "budget-chicken-rice-green-bean-casserole",
@@ -12178,7 +12340,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.9,
@@ -12293,7 +12455,9 @@
         "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use"
     }
   ],
   "cookbook": {
@@ -12307,6 +12471,7 @@
     "builtInTotal": 82,
     "note": "60 Fuelr Original recipes plus featured recipes. Prices and macros are estimates and dynamically adapt in the app.",
     "budgetBulkCount": 20,
-    "italianCount": 16
+    "italianCount": 16,
+    "realPhotoCount": 82
   }
 }
