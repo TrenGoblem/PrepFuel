@@ -1114,3 +1114,150 @@ body[data-appearance="dark"] .compact-recipe-meta b{color:#c9d2da}
   .compact-plan-buttons button{min-width:21px;height:19px;border-radius:6px;font-size:6.8px}
   .compact-view{font-size:5.9px}
 }
+
+
+/* FUELR FAVORITES + VALUE COOKBOOK */
+.recipe-heart,
+.compact-favorite{
+  border:0;
+  cursor:pointer;
+  transition:transform .15s ease,background .15s ease,color .15s ease,border-color .15s ease;
+}
+.recipe-heart{
+  position:absolute;
+  right:12px;
+  bottom:12px;
+  z-index:3;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:rgba(255,255,255,.9);
+  color:#a6adb6;
+  box-shadow:0 7px 18px rgba(35,42,52,.12);
+  font-size:16px;
+}
+.recipe-heart.active,
+.compact-favorite.active,
+.detail-favorite.active{
+  background:#fff0f2;
+  color:#d44f62;
+  border-color:#e8aab4;
+}
+.recipe-heart:active,
+.compact-favorite:active{transform:scale(.9)}
+
+.compact-recipe-card{position:relative}
+.compact-favorite{
+  position:absolute;
+  top:5px;
+  right:5px;
+  z-index:3;
+  display:grid;
+  place-items:center;
+  width:24px;
+  height:24px;
+  border:1px solid #e2e6eb;
+  border-radius:8px;
+  background:rgba(255,255,255,.94);
+  color:#a4acb5;
+  font-size:11px;
+  box-shadow:0 4px 10px rgba(38,46,57,.08);
+}
+.compact-recipe-kicker{padding-right:25px}
+.value-cost b{color:#47794c!important}
+
+.cookbook-quick-filters{
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  padding:1px 0 3px;
+  scrollbar-width:none;
+}
+.cookbook-quick-filters::-webkit-scrollbar{display:none}
+.cookbook-quick-filters button{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:34px;
+  padding:0 11px;
+  white-space:nowrap;
+  border:1px solid #e0e5ea;
+  border-radius:999px;
+  background:#fff;
+  color:#65707c;
+  font-size:8.5px;
+  font-weight:900;
+  cursor:pointer;
+}
+.cookbook-quick-filters button b{
+  display:grid;
+  place-items:center;
+  min-width:19px;
+  height:19px;
+  padding:0 5px;
+  border-radius:999px;
+  background:#f0f2f5;
+  color:#87919c;
+  font-size:7px;
+}
+.cookbook-quick-filters button.active{
+  border-color:var(--school-primary);
+  background:color-mix(in srgb,var(--school-primary) 8%,white);
+  color:#28313a;
+}
+.cookbook-quick-filters button.active b{
+  background:var(--school-primary);
+  color:var(--school-on-primary);
+}
+
+.detail-title-row{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:12px;
+}
+.detail-title-row h1{margin-right:auto}
+.detail-favorite{
+  flex:0 0 auto;
+  min-height:36px;
+  padding:0 12px;
+  border:1px solid #dfe4e9;
+  border-radius:12px;
+  background:#fff;
+  color:#7a8590;
+  font-size:8.5px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+body[data-appearance="dark"] .recipe-heart,
+body[data-appearance="dark"] .compact-favorite,
+body[data-appearance="dark"] .detail-favorite,
+body[data-appearance="dark"] .cookbook-quick-filters button{
+  background:#202731;
+  border-color:#333d48;
+  color:#a9b3bd;
+}
+body[data-appearance="dark"] .recipe-heart.active,
+body[data-appearance="dark"] .compact-favorite.active,
+body[data-appearance="dark"] .detail-favorite.active{
+  background:#4a2730;
+  border-color:#86505d;
+  color:#ff9faf;
+}
+body[data-appearance="dark"] .cookbook-quick-filters button.active{
+  background:color-mix(in srgb,var(--school-primary) 17%,#171d24);
+  border-color:var(--school-primary);
+  color:#eef2f6;
+}
+body[data-appearance="dark"] .cookbook-quick-filters button b{
+  background:#29313b;
+  color:#aeb8c2;
+}
+
+@media(max-width:560px){
+  .recipe-heart{width:31px;height:31px;right:9px;bottom:9px}
+  .detail-title-row{align-items:center}
+  .detail-favorite{min-height:32px;padding:0 9px;font-size:7.5px}
+  .cookbook-quick-filters button{min-height:32px;padding:0 9px;font-size:8px}
+}
