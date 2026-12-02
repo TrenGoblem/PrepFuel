@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updatedAt": "2026-12-02",
   "optimizationPolicy": {
     "weeklyMealOptions": [
@@ -6064,7 +6064,7 @@
     },
     {
       "id": "lemon-pepper-chicken-rice-broccoli",
-      "name": "Lemon Pepper Chicken Rice & Broccoli",
+      "name": "Honey Sriracha Chicken Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/5836771/pexels-photo-5836771.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -6107,7 +6107,7 @@
           "usedCost": 10.49
         },
         {
-          "item": "Olive oil",
+          "item": "Low-sodium soy sauce",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Pantry",
@@ -6115,7 +6115,7 @@
           "usedCost": 6.29
         },
         {
-          "item": "Lemons",
+          "item": "Honey",
           "quantity": "7",
           "unit": "whole",
           "category": "Produce",
@@ -6123,7 +6123,7 @@
           "usedCost": 10.49
         },
         {
-          "item": "Lemon pepper seasoning",
+          "item": "Sriracha",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Seasoning",
@@ -6163,7 +6163,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Olive oil",
+          "item": "Low-sodium soy sauce",
           "category": "Pantry",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6173,7 +6173,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Lemons",
+          "item": "Honey",
           "category": "Produce",
           "buyQuantity": "7",
           "unit": "whole",
@@ -6183,7 +6183,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Lemon pepper seasoning",
+          "item": "Sriracha",
           "category": "Seasoning",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6204,11 +6204,17 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/5836771/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "chicken",
+        "rice",
+        "spicy-sweet",
+        "asian-inspired"
+      ]
     },
     {
       "id": "garlic-herb-chicken-potatoes-green-beans",
-      "name": "Garlic Herb Chicken Potatoes & Green Beans",
+      "name": "Garlic Parmesan Chicken & Roasted Potatoes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/9220890/pexels-photo-9220890.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -6267,7 +6273,7 @@
           "usedCost": 11.24
         },
         {
-          "item": "Italian seasoning",
+          "item": "Parmesan cheese",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Seasoning",
@@ -6327,7 +6333,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Italian seasoning",
+          "item": "Parmesan cheese",
           "category": "Seasoning",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6348,11 +6354,16 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/9220890/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "chicken",
+        "potatoes",
+        "garlic-parmesan"
+      ]
     },
     {
       "id": "ground-beef-rice-broccoli",
-      "name": "Ground Beef Rice & Broccoli",
+      "name": "Korean Ground Beef Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/4929692/pexels-photo-4929692.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -6411,7 +6422,7 @@
           "usedCost": 8.88
         },
         {
-          "item": "Olive oil",
+          "item": "Fresh ginger",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Pantry",
@@ -6479,7 +6490,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Olive oil",
+          "item": "Fresh ginger",
           "category": "Pantry",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6510,11 +6521,18 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/4929692/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "beef",
+        "rice",
+        "korean-inspired",
+        "garlic",
+        "soy"
+      ]
     },
     {
       "id": "ground-beef-potatoes-green-beans",
-      "name": "Ground Beef Potatoes & Green Beans",
+      "name": "Loaded Cheeseburger Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -6549,7 +6567,7 @@
           "usedCost": 9.83
         },
         {
-          "item": "Green beans",
+          "item": "Shredded lettuce",
           "quantity": "10.5",
           "unit": "lb",
           "category": "Produce",
@@ -6557,7 +6575,7 @@
           "usedCost": 9.83
         },
         {
-          "item": "Olive oil",
+          "item": "Reduced-fat cheddar",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Pantry",
@@ -6565,7 +6583,7 @@
           "usedCost": 5.9
         },
         {
-          "item": "Garlic",
+          "item": "Burger sauce",
           "quantity": "28",
           "unit": "cloves",
           "category": "Produce",
@@ -6573,7 +6591,7 @@
           "usedCost": 9.83
         },
         {
-          "item": "Paprika",
+          "item": "Pickles",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Seasoning",
@@ -6611,7 +6629,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Green beans",
+          "item": "Shredded lettuce",
           "category": "Produce",
           "buyQuantity": "10.5",
           "unit": "lb",
@@ -6621,7 +6639,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Olive oil",
+          "item": "Reduced-fat cheddar",
           "category": "Pantry",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6631,7 +6649,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Garlic",
+          "item": "Burger sauce",
           "category": "Produce",
           "buyQuantity": "28",
           "unit": "cloves",
@@ -6641,7 +6659,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Paprika",
+          "item": "Pickles",
           "category": "Seasoning",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -6672,7 +6690,12 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/40867449/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "beef",
+        "potatoes",
+        "cheeseburger"
+      ]
     },
     {
       "id": "turkey-meatballs-marinara-pasta-zucchini",
@@ -7492,7 +7515,7 @@
     },
     {
       "id": "chicken-sweet-potato-broccoli",
-      "name": "Chicken Sweet Potato & Broccoli",
+      "name": "BBQ Chicken Sweet Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/5956828/pexels-photo-5956828.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -7527,7 +7550,7 @@
           "usedCost": 11.24
         },
         {
-          "item": "Broccoli florets",
+          "item": "Corn",
           "quantity": "10.5",
           "unit": "lb",
           "category": "Produce",
@@ -7551,7 +7574,7 @@
           "usedCost": 11.24
         },
         {
-          "item": "Smoked paprika",
+          "item": "BBQ sauce",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Seasoning",
@@ -7581,7 +7604,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Broccoli florets",
+          "item": "Corn",
           "category": "Produce",
           "buyQuantity": "10.5",
           "unit": "lb",
@@ -7611,7 +7634,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Smoked paprika",
+          "item": "BBQ sauce",
           "category": "Seasoning",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -7632,11 +7655,16 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/5956828/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "chicken",
+        "sweet potato",
+        "bbq"
+      ]
     },
     {
       "id": "cajun-chicken-rice-green-beans",
-      "name": "Cajun Chicken Rice & Green Beans",
+      "name": "Cajun Chicken & Pork Sausage Rice Skillet",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/18469435/pexels-photo-18469435.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -7671,7 +7699,7 @@
           "usedCost": 15.73
         },
         {
-          "item": "Green beans",
+          "item": "Lean smoked pork sausage",
           "quantity": "10.5",
           "unit": "lb",
           "category": "Produce",
@@ -7687,7 +7715,7 @@
           "usedCost": 10.49
         },
         {
-          "item": "Olive oil",
+          "item": "Onions",
           "quantity": "14",
           "unit": "tbsp",
           "category": "Pantry",
@@ -7725,7 +7753,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Green beans",
+          "item": "Lean smoked pork sausage",
           "category": "Produce",
           "buyQuantity": "10.5",
           "unit": "lb",
@@ -7745,7 +7773,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Olive oil",
+          "item": "Onions",
           "category": "Pantry",
           "buyQuantity": "14",
           "unit": "tbsp",
@@ -7776,7 +7804,13 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/18469435/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "chicken",
+        "pork",
+        "rice",
+        "cajun"
+      ]
     },
     {
       "id": "turkey-chili-rice-bowls",
@@ -8365,7 +8399,7 @@
     },
     {
       "id": "lean-beef-meatballs-mashed-potatoes-peas",
-      "name": "Lean Beef Meatballs Mashed Potatoes & Peas",
+      "name": "Swedish Beef Meatballs & Mashed Potatoes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/6545674/pexels-photo-6545674.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -8432,7 +8466,7 @@
           "usedCost": 9.84
         },
         {
-          "item": "Parmesan cheese",
+          "item": "Light sour cream",
           "quantity": "14",
           "unit": "oz",
           "category": "Dairy",
@@ -8502,7 +8536,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Parmesan cheese",
+          "item": "Light sour cream",
           "category": "Dairy",
           "buyQuantity": "14",
           "unit": "oz",
@@ -8523,7 +8557,14 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/6545674/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "beef",
+        "meatballs",
+        "potatoes",
+        "swedish-inspired",
+        "gravy"
+      ]
     },
     {
       "id": "turkey-burger-potato-bowls-broccoli",
@@ -8694,7 +8735,7 @@
     },
     {
       "id": "chicken-curry-rice-peas-carrots",
-      "name": "Chicken Curry Rice Peas & Carrots",
+      "name": "Coconut Curry Chicken & Rice",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/32056777/pexels-photo-32056777.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
@@ -8729,7 +8770,7 @@
           "usedCost": 13.87
         },
         {
-          "item": "Frozen peas",
+          "item": "Bell peppers",
           "quantity": "7",
           "unit": "cups",
           "category": "Produce",
@@ -8737,7 +8778,7 @@
           "usedCost": 9.25
         },
         {
-          "item": "Carrots",
+          "item": "Spinach",
           "quantity": "3.5",
           "unit": "lb",
           "category": "Produce",
@@ -8791,7 +8832,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Frozen peas",
+          "item": "Bell peppers",
           "category": "Produce",
           "buyQuantity": "7",
           "unit": "cups",
@@ -8801,7 +8842,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Carrots",
+          "item": "Spinach",
           "category": "Produce",
           "buyQuantity": "3.5",
           "unit": "lb",
@@ -8852,7 +8893,13 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/32056777/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "tags": [
+        "chicken",
+        "rice",
+        "curry",
+        "coconut"
+      ]
     },
     {
       "id": "salmon-potatoes-asparagus",
@@ -11899,14 +11946,15 @@
     },
     {
       "id": "budget-turkey-rice-peas",
-      "name": "Chicken Rice & Peas Pot",
+      "name": "Jerk Chicken Rice & Peas",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "cuisine": null,
+      "cuisine": "caribbean",
       "tags": [
         "budget",
         "chicken",
-        "rice"
+        "rice",
+        "jamaican-inspired"
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
@@ -11942,7 +11990,7 @@
           "usedCost": 6.67
         },
         {
-          "item": "Frozen peas",
+          "item": "Kidney beans",
           "quantity": "7",
           "unit": "cups",
           "category": "Produce",
@@ -11950,7 +11998,7 @@
           "usedCost": 3
         },
         {
-          "item": "Carrots",
+          "item": "Light coconut milk",
           "quantity": "3.5",
           "unit": "lb",
           "category": "Produce",
@@ -11958,7 +12006,7 @@
           "usedCost": 2.33
         },
         {
-          "item": "Low-sodium chicken broth",
+          "item": "Jerk seasoning",
           "quantity": "10",
           "unit": "cups",
           "category": "Pantry",
@@ -11988,7 +12036,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Frozen peas",
+          "item": "Kidney beans",
           "category": "Produce",
           "buyQuantity": "7",
           "unit": "cups",
@@ -11998,7 +12046,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Carrots",
+          "item": "Light coconut milk",
           "category": "Produce",
           "buyQuantity": "3.5",
           "unit": "lb",
@@ -12008,7 +12056,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Low-sodium chicken broth",
+          "item": "Jerk seasoning",
           "category": "Pantry",
           "buyQuantity": "10",
           "unit": "cups",
@@ -12491,14 +12539,15 @@
     },
     {
       "id": "budget-chicken-rice-green-bean-casserole",
-      "name": "Chicken Rice & Green Bean Casserole",
+      "name": "Creamy Chicken Rice Casserole",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "cuisine": null,
       "tags": [
         "budget",
         "chicken",
-        "rice"
+        "rice",
+        "casserole"
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
@@ -12534,7 +12583,7 @@
           "usedCost": 6.33
         },
         {
-          "item": "Green beans",
+          "item": "Frozen peas and carrots",
           "quantity": "7",
           "unit": "lb",
           "category": "Produce",
@@ -12550,7 +12599,7 @@
           "usedCost": 1.9
         },
         {
-          "item": "Reduced-fat cheddar",
+          "item": "Reduced-fat cheddar and light cream cheese",
           "quantity": "14",
           "unit": "oz",
           "category": "Dairy",
@@ -12580,7 +12629,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Green beans",
+          "item": "Frozen peas and carrots",
           "category": "Produce",
           "buyQuantity": "7",
           "unit": "lb",
@@ -12600,7 +12649,7 @@
           "priceStatus": "estimated"
         },
         {
-          "item": "Reduced-fat cheddar",
+          "item": "Reduced-fat cheddar and light cream cheese",
           "category": "Dairy",
           "buyQuantity": "14",
           "unit": "oz",
@@ -12622,6 +12671,1288 @@
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/5956831/",
       "photoStatus": "free-stock-photo"
+    },
+    {
+      "id": "chicken-shawarma-rice-bowls",
+      "name": "Chicken Shawarma Rice Bowls",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "cuisine": "mediterranean",
+      "tags": [
+        "chicken",
+        "rice",
+        "shawarma",
+        "mediterranean"
+      ],
+      "budgetTier": "bulk",
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-budget.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.45,
+      "checkoutTotal": 37.73,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 720,
+        "protein": 55,
+        "carbs": 88,
+        "fat": 18
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken thighs",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 13.32
+        },
+        {
+          "item": "Dry basmati rice",
+          "quantity": "5.25",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 6.66
+        },
+        {
+          "item": "Cucumbers",
+          "quantity": "10",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.66
+        },
+        {
+          "item": "Tomatoes",
+          "quantity": "10",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.66
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "quantity": "32",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 2.66
+        },
+        {
+          "item": "Lemons",
+          "quantity": "7",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.33
+        },
+        {
+          "item": "Shawarma seasoning",
+          "quantity": "10",
+          "unit": "tbsp",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.67
+        },
+        {
+          "item": "Pita bread",
+          "quantity": "14",
+          "unit": "whole",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 3.33
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken thighs",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 14.65,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry basmati rice",
+          "category": "Grains",
+          "buyQuantity": "5.25",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.33,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Cucumbers",
+          "category": "Produce",
+          "buyQuantity": "10",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.93,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Tomatoes",
+          "category": "Produce",
+          "buyQuantity": "10",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.93,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "category": "Dairy",
+          "buyQuantity": "32",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.93,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Lemons",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.46,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Shawarma seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "10",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.84,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Pita bread",
+          "category": "Grains",
+          "buyQuantity": "14",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.66,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Season the chicken thoroughly with shawarma seasoning, lemon and a little oil, then cook until browned and cooked through.",
+        "Cook the rice and chop the cucumber and tomato.",
+        "Divide rice and chicken into containers; keep yogurt sauce and fresh vegetables separate until serving.",
+        "Cool cooked food before sealing and refrigerate or freeze promptly."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "pork-carnitas-rice-bowls",
+      "name": "Pork Carnitas Rice Bowls",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "cuisine": "mexican-inspired",
+      "tags": [
+        "pork",
+        "rice",
+        "carnitas",
+        "mexican-inspired"
+      ],
+      "budgetTier": "bulk",
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-budget.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.35,
+      "checkoutTotal": 36.18,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 760,
+        "protein": 48,
+        "carbs": 91,
+        "fat": 21
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Pork shoulder",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 13.43
+        },
+        {
+          "item": "Dry rice",
+          "quantity": "5.25",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 6.71
+        },
+        {
+          "item": "Black beans",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 4.03
+        },
+        {
+          "item": "Corn",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.69
+        },
+        {
+          "item": "Salsa",
+          "quantity": "28",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 2.01
+        },
+        {
+          "item": "Limes",
+          "quantity": "7",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.34
+        },
+        {
+          "item": "Onions",
+          "quantity": "5",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.68
+        },
+        {
+          "item": "Cilantro",
+          "quantity": "4",
+          "unit": "bunches",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.01
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Pork shoulder",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 14.77,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry rice",
+          "category": "Grains",
+          "buyQuantity": "5.25",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.38,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Black beans",
+          "category": "Protein",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.43,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Corn",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.96,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Salsa",
+          "category": "Sauces",
+          "buyQuantity": "28",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.21,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Limes",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.47,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Onions",
+          "category": "Produce",
+          "buyQuantity": "5",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.85,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Cilantro",
+          "category": "Produce",
+          "buyQuantity": "4",
+          "unit": "bunches",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.11,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Season the pork and slow-cook or braise until tender enough to shred.",
+        "Crisp the shredded pork briefly in a hot pan or under the broiler.",
+        "Divide rice, beans, corn and pork evenly; keep salsa, lime and cilantro for serving.",
+        "Cool cooked food before sealing and refrigerate or freeze promptly."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "cheese-ravioli-marinara",
+      "name": "Cheese Ravioli Marinara",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "cuisine": "italian",
+      "tags": [
+        "italian",
+        "ravioli",
+        "pasta",
+        "vegetarian"
+      ],
+      "budgetTier": "bulk",
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-italian.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.25,
+      "checkoutTotal": 34.65,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 650,
+        "protein": 25,
+        "carbs": 92,
+        "fat": 20
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Frozen cheese ravioli",
+          "quantity": "7",
+          "unit": "lb",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 17.26
+        },
+        {
+          "item": "Marinara sauce",
+          "quantity": "72",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 6.47
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "14",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.88
+        },
+        {
+          "item": "Spinach",
+          "quantity": "20",
+          "unit": "cups",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.59
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.29
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Frozen cheese ravioli",
+          "category": "Grains",
+          "buyQuantity": "7",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 18.99,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Marinara sauce",
+          "category": "Sauces",
+          "buyQuantity": "72",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.12,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.27,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Spinach",
+          "category": "Produce",
+          "buyQuantity": "20",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.85,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.42,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the ravioli gently according to the package directions for Cheese Ravioli Marinara; do not overcook.",
+        "Heat the sauce and any meat or vegetables separately.",
+        "Toss or spoon the sauce over the ravioli and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if appropriate."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "beef-ravioli-meat-sauce",
+      "name": "Beef Ravioli with Meat Sauce",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "cuisine": "italian",
+      "tags": [
+        "italian",
+        "ravioli",
+        "beef",
+        "pasta"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-italian.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.95,
+      "checkoutTotal": 45.43,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 760,
+        "protein": 42,
+        "carbs": 88,
+        "fat": 25
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Beef ravioli",
+          "quantity": "7",
+          "unit": "lb",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 17.39
+        },
+        {
+          "item": "93% lean ground beef",
+          "quantity": "3.5",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 13.04
+        },
+        {
+          "item": "Marinara sauce",
+          "quantity": "72",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 5.65
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "14",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.48
+        },
+        {
+          "item": "Onions",
+          "quantity": "4",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.74
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Beef ravioli",
+          "category": "Grains",
+          "buyQuantity": "7",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 19.13,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "93% lean ground beef",
+          "category": "Protein",
+          "buyQuantity": "3.5",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 14.34,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Marinara sauce",
+          "category": "Sauces",
+          "buyQuantity": "72",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 6.22,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.83,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Onions",
+          "category": "Produce",
+          "buyQuantity": "4",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.91,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the ravioli gently according to the package directions for Beef Ravioli with Meat Sauce; do not overcook.",
+        "Heat the sauce and any meat or vegetables separately.",
+        "Toss or spoon the sauce over the ravioli and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if appropriate."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "cajun-chicken-pasta",
+      "name": "Creamy Cajun Chicken Pasta",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "cuisine": "cajun-inspired",
+      "tags": [
+        "chicken",
+        "pasta",
+        "cajun",
+        "creamy"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-budget.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.55,
+      "checkoutTotal": 39.26,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 760,
+        "protein": 54,
+        "carbs": 86,
+        "fat": 22
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 15.52
+        },
+        {
+          "item": "Dry penne",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 7.76
+        },
+        {
+          "item": "Bell peppers",
+          "quantity": "12",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 3.49
+        },
+        {
+          "item": "Light cream cheese",
+          "quantity": "16",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.1
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "12",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 2.72
+        },
+        {
+          "item": "Cajun seasoning",
+          "quantity": "10",
+          "unit": "tbsp",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.94
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.16
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 17.07,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry penne",
+          "category": "Grains",
+          "buyQuantity": "4.375",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 8.54,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Bell peppers",
+          "category": "Produce",
+          "buyQuantity": "12",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.84,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Light cream cheese",
+          "category": "Dairy",
+          "buyQuantity": "16",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.41,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "12",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.99,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Cajun seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "10",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.13,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.28,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the protein for Creamy Cajun Chicken Pasta until browned and fully cooked.",
+        "Prepare the starch according to package directions and cook any vegetables until tender-crisp.",
+        "Add the signature sauce or seasonings, combine as appropriate, and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "shrimp-scampi-pasta",
+      "name": "Garlic Butter Shrimp Scampi Pasta",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "cuisine": "italian-inspired",
+      "tags": [
+        "shrimp",
+        "pasta",
+        "garlic",
+        "italian-inspired"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-italian.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 3.15,
+      "checkoutTotal": 48.51,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 690,
+        "protein": 43,
+        "carbs": 82,
+        "fat": 20
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Raw peeled shrimp",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 19.6
+        },
+        {
+          "item": "Dry linguine",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 9.8
+        },
+        {
+          "item": "Butter",
+          "quantity": "14",
+          "unit": "tbsp",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.92
+        },
+        {
+          "item": "Olive oil",
+          "quantity": "10",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 2.94
+        },
+        {
+          "item": "Garlic",
+          "quantity": "28",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.45
+        },
+        {
+          "item": "Lemons",
+          "quantity": "7",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.96
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "10",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.43
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Raw peeled shrimp",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 21.56,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry linguine",
+          "category": "Grains",
+          "buyQuantity": "4.375",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 10.78,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Butter",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.31,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Olive oil",
+          "category": "Pantry",
+          "buyQuantity": "10",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.23,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "28",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.7,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Lemons",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.16,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "10",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.77,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the protein for Garlic Butter Shrimp Scampi Pasta until browned and fully cooked.",
+        "Prepare the starch according to package directions and cook any vegetables until tender-crisp.",
+        "Add the signature sauce or seasonings, combine as appropriate, and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "chicken-tikka-masala-rice",
+      "name": "Chicken Tikka Masala & Rice",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "cuisine": "indian-inspired",
+      "tags": [
+        "chicken",
+        "rice",
+        "tikka masala",
+        "indian-inspired"
+      ],
+      "budgetTier": "bulk",
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-budget.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 2.45,
+      "checkoutTotal": 37.74,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 740,
+        "protein": 53,
+        "carbs": 88,
+        "fat": 19
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken thighs",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 15.08
+        },
+        {
+          "item": "Dry basmati rice",
+          "quantity": "5.25",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 7.54
+        },
+        {
+          "item": "Tikka masala sauce",
+          "quantity": "56",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 5.28
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "quantity": "28",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.02
+        },
+        {
+          "item": "Spinach",
+          "quantity": "20",
+          "unit": "cups",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.26
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.13
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken thighs",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 16.59,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry basmati rice",
+          "category": "Grains",
+          "buyQuantity": "5.25",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 8.29,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Tikka masala sauce",
+          "category": "Sauces",
+          "buyQuantity": "56",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.81,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "category": "Dairy",
+          "buyQuantity": "28",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.32,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Spinach",
+          "category": "Produce",
+          "buyQuantity": "20",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.49,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.24,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the protein for Chicken Tikka Masala & Rice until browned and fully cooked.",
+        "Prepare the starch according to package directions and cook any vegetables until tender-crisp.",
+        "Add the signature sauce or seasonings, combine as appropriate, and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
+    },
+    {
+      "id": "steak-fajita-rice-bowls",
+      "name": "Steak Fajita Rice Bowls",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "cuisine": "mexican-inspired",
+      "tags": [
+        "steak",
+        "rice",
+        "fajita",
+        "mexican-inspired"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.6,
+      "photo": "images/fuelr-budget.svg",
+      "servings": 14,
+      "portion": "Fuelr meal-prep portion",
+      "costPerMeal": 3.25,
+      "checkoutTotal": 50.04,
+      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "macros": {
+        "calories": 770,
+        "protein": 53,
+        "carbs": 86,
+        "fat": 22
+      },
+      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
+      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "ingredients": [
+        {
+          "item": "Lean sirloin steak",
+          "quantity": "5.25",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 18.96
+        },
+        {
+          "item": "Dry rice",
+          "quantity": "5.25",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 9.48
+        },
+        {
+          "item": "Bell peppers",
+          "quantity": "14",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 4.74
+        },
+        {
+          "item": "Onions",
+          "quantity": "7",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.84
+        },
+        {
+          "item": "Black beans",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 4.74
+        },
+        {
+          "item": "Salsa",
+          "quantity": "28",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 2.84
+        },
+        {
+          "item": "Fajita seasoning",
+          "quantity": "10",
+          "unit": "tbsp",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.9
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Lean sirloin steak",
+          "category": "Protein",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 20.86,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Dry rice",
+          "category": "Grains",
+          "buyQuantity": "5.25",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 10.43,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Bell peppers",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.21,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Onions",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.12,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Black beans",
+          "category": "Protein",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.21,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Salsa",
+          "category": "Sauces",
+          "buyQuantity": "28",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.12,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Fajita seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "10",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.09,
+          "priceStatus": "estimated"
+        }
+      ],
+      "instructions": [
+        "Cook the protein for Steak Fajita Rice Bowls until browned and fully cooked.",
+        "Prepare the starch according to package directions and cook any vegetables until tender-crisp.",
+        "Add the signature sauce or seasonings, combine as appropriate, and divide evenly into containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+      ],
+      "scaleFactor": 1,
+      "mealType": "main"
     }
   ],
   "cookbook": {
@@ -12632,11 +13963,12 @@
       "lunch": 20,
       "dinner": 20
     },
-    "builtInTotal": 82,
+    "builtInTotal": 90,
     "note": "60 Fuelr Original recipes plus featured recipes. Prices and macros are estimates and dynamically adapt in the app.",
     "budgetBulkCount": 20,
     "italianCount": 16,
-    "realPhotoCount": 82
+    "realPhotoCount": 82,
+    "varietyUpdate": "Expanded recognizable flavor profiles and everyday college/gym meals."
   },
   "photoLibrary": {
     "provider": "Pexels",
