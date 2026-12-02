@@ -3085,7 +3085,11 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "cuisine": "italian",
+      "tags": [
+        "italian"
+      ]
     },
     {
       "id": "chicken-bacon-ranch-wraps",
@@ -5857,7 +5861,11 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "cuisine": "italian",
+      "tags": [
+        "italian"
+      ]
     },
     {
       "id": "lemon-pepper-chicken-rice-broccoli",
@@ -6611,7 +6619,11 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "cuisine": "italian",
+      "tags": [
+        "italian"
+      ]
     },
     {
       "id": "steak-rice-peppers-broccoli",
@@ -8087,7 +8099,11 @@
         "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
-      "mealType": "main"
+      "mealType": "main",
+      "cuisine": "italian",
+      "tags": [
+        "italian"
+      ]
     },
     {
       "id": "lean-beef-meatballs-mashed-potatoes-peas",
@@ -9827,8 +9843,8 @@
       "photo": "images/fuelr-italian.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.95,
-      "checkoutTotal": 30.01,
+      "costPerMeal": 2.1,
+      "checkoutTotal": 32.31,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 650,
@@ -9845,7 +9861,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 12.41
+          "usedCost": 13.36
         },
         {
           "item": "Gold potatoes",
@@ -9853,7 +9869,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 6.2
+          "usedCost": 6.68
         },
         {
           "item": "Green beans",
@@ -9861,7 +9877,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 4.03
+          "usedCost": 4.34
         },
         {
           "item": "Olive oil",
@@ -9869,7 +9885,7 @@
           "unit": "tbsp",
           "category": "Pantry",
           "note": "",
-          "usedCost": 2.48
+          "usedCost": 2.67
         },
         {
           "item": "Garlic",
@@ -9877,7 +9893,7 @@
           "unit": "cloves",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.24
+          "usedCost": 1.34
         },
         {
           "item": "Italian seasoning",
@@ -9885,7 +9901,7 @@
           "unit": "tbsp",
           "category": "Seasoning",
           "note": "",
-          "usedCost": 0.93
+          "usedCost": 1
         }
       ],
       "shopping": [
@@ -9896,7 +9912,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 13.65,
+          "checkoutCost": 14.7,
           "priceStatus": "estimated"
         },
         {
@@ -9906,7 +9922,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.82,
+          "checkoutCost": 7.34,
           "priceStatus": "estimated"
         },
         {
@@ -9916,7 +9932,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 4.43,
+          "checkoutCost": 4.77,
           "priceStatus": "estimated"
         },
         {
@@ -9926,7 +9942,7 @@
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.73,
+          "checkoutCost": 2.94,
           "priceStatus": "estimated"
         },
         {
@@ -9936,7 +9952,7 @@
           "unit": "cloves",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.36,
+          "checkoutCost": 1.46,
           "priceStatus": "estimated"
         },
         {
@@ -9946,7 +9962,7 @@
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.02,
+          "checkoutCost": 1.1,
           "priceStatus": "estimated"
         }
       ],
@@ -10555,8 +10571,8 @@
       "photo": "images/fuelr-italian.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.85,
-      "checkoutTotal": 28.49,
+      "costPerMeal": 2.1,
+      "checkoutTotal": 32.34,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 690,
@@ -10573,7 +10589,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 11.14
+          "usedCost": 12.65
         },
         {
           "item": "Dry pasta",
@@ -10581,7 +10597,7 @@
           "unit": "lb",
           "category": "Grains",
           "note": "",
-          "usedCost": 5.57
+          "usedCost": 6.32
         },
         {
           "item": "Cannellini beans",
@@ -10589,7 +10605,7 @@
           "unit": "cups",
           "category": "Protein",
           "note": "",
-          "usedCost": 3.9
+          "usedCost": 4.43
         },
         {
           "item": "Crushed tomatoes",
@@ -10597,7 +10613,7 @@
           "unit": "oz",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.23
+          "usedCost": 2.53
         },
         {
           "item": "Spinach",
@@ -10605,7 +10621,7 @@
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.95
+          "usedCost": 2.21
         },
         {
           "item": "Garlic",
@@ -10613,7 +10629,7 @@
           "unit": "cloves",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.11
+          "usedCost": 1.26
         }
       ],
       "shopping": [
@@ -10624,7 +10640,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 12.25,
+          "checkoutCost": 13.91,
           "priceStatus": "estimated"
         },
         {
@@ -10634,7 +10650,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.13,
+          "checkoutCost": 6.96,
           "priceStatus": "estimated"
         },
         {
@@ -10644,7 +10660,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 4.29,
+          "checkoutCost": 4.87,
           "priceStatus": "estimated"
         },
         {
@@ -10654,7 +10670,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.45,
+          "checkoutCost": 2.78,
           "priceStatus": "estimated"
         },
         {
@@ -10664,7 +10680,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.15,
+          "checkoutCost": 2.44,
           "priceStatus": "estimated"
         },
         {
@@ -10674,7 +10690,7 @@
           "unit": "cloves",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.22,
+          "checkoutCost": 1.38,
           "priceStatus": "estimated"
         }
       ],
@@ -11150,8 +11166,8 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.55,
-      "checkoutTotal": 23.87,
+      "costPerMeal": 1.85,
+      "checkoutTotal": 28.48,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 630,
@@ -11168,7 +11184,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 10.72
+          "usedCost": 12.79
         },
         {
           "item": "Dry rice",
@@ -11176,7 +11192,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 5.36
+          "usedCost": 6.4
         },
         {
           "item": "Broccoli florets",
@@ -11184,7 +11200,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 3.21
+          "usedCost": 3.83
         },
         {
           "item": "Low-sodium soy sauce",
@@ -11192,7 +11208,7 @@
           "unit": "tbsp",
           "category": "Sauces",
           "note": "",
-          "usedCost": 1.34
+          "usedCost": 1.6
         },
         {
           "item": "Garlic",
@@ -11200,7 +11216,7 @@
           "unit": "cloves",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.07
+          "usedCost": 1.28
         }
       ],
       "shopping": [
@@ -11211,7 +11227,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 11.79,
+          "checkoutCost": 14.07,
           "priceStatus": "estimated"
         },
         {
@@ -11221,7 +11237,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.9,
+          "checkoutCost": 7.04,
           "priceStatus": "estimated"
         },
         {
@@ -11231,7 +11247,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.53,
+          "checkoutCost": 4.21,
           "priceStatus": "estimated"
         },
         {
@@ -11241,7 +11257,7 @@
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.47,
+          "checkoutCost": 1.75,
           "priceStatus": "estimated"
         },
         {
@@ -11251,7 +11267,7 @@
           "unit": "cloves",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.18,
+          "checkoutCost": 1.41,
           "priceStatus": "estimated"
         }
       ],
@@ -11541,8 +11557,8 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.75,
-      "checkoutTotal": 26.95,
+      "costPerMeal": 2.1,
+      "checkoutTotal": 32.34,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 650,
@@ -11559,7 +11575,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 11.95
+          "usedCost": 14.34
         },
         {
           "item": "Dry rice",
@@ -11567,7 +11583,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 5.98
+          "usedCost": 7.18
         },
         {
           "item": "Frozen peas",
@@ -11575,7 +11591,7 @@
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.69
+          "usedCost": 3.23
         },
         {
           "item": "Carrots",
@@ -11583,7 +11599,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.09
+          "usedCost": 2.51
         },
         {
           "item": "Low-sodium chicken broth",
@@ -11591,7 +11607,7 @@
           "unit": "cups",
           "category": "Pantry",
           "note": "",
-          "usedCost": 1.79
+          "usedCost": 2.15
         }
       ],
       "shopping": [
@@ -11602,7 +11618,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 13.14,
+          "checkoutCost": 15.77,
           "priceStatus": "estimated"
         },
         {
@@ -11612,7 +11628,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.58,
+          "checkoutCost": 7.9,
           "priceStatus": "estimated"
         },
         {
@@ -11622,7 +11638,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.96,
+          "checkoutCost": 3.55,
           "priceStatus": "estimated"
         },
         {
@@ -11632,7 +11648,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.3,
+          "checkoutCost": 2.76,
           "priceStatus": "estimated"
         },
         {
@@ -11642,7 +11658,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.97,
+          "checkoutCost": 2.36,
           "priceStatus": "estimated"
         }
       ],
@@ -11672,8 +11688,8 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.65,
-      "checkoutTotal": 25.42,
+      "costPerMeal": 1.95,
+      "checkoutTotal": 30.05,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 660,
@@ -11690,7 +11706,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 9.94
+          "usedCost": 11.75
         },
         {
           "item": "Dry rice",
@@ -11698,7 +11714,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 4.97
+          "usedCost": 5.87
         },
         {
           "item": "Black beans",
@@ -11706,7 +11722,7 @@
           "unit": "cups",
           "category": "Protein",
           "note": "",
-          "usedCost": 3.23
+          "usedCost": 3.82
         },
         {
           "item": "Corn",
@@ -11714,7 +11730,7 @@
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.99
+          "usedCost": 2.35
         },
         {
           "item": "Salsa",
@@ -11722,7 +11738,7 @@
           "unit": "oz",
           "category": "Sauces",
           "note": "",
-          "usedCost": 1.49
+          "usedCost": 1.76
         },
         {
           "item": "Bell peppers",
@@ -11730,7 +11746,7 @@
           "unit": "whole",
           "category": "Produce",
           "note": "",
-          "usedCost": 1.49
+          "usedCost": 1.76
         }
       ],
       "shopping": [
@@ -11741,7 +11757,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 10.93,
+          "checkoutCost": 12.92,
           "priceStatus": "estimated"
         },
         {
@@ -11751,7 +11767,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.47,
+          "checkoutCost": 6.46,
           "priceStatus": "estimated"
         },
         {
@@ -11761,7 +11777,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.55,
+          "checkoutCost": 4.2,
           "priceStatus": "estimated"
         },
         {
@@ -11771,7 +11787,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.19,
+          "checkoutCost": 2.59,
           "priceStatus": "estimated"
         },
         {
@@ -11781,7 +11797,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.64,
+          "checkoutCost": 1.94,
           "priceStatus": "estimated"
         },
         {
@@ -11791,7 +11807,7 @@
           "unit": "whole",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.64,
+          "checkoutCost": 1.94,
           "priceStatus": "estimated"
         }
       ],
@@ -11821,8 +11837,8 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.55,
-      "checkoutTotal": 23.88,
+      "costPerMeal": 1.85,
+      "checkoutTotal": 28.51,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 670,
@@ -11839,7 +11855,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 8.73
+          "usedCost": 10.42
         },
         {
           "item": "Dry rice",
@@ -11847,7 +11863,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 4.99
+          "usedCost": 5.96
         },
         {
           "item": "Eggs",
@@ -11855,7 +11871,7 @@
           "unit": "large",
           "category": "Protein",
           "note": "",
-          "usedCost": 2.99
+          "usedCost": 3.57
         },
         {
           "item": "Frozen peas and carrots",
@@ -11863,7 +11879,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.49
+          "usedCost": 2.97
         },
         {
           "item": "Low-sodium soy sauce",
@@ -11871,7 +11887,7 @@
           "unit": "tbsp",
           "category": "Sauces",
           "note": "",
-          "usedCost": 1.25
+          "usedCost": 1.49
         },
         {
           "item": "Sesame oil",
@@ -11879,7 +11895,7 @@
           "unit": "tbsp",
           "category": "Pantry",
           "note": "",
-          "usedCost": 1.25
+          "usedCost": 1.49
         }
       ],
       "shopping": [
@@ -11890,7 +11906,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.6,
+          "checkoutCost": 11.46,
           "priceStatus": "estimated"
         },
         {
@@ -11900,7 +11916,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.49,
+          "checkoutCost": 6.55,
           "priceStatus": "estimated"
         },
         {
@@ -11910,7 +11926,7 @@
           "unit": "large",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.29,
+          "checkoutCost": 3.93,
           "priceStatus": "estimated"
         },
         {
@@ -11920,7 +11936,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.74,
+          "checkoutCost": 3.27,
           "priceStatus": "estimated"
         },
         {
@@ -11930,7 +11946,7 @@
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.38,
+          "checkoutCost": 1.65,
           "priceStatus": "estimated"
         },
         {
@@ -11940,7 +11956,7 @@
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.38,
+          "checkoutCost": 1.65,
           "priceStatus": "estimated"
         }
       ],
@@ -12117,8 +12133,8 @@
       "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.6,
-      "checkoutTotal": 24.64,
+      "costPerMeal": 1.9,
+      "checkoutTotal": 29.26,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 640,
@@ -12135,7 +12151,7 @@
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 10.67
+          "usedCost": 12.67
         },
         {
           "item": "Dry rice",
@@ -12143,7 +12159,7 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 5.33
+          "usedCost": 6.33
         },
         {
           "item": "Green beans",
@@ -12151,7 +12167,7 @@
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.93
+          "usedCost": 3.48
         },
         {
           "item": "Low-sodium chicken broth",
@@ -12159,7 +12175,7 @@
           "unit": "cups",
           "category": "Pantry",
           "note": "",
-          "usedCost": 1.6
+          "usedCost": 1.9
         },
         {
           "item": "Reduced-fat cheddar",
@@ -12167,7 +12183,7 @@
           "unit": "oz",
           "category": "Dairy",
           "note": "",
-          "usedCost": 1.87
+          "usedCost": 2.22
         }
       ],
       "shopping": [
@@ -12178,7 +12194,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 11.74,
+          "checkoutCost": 13.94,
           "priceStatus": "estimated"
         },
         {
@@ -12188,7 +12204,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.86,
+          "checkoutCost": 6.96,
           "priceStatus": "estimated"
         },
         {
@@ -12198,7 +12214,7 @@
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.22,
+          "checkoutCost": 3.82,
           "priceStatus": "estimated"
         },
         {
@@ -12208,7 +12224,7 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.76,
+          "checkoutCost": 2.09,
           "priceStatus": "estimated"
         },
         {
@@ -12218,7 +12234,7 @@
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.06,
+          "checkoutCost": 2.45,
           "priceStatus": "estimated"
         }
       ],
@@ -12243,6 +12259,6 @@
     "builtInTotal": 82,
     "note": "60 Fuelr Original recipes plus featured recipes. Prices and macros are estimates and dynamically adapt in the app.",
     "budgetBulkCount": 20,
-    "italianCount": 12
+    "italianCount": 16
   }
 }
