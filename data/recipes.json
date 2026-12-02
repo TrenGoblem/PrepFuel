@@ -30,7 +30,7 @@
       "name": "High-Protein Greek Yogurt Crunch Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/15801885/pexels-photo-15801885.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/10421049/pexels-photo-10421049.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Greek yogurt, berries, granola and peanut butter",
       "costPerMeal": 5.58,
@@ -147,14 +147,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/10421049/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "blueberry-protein-overnight-oats",
       "name": "Blueberry Protein Overnight Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/27850091/pexels-photo-27850091.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/27850091/pexels-photo-27850091.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Creamy overnight oats with blueberries",
       "costPerMeal": 5.58,
@@ -289,14 +291,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/27850091/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chocolate-pb-overnight-oats",
       "name": "Chocolate Peanut Butter Overnight Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/36518834/pexels-photo-36518834.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5150130/pexels-photo-5150130.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chocolate oats with banana and peanut butter",
       "costPerMeal": 5.58,
@@ -431,14 +435,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5150130/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "banana-protein-pancakes",
       "name": "Banana Protein Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/31556296/pexels-photo-31556296.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/37359664/pexels-photo-37359664.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Protein pancakes with banana and yogurt",
       "costPerMeal": 5.58,
@@ -555,14 +561,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/37359664/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chocolate-chip-protein-pancakes",
       "name": "Chocolate Chip Protein Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/5419280/pexels-photo-5419280.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/35751129/pexels-photo-35751129.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Protein pancakes with mini chocolate chips",
       "costPerMeal": 5.58,
@@ -679,14 +687,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/35751129/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "berry-cottage-cheese-pancakes",
       "name": "Berry Cottage Cheese Pancakes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/11881477/pexels-photo-11881477.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/15043913/pexels-photo-15043913.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Cottage-cheese pancakes with berries",
       "costPerMeal": 5.58,
@@ -803,14 +813,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/15043913/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-egg-breakfast-burritos",
       "name": "Ground Beef Egg Breakfast Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/5848084/pexels-photo-5848084.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5848084/pexels-photo-5848084.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Egg, turkey, potato and cheese burrito",
       "costPerMeal": 5.58,
@@ -950,14 +962,16 @@
         "burrito"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5848084/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-sausage-egg-potato-bowls",
       "name": "Chicken Sausage Egg Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5182125/pexels-photo-5182125.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Eggs, chicken sausage, potatoes and peppers",
       "costPerMeal": 5.58,
@@ -1092,14 +1106,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5182125/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "spinach-feta-egg-white-wraps",
       "name": "Spinach Feta Egg White Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40747413/pexels-photo-40747413.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Egg whites, spinach and feta wrap",
       "costPerMeal": 5.58,
@@ -1234,14 +1250,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40747413/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "steak-egg-breakfast-hash",
       "name": "Steak & Egg Breakfast Hash",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/13043869/pexels-photo-13043869.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean steak, eggs, potatoes and peppers",
       "costPerMeal": 5.58,
@@ -1376,14 +1394,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/13043869/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "southwest-egg-black-bean-bowls",
       "name": "Southwest Egg & Black Bean Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/22420/pexels-photo-22420.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Eggs, black beans, potatoes, corn and salsa",
       "costPerMeal": 5.58,
@@ -1536,14 +1556,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/22420/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "apple-cinnamon-protein-oats",
       "name": "Apple Cinnamon Protein Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/27850091/pexels-photo-27850091.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/6133457/pexels-photo-6133457.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Protein oats with apples and cinnamon",
       "costPerMeal": 5.58,
@@ -1678,14 +1700,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/6133457/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "strawberry-cheesecake-yogurt-oats",
       "name": "Strawberry Cheesecake Yogurt Oats",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/8805122/pexels-photo-8805122.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/33343732/pexels-photo-33343732.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Strawberry yogurt oats with graham crunch",
       "costPerMeal": 5.58,
@@ -1820,14 +1844,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/33343732/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "pb-banana-yogurt-parfaits",
       "name": "Peanut Butter Banana Yogurt Parfaits",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/15801885/pexels-photo-15801885.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/41063195/pexels-photo-41063195.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Greek yogurt, banana, oats and peanut butter",
       "costPerMeal": 5.58,
@@ -1962,14 +1988,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/41063195/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "ham-egg-cheese-english-muffins",
       "name": "Ham Egg & Cheese English Muffins",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/19471374/pexels-photo-19471374.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/34664636/pexels-photo-34664636.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Two egg-and-ham breakfast sandwiches",
       "costPerMeal": 5.58,
@@ -2104,14 +2132,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/34664636/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-bacon-egg-bagels",
       "name": "Bacon Egg & Cheese Bagels",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/5848088/pexels-photo-5848088.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/27668696/pexels-photo-27668696.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Egg, turkey bacon and cheese bagel",
       "costPerMeal": 5.58,
@@ -2251,14 +2281,16 @@
         "bagel"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/27668696/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "sweet-potato-egg-scramble-bowls",
       "name": "Chicken Sweet Potato Egg Scramble Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/7484560/pexels-photo-7484560.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Egg scramble with sweet potato, turkey and spinach",
       "costPerMeal": 5.58,
@@ -2398,14 +2430,16 @@
         "sweet potato"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/7484560/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "breakfast-fried-rice",
       "name": "Breakfast Fried Rice with Eggs & Pork Sausage",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33376829/pexels-photo-33376829.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/16556117/pexels-photo-16556117.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Rice, egg, turkey sausage and vegetables",
       "costPerMeal": 5.58,
@@ -2563,14 +2597,16 @@
         "rice"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/16556117/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "cinnamon-french-toast-protein-bake",
       "name": "Cinnamon French Toast Protein Bake",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/15043917/pexels-photo-15043917.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Baked French toast with berries and yogurt",
       "costPerMeal": 5.58,
@@ -2723,14 +2759,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/15043917/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "breakfast-quesadillas",
       "name": "Breakfast Quesadillas with Eggs & Chicken Sausage",
       "sourceName": "Fuelr Original",
       "catalogCategory": "breakfast",
-      "photo": "https://images.pexels.com/photos/33074050/pexels-photo-33074050.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/18001761/pexels-photo-18001761.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Egg, chicken sausage, pepper and cheese quesadilla",
       "costPerMeal": 5.58,
@@ -2865,14 +2903,16 @@
       "scaleFactor": 1,
       "mealType": "breakfast",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/18001761/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "buffalo-chicken-mac",
       "name": "Buffalo Chicken Mac & Cheese",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "High-protein buffalo chicken macaroni",
       "costPerMeal": 5.58,
@@ -3007,14 +3047,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/4371845/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-alfredo-broccoli-pasta",
       "name": "Chicken Alfredo Broccoli Pasta",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/9760210/pexels-photo-9760210.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken Alfredo with broccoli",
       "costPerMeal": 5.58,
@@ -3153,14 +3195,16 @@
         "italian"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/9760210/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-bacon-ranch-wraps",
       "name": "Chicken Bacon Ranch Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken, turkey bacon, lettuce and ranch wraps",
       "costPerMeal": 5.58,
@@ -3318,14 +3362,16 @@
         "wrap"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/39994554/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "crispy-chicken-tender-rice-bowls",
       "name": "Crispy Chicken Tender Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/30153914/pexels-photo-30153914.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32287751/pexels-photo-32287751.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Crispy chicken, rice, corn and green beans",
       "costPerMeal": 5.58,
@@ -3460,14 +3506,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32287751/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-quesadillas-salsa-corn",
       "name": "Chicken Quesadillas with Salsa Corn",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/18001759/pexels-photo-18001759.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken and cheese quesadillas with corn",
       "costPerMeal": 5.58,
@@ -3620,14 +3668,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/18001759/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "beef-bean-burritos",
       "name": "Beef & Bean Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40915760/pexels-photo-40915760.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, beans, rice and cheese burrito",
       "costPerMeal": 5.58,
@@ -3780,14 +3830,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40915760/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-taco-burrito-bowls",
       "name": "Ground Beef Taco Burrito Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/17308547/pexels-photo-17308547.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Turkey, rice, black beans, corn and salsa",
       "costPerMeal": 5.58,
@@ -3945,14 +3997,16 @@
         "burrito bowl"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/17308547/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "buffalo-chicken-burritos",
       "name": "Buffalo Chicken Burritos",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/30635714/pexels-photo-30635714.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Buffalo chicken, rice, cheese and crunchy vegetables",
       "costPerMeal": 5.58,
@@ -4105,14 +4159,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/30635714/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "bbq-chicken-mac-bowls",
       "name": "BBQ Chicken Mac Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "BBQ chicken, macaroni, corn and broccoli",
       "costPerMeal": 5.58,
@@ -4247,14 +4303,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/13294544/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "teriyaki-chicken-rice-bowls",
       "name": "Teriyaki Chicken Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/28442544/pexels-photo-28442544.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Teriyaki chicken, rice and mixed vegetables",
       "costPerMeal": 5.58,
@@ -4407,14 +4465,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/24778216/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "honey-garlic-chicken-noodles",
       "name": "Honey Garlic Chicken Noodles",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5192427/pexels-photo-5192427.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken noodles with broccoli and carrots",
       "costPerMeal": 5.58,
@@ -4585,14 +4645,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5192427/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-caesar-pasta-salad",
       "name": "Chicken Caesar Pasta Salad",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/37336685/pexels-photo-37336685.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/9760214/pexels-photo-9760214.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken Caesar pasta salad",
       "costPerMeal": 5.58,
@@ -4745,14 +4807,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/9760214/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-pesto-mozzarella-sandwiches",
       "name": "Chicken Pesto Mozzarella Sandwiches",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40690546/pexels-photo-40690546.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Turkey pesto sandwiches with spinach and tomato",
       "costPerMeal": 5.58,
@@ -4910,14 +4974,16 @@
         "italian"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40690546/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "philly-cheesesteak-rice-bowls",
       "name": "Philly Cheesesteak Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40646219/pexels-photo-40646219.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, rice, peppers, onions and provolone",
       "costPerMeal": 5.58,
@@ -5052,14 +5118,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40646219/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "cheeseburger-wraps",
       "name": "Cheeseburger Wraps",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/30270640/pexels-photo-30270640.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, cheese and burger vegetables in wraps",
       "costPerMeal": 5.58,
@@ -5212,14 +5280,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/30270640/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "greek-chicken-pita-bowls",
       "name": "Greek Chicken Pita Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Greek chicken, pita, rice and cucumber tomato salad",
       "costPerMeal": 5.58,
@@ -5372,14 +5442,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/6066052/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-fajita-burrito-bowls",
       "name": "Chicken Fajita Burrito Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/24738519/pexels-photo-24738519.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Fajita chicken, rice, beans and peppers",
       "costPerMeal": 5.58,
@@ -5532,14 +5604,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/24738519/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "beef-enchilada-rice-bowls",
       "name": "Ground Beef Enchilada Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/14846853/pexels-photo-14846853.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, enchilada rice, beans and peppers",
       "costPerMeal": 5.58,
@@ -5674,14 +5748,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/14846853/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "tuna-pasta-power-bowls",
       "name": "Tuna Pasta Power Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/40798215/pexels-photo-40798215.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/36895293/pexels-photo-36895293.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Tuna pasta with peas, spinach and yogurt dressing",
       "costPerMeal": 5.58,
@@ -5834,14 +5910,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/36895293/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-parmesan-pasta-bowls",
       "name": "Chicken Parmesan Pasta Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "photo": "https://images.pexels.com/photos/40867456/pexels-photo-40867456.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/12738628/pexels-photo-12738628.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Breaded chicken, marinara, pasta and broccoli",
       "costPerMeal": 5.58,
@@ -5980,14 +6058,16 @@
         "italian"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/12738628/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "lemon-pepper-chicken-rice-broccoli",
       "name": "Lemon Pepper Chicken Rice & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5836771/pexels-photo-5836771.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken, rice and broccoli",
       "costPerMeal": 5.58,
@@ -6122,14 +6202,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5836771/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "garlic-herb-chicken-potatoes-green-beans",
       "name": "Garlic Herb Chicken Potatoes & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/9220890/pexels-photo-9220890.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken, roasted potatoes and green beans",
       "costPerMeal": 5.58,
@@ -6264,14 +6346,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/9220890/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "ground-beef-rice-broccoli",
       "name": "Ground Beef Rice & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/4929692/pexels-photo-4929692.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, rice and broccoli",
       "costPerMeal": 5.58,
@@ -6424,14 +6508,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/4929692/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "ground-beef-potatoes-green-beans",
       "name": "Ground Beef Potatoes & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, roasted potatoes and green beans",
       "costPerMeal": 5.58,
@@ -6584,14 +6670,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40867449/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-meatballs-marinara-pasta-zucchini",
       "name": "Beef Meatballs Marinara Pasta & Zucchini",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/19119681/pexels-photo-19119681.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/21517328/pexels-photo-21517328.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Turkey meatballs, pasta, marinara and zucchini",
       "costPerMeal": 5.58,
@@ -6750,14 +6838,16 @@
         "pasta"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/21517328/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "steak-rice-peppers-broccoli",
       "name": "Steak Rice Peppers & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/31299650/pexels-photo-31299650.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32167344/pexels-photo-32167344.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean steak, rice, peppers and broccoli",
       "costPerMeal": 5.58,
@@ -6910,14 +7000,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32167344/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "honey-garlic-salmon-rice-green-beans",
       "name": "Honey Garlic Salmon Rice & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/14542171/pexels-photo-14542171.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/20182307/pexels-photo-20182307.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Salmon, rice and green beans",
       "costPerMeal": 5.58,
@@ -7070,14 +7162,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/20182307/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "teriyaki-beef-rice-stir-fry",
       "name": "Teriyaki Beef Rice Stir-Fry",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/11787138/pexels-photo-11787138.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/31299650/pexels-photo-31299650.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, rice and stir-fry vegetables",
       "costPerMeal": 5.58,
@@ -7230,14 +7324,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/31299650/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "taco-beef-potato-bowls",
       "name": "Taco Beef Potato Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/29064083/pexels-photo-29064083.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Taco beef, potatoes, peppers and corn",
       "costPerMeal": 5.58,
@@ -7390,14 +7486,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/29064083/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-sweet-potato-broccoli",
       "name": "Chicken Sweet Potato & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5956828/pexels-photo-5956828.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken, sweet potato and broccoli",
       "costPerMeal": 5.58,
@@ -7532,14 +7630,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5956828/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "cajun-chicken-rice-green-beans",
       "name": "Cajun Chicken Rice & Green Beans",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/18469435/pexels-photo-18469435.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Cajun chicken, rice and green beans",
       "costPerMeal": 5.58,
@@ -7674,14 +7774,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/18469435/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-chili-rice-bowls",
       "name": "Ground Beef Chili Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/7111387/pexels-photo-7111387.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Turkey chili over rice",
       "costPerMeal": 5.58,
@@ -7857,14 +7959,16 @@
         "chili"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/7111387/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "beef-bulgogi-rice-bowl",
       "name": "Beef Bulgogi Rice Bowl",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/5836628/pexels-photo-5836628.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/26341190/pexels-photo-26341190.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean bulgogi-style beef, jasmine rice, broccoli and carrots",
       "costPerMeal": 5.58,
@@ -8089,14 +8193,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/26341190/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "garlic-parmesan-chicken-orzo-spinach",
       "name": "Garlic Parmesan Chicken Orzo & Spinach",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/30635703/pexels-photo-30635703.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken, orzo, spinach and parmesan",
       "costPerMeal": 5.58,
@@ -8253,14 +8359,16 @@
         "italian"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/30635703/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "lean-beef-meatballs-mashed-potatoes-peas",
       "name": "Lean Beef Meatballs Mashed Potatoes & Peas",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/25315519/pexels-photo-25315519.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/6545674/pexels-photo-6545674.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Beef meatballs, mashed potatoes and peas",
       "costPerMeal": 5.58,
@@ -8413,14 +8521,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/6545674/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-burger-potato-bowls-broccoli",
       "name": "Beef Burger Potato Bowls & Broccoli",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32390722/pexels-photo-32390722.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Turkey burger crumbles, potatoes and broccoli",
       "costPerMeal": 5.58,
@@ -8578,14 +8688,16 @@
         "burger bowl"
       ],
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32390722/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-curry-rice-peas-carrots",
       "name": "Chicken Curry Rice Peas & Carrots",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/36086703/pexels-photo-36086703.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32056777/pexels-photo-32056777.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Chicken curry, rice, peas and carrots",
       "costPerMeal": 5.58,
@@ -8738,14 +8850,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32056777/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "salmon-potatoes-asparagus",
       "name": "Salmon Potatoes & Asparagus",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/36009489/pexels-photo-36009489.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/20182290/pexels-photo-20182290.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Roasted salmon, potatoes and asparagus",
       "costPerMeal": 5.58,
@@ -8880,14 +8994,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/20182290/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "beef-burrito-bowls-veg",
       "name": "Beef Burrito Bowls with Beans Peppers & Corn",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/36989888/pexels-photo-36989888.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/28573021/pexels-photo-28573021.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Lean beef, rice, beans, peppers and corn",
       "costPerMeal": 5.58,
@@ -9040,14 +9156,16 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/28573021/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "greek-chicken-rice-tzatziki",
       "name": "Greek Chicken Rice Tzatziki Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32810337/pexels-photo-32810337.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Greek chicken, rice, cucumber tomato salad and tzatziki",
       "costPerMeal": 5.58,
@@ -9200,13 +9318,15 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32810337/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "hot-honey-steak-hash-brown-burritos",
       "name": "Hot Honey Steak Hash Brown Burritos",
       "sourceName": "Noah Perlo Fit",
-      "photo": "https://images.pexels.com/photos/10837796/pexels-photo-10837796.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5848092/pexels-photo-5848092.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "1 extra-loaded large burrito",
       "costPerMeal": 5.58,
@@ -9373,13 +9493,15 @@
       "mealType": "main",
       "catalogCategory": "featured",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5848092/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "buffalo-chicken-subs",
       "name": "Loaded Buffalo Chicken Subs",
       "sourceName": "Noah Perlo Fit",
-      "photo": "https://images.pexels.com/photos/15010305/pexels-photo-15010305.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/7595073/pexels-photo-7595073.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "2 heavily stuffed sub segments per meal",
       "costPerMeal": 5.58,
@@ -9530,7 +9652,9 @@
       "mealType": "main",
       "catalogCategory": "featured",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/7595073/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-beef-bolognese",
@@ -9546,7 +9670,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/12214722/pexels-photo-12214722.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/35870365/pexels-photo-35870365.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.95,
@@ -9699,7 +9823,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/35870365/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "turkey-baked-ziti-bulk",
@@ -9715,7 +9841,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/36591295/pexels-photo-36591295.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/7768233/pexels-photo-7768233.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.75,
@@ -9850,7 +9976,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/7768233/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-alfredo-bake-bulk",
@@ -9866,7 +9994,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/31779545/pexels-photo-31779545.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -10001,7 +10129,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/31779545/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "italian-chicken-potatoes-green-beans",
@@ -10017,7 +10147,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/18446103/pexels-photo-18446103.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -10152,7 +10282,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/18446103/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-pesto-penne-broccoli",
@@ -10168,7 +10300,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/4730680/pexels-photo-4730680.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.25,
@@ -10285,7 +10417,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/4371845/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "pork-sausage-peppers-penne",
@@ -10302,7 +10436,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/30323136/pexels-photo-30323136.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/32287751/pexels-photo-32287751.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -10437,7 +10571,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/32287751/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "beef-marinara-pasta-pot",
@@ -10453,7 +10589,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/40798215/pexels-photo-40798215.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/34382330/pexels-photo-34382330.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.75,
@@ -10588,7 +10724,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/34382330/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "lasagna-bowl-skillet",
@@ -10604,7 +10742,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/12214722/pexels-photo-12214722.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/4661987/pexels-photo-4661987.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.65,
@@ -10739,7 +10877,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/4661987/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-white-bean-tomato-pasta",
@@ -10756,7 +10896,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/37336685/pexels-photo-37336685.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/9760210/pexels-photo-9760210.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -10891,7 +11031,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/9760210/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "cheesy-beef-spinach-rigatoni",
@@ -10907,7 +11049,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/36591295/pexels-photo-36591295.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/19193027/pexels-photo-19193027.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.85,
@@ -11042,7 +11184,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/19193027/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "chicken-parmesan-rice-bowls",
@@ -11058,7 +11202,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/5836771/pexels-photo-5836771.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.05,
@@ -11193,7 +11337,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/13294544/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "creamy-tomato-chicken-pasta",
@@ -11209,7 +11355,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/40867456/pexels-photo-40867456.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5192427/pexels-photo-5192427.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.1,
@@ -11344,7 +11490,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5192427/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-chicken-rice-broccoli-pot",
@@ -11359,7 +11507,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/24738519/pexels-photo-24738519.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/30635714/pexels-photo-30635714.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.85,
@@ -11476,7 +11624,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/30635714/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-ground-beef-rice-beans",
@@ -11492,7 +11642,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/31282323/pexels-photo-31282323.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.45,
@@ -11609,7 +11759,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/31282323/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-ground-beef-potato-skillet",
@@ -11624,7 +11776,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/37290956/pexels-photo-37290956.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/40915760/pexels-photo-40915760.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.5,
@@ -11741,7 +11893,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/40915760/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-turkey-rice-peas",
@@ -11756,7 +11910,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/30635713/pexels-photo-30635713.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.95,
@@ -11873,7 +12027,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/24778216/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-chicken-bean-burrito-bowls",
@@ -11889,7 +12045,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/39994554/pexels-photo-39994554.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.95,
@@ -12024,7 +12180,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/6066052/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-chicken-egg-fried-rice",
@@ -12040,7 +12198,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/24738519/pexels-photo-24738519.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.85,
@@ -12175,7 +12333,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/24738519/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-beef-macaroni-tomato",
@@ -12190,7 +12350,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/30323136/pexels-photo-30323136.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/6287520/pexels-photo-6287520.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 2.35,
@@ -12325,7 +12485,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/6287520/",
+      "photoStatus": "free-stock-photo"
     },
     {
       "id": "budget-chicken-rice-green-bean-casserole",
@@ -12340,7 +12502,7 @@
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/6066052/pexels-photo-6066052.jpeg?auto=compress&cs=tinysrgb&w=900",
+      "photo": "https://images.pexels.com/photos/5956831/pexels-photo-5956831.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.9,
@@ -12457,7 +12619,9 @@
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
-      "photoLicense": "Pexels free use"
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/5956831/",
+      "photoStatus": "free-stock-photo"
     }
   ],
   "cookbook": {
@@ -12473,5 +12637,10 @@
     "budgetBulkCount": 20,
     "italianCount": 16,
     "realPhotoCount": 82
+  },
+  "photoLibrary": {
+    "provider": "Pexels",
+    "license": "Pexels License",
+    "note": "Real-food stock photography selected to visually match each recipe. Photos are free for app/commercial use under the Pexels License; exact prepared results vary."
   }
 }
