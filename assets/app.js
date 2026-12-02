@@ -1627,6 +1627,13 @@ function renderOnboarding(){
   return shell(`<div class="onboard-finish"><div class="finish-school" style="--finish-primary:${s.primary};--finish-secondary:${s.secondary};--finish-on:${s.onPrimary}"><span>${s.abbr}</span></div><div class="eyebrow">05 · Ready</div><h1>Your Fuelr is <span class="accent">ready.</span></h1><p>${esc(s.name)} theme. ${weeklyMealTarget()} prepared meals each week. ${money(mealTarget())} per-meal target.</p><div class="finish-stat"><span>YOUR MEAL CAP</span><strong>${money(mealTarget())}</strong><small>Fuelr will optimize every recipe around this target.</small></div><button class="btn primary onboard-main" data-finish-onboarding="1">Enter Fuelr →</button></div>`);
 }
 
+function creatorSourceBlock(r){
+  if(!r?.creatorHandle) return '';
+  const label=esc(r.sourceName||r.creatorHandle);
+  const note=esc(r.creatorAttribution||'Adapted for Fuelr meal planning.');
+  const link=r.sourceUrl ? '<a href="'+esc(r.sourceUrl)+'" target="_blank" rel="noopener noreferrer">View original ↗</a>' : '';
+  return '<div class="creator-source"><div><span>CREATOR RECIPE</span><strong>'+label+'</strong><small>'+note+'</small></div>'+link+'</div>';
+}
 function renderRecipeDetail(r){
   const photo=r.photo?esc(r.photo):'assets/meal-placeholder.svg';
   const selectedCount=planFor(r.id);
@@ -1651,6 +1658,7 @@ function renderRecipeDetail(r){
         <div class="eyebrow">Fuelr optimized · ${type==='breakfast'?'Breakfast':'Lunch / Dinner'}</div>
         <div class="detail-title-row"><h1>${esc(r.name)}</h1><button class="detail-favorite ${isFavorite(r.id)?'active':''}" data-favorite-id="${esc(r.id)}">♥ ${isFavorite(r.id)?'Favorited':'Favorite'}</button></div>
         <p>${r.optimizationNote?esc(r.optimizationNote):'Optimized toward your current meal cap while protecting quality, protein, carbs and useful food volume.'}</p>
+        ${creatorSourceBlock(r)}
         <div class="meal-count-actions detail-count-actions" aria-label="Choose meal count">${buttons}</div>
         <div class="optimize-strip">
           <span>YOUR MEAL CAP</span>
