@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "updatedAt": "2026-12-02",
   "optimizationPolicy": {
     "weeklyMealOptions": [
@@ -3367,148 +3367,296 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "crispy-chicken-tender-rice-bowls",
-      "name": "Crispy Chicken Tender Rice Bowls",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-lemon-butter-chicken-prep",
+      "name": "Lemon Butter Chicken Rice & Broccoli",
+      "sourceName": "CookingForGains",
       "catalogCategory": "lunch",
       "photo": "https://images.pexels.com/photos/32287751/pexels-photo-32287751.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Crispy chicken, rice, corn and green beans",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.39,
-      "priceStatus": "Fuelr estimate — not live store pricing",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 2.55,
+      "checkoutTotal": 39.26,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 780,
-        "protein": 58,
-        "carbs": 101,
-        "fat": 16
+        "calories": 530,
+        "protein": 62,
+        "carbs": 39,
+        "fat": 15.4
       },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "Chicken breast tenderloins",
-          "quantity": "6.125",
+          "item": "Chicken breast",
+          "quantity": "7",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 26.94
+          "usedCost": 13.73
         },
         {
-          "item": "Panko breadcrumbs",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Grains",
+          "item": "Broccoli",
+          "quantity": "56",
+          "unit": "oz",
+          "category": "Produce",
           "note": "",
-          "usedCost": 13.47
+          "usedCost": 3.43
         },
         {
           "item": "Dry rice",
-          "quantity": "7",
-          "unit": "cups",
+          "quantity": "2.33",
+          "unit": "cup",
           "category": "Grains",
           "note": "",
-          "usedCost": 13.47
+          "usedCost": 6.87
         },
         {
-          "item": "Corn",
-          "quantity": "7",
-          "unit": "cups",
+          "item": "Plain Greek yogurt",
+          "quantity": "1166.67",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.43
+        },
+        {
+          "item": "Minced garlic",
+          "quantity": "70",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 8.98
+          "usedCost": 1.37
         },
         {
-          "item": "Green beans",
-          "quantity": "7",
-          "unit": "lb",
+          "item": "Lemon juice",
+          "quantity": "116.67",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 8.98
+          "usedCost": 1.37
         },
         {
-          "item": "Greek-yogurt dipping sauce",
-          "quantity": "28",
-          "unit": "oz",
-          "category": "Sauces",
+          "item": "Light butter",
+          "quantity": "116.67",
+          "unit": "g",
+          "category": "Dairy",
           "note": "",
-          "usedCost": 6.29
+          "usedCost": 2.06
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "70",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 2.4
+        },
+        {
+          "item": "Lemon pepper seasoning",
+          "quantity": "14",
+          "unit": "g",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.03
         }
       ],
       "shopping": [
         {
-          "item": "Chicken breast tenderloins",
+          "item": "Chicken breast",
           "category": "Protein",
-          "buyQuantity": "6.125",
+          "buyQuantity": "7",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 29.1,
+          "checkoutCost": 15.1,
           "priceStatus": "estimated"
         },
         {
-          "item": "Panko breadcrumbs",
-          "category": "Grains",
-          "buyQuantity": "7",
-          "unit": "cups",
+          "item": "Broccoli",
+          "category": "Produce",
+          "buyQuantity": "56",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 14.55,
+          "checkoutCost": 3.77,
           "priceStatus": "estimated"
         },
         {
           "item": "Dry rice",
           "category": "Grains",
-          "buyQuantity": "7",
-          "unit": "cups",
+          "buyQuantity": "2.33",
+          "unit": "cup",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 14.55,
+          "checkoutCost": 7.56,
           "priceStatus": "estimated"
         },
         {
-          "item": "Corn",
+          "item": "Plain Greek yogurt",
+          "category": "Dairy",
+          "buyQuantity": "1166.67",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.77,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Minced garlic",
           "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "cups",
+          "buyQuantity": "70",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.7,
+          "checkoutCost": 1.51,
           "priceStatus": "estimated"
         },
         {
-          "item": "Green beans",
+          "item": "Lemon juice",
           "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "lb",
+          "buyQuantity": "116.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.7,
+          "checkoutCost": 1.51,
           "priceStatus": "estimated"
         },
         {
-          "item": "Greek-yogurt dipping sauce",
-          "category": "Sauces",
-          "buyQuantity": "28",
-          "unit": "oz",
+          "item": "Light butter",
+          "category": "Dairy",
+          "buyQuantity": "116.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.79,
+          "checkoutCost": 2.27,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "70",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.64,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Lemon pepper seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "14",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.13,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook rice according to package directions. Base method for Crispy Chicken Tender Rice Bowls.",
-        "Cook protein and vegetables separately until done and crisp-tender.",
-        "Divide rice, protein, vegetables and sauce evenly.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Season and pan-cook the chicken until browned and cooked through, then chop it into bite-size pieces.",
+        "Steam the broccoli and cook the rice.",
+        "Mix Greek yogurt, garlic, lemon juice, melted light butter and Parmesan into a creamy lemon-butter sauce.",
+        "Combine chicken, broccoli, rice and sauce, then divide evenly into containers."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/32287751/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://www.youtube.com/watch?v=giFm6tpTyCs",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "cuisine": null,
+      "tags": [
+        "cookingforgains",
+        "creator-recipe",
+        "chicken",
+        "rice",
+        "broccoli",
+        "lemon butter"
+      ],
+      "budgetTier": "bulk",
+      "maxUpScale": 1.5,
+      "original": {
+        "servings": 6,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "Chicken breast",
+            "quantity": "3",
+            "unit": "lb",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Broccoli",
+            "quantity": "24",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Dry rice",
+            "quantity": "1",
+            "unit": "cup",
+            "category": "Grains",
+            "note": ""
+          },
+          {
+            "item": "Plain Greek yogurt",
+            "quantity": "500",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Minced garlic",
+            "quantity": "30",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Lemon juice",
+            "quantity": "50",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Light butter",
+            "quantity": "50",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Parmesan cheese",
+            "quantity": "30",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Lemon pepper seasoning",
+            "quantity": "6",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "3 lb Chicken breast",
+          "24 oz Broccoli",
+          "1 cup Dry rice",
+          "500 g Plain Greek yogurt",
+          "30 g Minced garlic",
+          "50 g Lemon juice",
+          "50 g Light butter",
+          "30 g Parmesan cheese",
+          "6 g Lemon pepper seasoning"
+        ]
+      }
     },
     {
       "id": "chicken-quesadillas-salsa-corn",
@@ -5753,166 +5901,296 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "tuna-pasta-power-bowls",
-      "name": "Tuna Pasta Power Bowls",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-creamy-buffalo-chicken-protein-pasta",
+      "name": "Creamy Buffalo Chicken Protein Pasta",
+      "sourceName": "CookingForGains",
       "catalogCategory": "lunch",
       "photo": "https://images.pexels.com/photos/36895293/pexels-photo-36895293.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Tuna pasta with peas, spinach and yogurt dressing",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.39,
-      "priceStatus": "Fuelr estimate — not live store pricing",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 2.75,
+      "checkoutTotal": 42.33,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 690,
-        "protein": 52,
-        "carbs": 82,
-        "fat": 16
+        "calories": 470,
+        "protein": 49,
+        "carbs": 52,
+        "fat": 8
       },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "Canned tuna in water, drained",
-          "quantity": "98",
-          "unit": "oz",
+          "item": "Chicken breast",
+          "quantity": "2.33",
+          "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 23.92
+          "usedCost": 13.87
         },
         {
-          "item": "Dry pasta",
-          "quantity": "7",
-          "unit": "lb",
+          "item": "Beef bacon",
+          "quantity": "23.33",
+          "unit": "slices",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 4.16
+        },
+        {
+          "item": "Protein pasta",
+          "quantity": "32.67",
+          "unit": "oz",
           "category": "Grains",
           "note": "",
-          "usedCost": 11.96
+          "usedCost": 6.94
         },
         {
-          "item": "Frozen peas",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 7.97
-        },
-        {
-          "item": "Spinach",
-          "quantity": "28",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 7.97
-        },
-        {
-          "item": "Nonfat Greek yogurt",
-          "quantity": "56",
-          "unit": "oz",
+          "item": "Fat-free mozzarella",
+          "quantity": "8.17",
+          "unit": "servings",
           "category": "Dairy",
           "note": "",
-          "usedCost": 12.76
+          "usedCost": 2.77
         },
         {
-          "item": "Light mayonnaise",
-          "quantity": "21",
-          "unit": "tbsp",
-          "category": "Sauces",
+          "item": "Fat-free cheddar",
+          "quantity": "8.17",
+          "unit": "servings",
+          "category": "Dairy",
           "note": "",
-          "usedCost": 5.58
+          "usedCost": 2.77
         },
         {
-          "item": "Celery",
-          "quantity": "14",
-          "unit": "cups",
+          "item": "Onions",
+          "quantity": "18.67",
+          "unit": "oz",
           "category": "Produce",
           "note": "",
-          "usedCost": 7.97
+          "usedCost": 1.73
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "quantity": "2.33",
+          "unit": "cup",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 2.77
+        },
+        {
+          "item": "Buffalo hot sauce",
+          "quantity": "186.67",
+          "unit": "g",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 2.43
+        },
+        {
+          "item": "Poultry seasoning",
+          "quantity": "23.33",
+          "unit": "g",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.04
         }
       ],
       "shopping": [
         {
-          "item": "Canned tuna in water, drained",
+          "item": "Chicken breast",
           "category": "Protein",
-          "buyQuantity": "98",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 25.83,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry pasta",
-          "category": "Grains",
-          "buyQuantity": "7",
+          "buyQuantity": "2.33",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 12.92,
+          "checkoutCost": 15.26,
           "priceStatus": "estimated"
         },
         {
-          "item": "Frozen peas",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "cups",
+          "item": "Beef bacon",
+          "category": "Protein",
+          "buyQuantity": "23.33",
+          "unit": "slices",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 8.61,
+          "checkoutCost": 4.58,
           "priceStatus": "estimated"
         },
         {
-          "item": "Spinach",
-          "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 8.61,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Nonfat Greek yogurt",
-          "category": "Dairy",
-          "buyQuantity": "56",
+          "item": "Protein pasta",
+          "category": "Grains",
+          "buyQuantity": "32.67",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 13.78,
+          "checkoutCost": 7.63,
           "priceStatus": "estimated"
         },
         {
-          "item": "Light mayonnaise",
-          "category": "Sauces",
-          "buyQuantity": "21",
-          "unit": "tbsp",
+          "item": "Fat-free mozzarella",
+          "category": "Dairy",
+          "buyQuantity": "8.17",
+          "unit": "servings",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.03,
+          "checkoutCost": 3.05,
           "priceStatus": "estimated"
         },
         {
-          "item": "Celery",
+          "item": "Fat-free cheddar",
+          "category": "Dairy",
+          "buyQuantity": "8.17",
+          "unit": "servings",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.05,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Onions",
           "category": "Produce",
-          "buyQuantity": "14",
-          "unit": "cups",
+          "buyQuantity": "18.67",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 8.61,
+          "checkoutCost": 1.9,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "category": "Dairy",
+          "buyQuantity": "2.33",
+          "unit": "cup",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.05,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Buffalo hot sauce",
+          "category": "Sauces",
+          "buyQuantity": "186.67",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.67,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Poultry seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "23.33",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.14,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook pasta to al dente, rinse briefly to stop cooking, and cool. Base method for Tuna Pasta Power Bowls.",
-        "Cook or prepare the protein, then combine with vegetables and dressing.",
-        "Fold in the pasta and divide evenly. Refrigerate until serving.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Cook the protein pasta until just tender, then drain.",
+        "Cube and season the chicken. Chop the beef bacon and cook both together until the chicken is fully done.",
+        "Combine the pasta, chicken, bacon, cheeses, onion, Greek yogurt and buffalo sauce.",
+        "Mix until evenly coated and portion into meal-prep containers."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/36895293/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://ttanon.com/%40cookingforgains/video/7665448394982313230",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "cuisine": null,
+      "tags": [
+        "cookingforgains",
+        "creator-recipe",
+        "chicken",
+        "pasta",
+        "buffalo",
+        "high-protein"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.5,
+      "original": {
+        "servings": 6,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "Chicken breast",
+            "quantity": "1",
+            "unit": "lb",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Beef bacon",
+            "quantity": "10",
+            "unit": "slices",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Protein pasta",
+            "quantity": "14",
+            "unit": "oz",
+            "category": "Grains",
+            "note": ""
+          },
+          {
+            "item": "Fat-free mozzarella",
+            "quantity": "3.5",
+            "unit": "servings",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Fat-free cheddar",
+            "quantity": "3.5",
+            "unit": "servings",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Onions",
+            "quantity": "8",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Plain Greek yogurt",
+            "quantity": "1",
+            "unit": "cup",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Buffalo hot sauce",
+            "quantity": "80",
+            "unit": "g",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Poultry seasoning",
+            "quantity": "10",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "1 lb Chicken breast",
+          "10 slices Beef bacon",
+          "14 oz Protein pasta",
+          "3.5 servings Fat-free mozzarella",
+          "3.5 servings Fat-free cheddar",
+          "8 oz Onions",
+          "1 cup Plain Greek yogurt",
+          "80 g Buffalo hot sauce",
+          "10 g Poultry seasoning"
+        ]
+      }
     },
     {
       "id": "chicken-parmesan-pasta-bowls",
@@ -6531,159 +6809,195 @@
       ]
     },
     {
-      "id": "ground-beef-potatoes-green-beans",
-      "name": "Loaded Cheeseburger Potato Bowls",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-big-mac-potato-bowls",
+      "name": "Big Mac Potato Bowls",
+      "sourceName": "CookingForGains",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/40867449/pexels-photo-40867449.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Lean beef, roasted potatoes and green beans",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.41,
-      "priceStatus": "Fuelr estimate — not live store pricing",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 3.65,
+      "checkoutTotal": 56.22,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 770,
-        "protein": 55,
-        "carbs": 75,
-        "fat": 25
+        "calories": 980,
+        "protein": 119,
+        "carbs": 90,
+        "fat": 19
       },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "93% lean ground beef",
-          "quantity": "6.125",
-          "unit": "lb",
+          "item": "96/4 lean ground beef",
+          "quantity": "112",
+          "unit": "oz",
           "category": "Protein",
           "note": "",
-          "usedCost": 29.48
+          "usedCost": 19.47
         },
         {
-          "item": "Gold potatoes",
-          "quantity": "12.25",
-          "unit": "lb",
+          "item": "White onions",
+          "quantity": "466.67",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 9.83
+          "usedCost": 2.92
         },
         {
-          "item": "Shredded lettuce",
-          "quantity": "10.5",
-          "unit": "lb",
+          "item": "White potatoes",
+          "quantity": "4666.67",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 9.83
+          "usedCost": 9.73
         },
         {
-          "item": "Reduced-fat cheddar",
-          "quantity": "14",
-          "unit": "tbsp",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 5.9
-        },
-        {
-          "item": "Burger sauce",
-          "quantity": "28",
-          "unit": "cloves",
+          "item": "Pico de gallo",
+          "quantity": "921.67",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 9.83
+          "usedCost": 3.89
         },
         {
-          "item": "Pickles",
-          "quantity": "14",
-          "unit": "tbsp",
+          "item": "Fat-free cheddar",
+          "quantity": "2.33",
+          "unit": "bag",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 4.87
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "quantity": "560",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.89
+        },
+        {
+          "item": "Light mayonnaise",
+          "quantity": "70",
+          "unit": "g",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 2.43
+        },
+        {
+          "item": "Sweet relish",
+          "quantity": "233.33",
+          "unit": "g",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 1.95
+        },
+        {
+          "item": "Paprika garlic onion seasoning",
+          "quantity": "46.67",
+          "unit": "g",
           "category": "Seasoning",
           "note": "",
-          "usedCost": 3.44
-        },
-        {
-          "item": "Onions",
-          "quantity": "7",
-          "unit": "large",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 9.83
+          "usedCost": 1.95
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground beef",
+          "item": "96/4 lean ground beef",
           "category": "Protein",
-          "buyQuantity": "6.125",
-          "unit": "lb",
+          "buyQuantity": "112",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 31.84,
+          "checkoutCost": 21.42,
           "priceStatus": "estimated"
         },
         {
-          "item": "Gold potatoes",
+          "item": "White onions",
           "category": "Produce",
-          "buyQuantity": "12.25",
-          "unit": "lb",
+          "buyQuantity": "466.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 10.62,
+          "checkoutCost": 3.21,
           "priceStatus": "estimated"
         },
         {
-          "item": "Shredded lettuce",
+          "item": "White potatoes",
           "category": "Produce",
-          "buyQuantity": "10.5",
-          "unit": "lb",
+          "buyQuantity": "4666.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 10.62,
+          "checkoutCost": 10.7,
           "priceStatus": "estimated"
         },
         {
-          "item": "Reduced-fat cheddar",
-          "category": "Pantry",
-          "buyQuantity": "14",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 6.37,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Burger sauce",
+          "item": "Pico de gallo",
           "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "cloves",
+          "buyQuantity": "921.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 10.62,
+          "checkoutCost": 4.28,
           "priceStatus": "estimated"
         },
         {
-          "item": "Pickles",
+          "item": "Fat-free cheddar",
+          "category": "Dairy",
+          "buyQuantity": "2.33",
+          "unit": "bag",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.36,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Plain Greek yogurt",
+          "category": "Dairy",
+          "buyQuantity": "560",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.28,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Light mayonnaise",
+          "category": "Sauces",
+          "buyQuantity": "70",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.67,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Sweet relish",
+          "category": "Sauces",
+          "buyQuantity": "233.33",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.15,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Paprika garlic onion seasoning",
           "category": "Seasoning",
-          "buyQuantity": "14",
-          "unit": "tbsp",
+          "buyQuantity": "46.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.72,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Onions",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "large",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 10.62,
+          "checkoutCost": 2.15,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Season and cook the protein until browned and cooked through. Base method for Ground Beef Potatoes & Green Beans.",
-        "Roast or steam the starch and vegetables until tender.",
-        "Divide protein, starch and vegetables evenly so every container is complete.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Brown the lean beef with diced onion and burger-style seasonings.",
+        "Roast the diced potatoes until browned and tender.",
+        "Mix Greek yogurt, light mayo, relish and seasonings into a lighter burger sauce.",
+        "Build each bowl with potatoes, beef, pico, cheddar and sauce."
       ],
       "scaleFactor": 1,
       "mealType": "main",
@@ -6692,10 +7006,99 @@
       "photoSourceUrl": "https://www.pexels.com/photo/40867449/",
       "photoStatus": "free-stock-photo",
       "tags": [
+        "cookingforgains",
+        "creator-recipe",
         "beef",
         "potatoes",
-        "cheeseburger"
-      ]
+        "burger bowl",
+        "big mac"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=Oe75nJ8Lshc",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "cuisine": null,
+      "budgetTier": null,
+      "maxUpScale": 1.5,
+      "original": {
+        "servings": 6,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "96/4 lean ground beef",
+            "quantity": "48",
+            "unit": "oz",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "White onions",
+            "quantity": "200",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "White potatoes",
+            "quantity": "2000",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Pico de gallo",
+            "quantity": "395",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Fat-free cheddar",
+            "quantity": "1",
+            "unit": "bag",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Plain Greek yogurt",
+            "quantity": "240",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Light mayonnaise",
+            "quantity": "30",
+            "unit": "g",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Sweet relish",
+            "quantity": "100",
+            "unit": "g",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Paprika garlic onion seasoning",
+            "quantity": "20",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "48 oz 96/4 lean ground beef",
+          "200 g White onions",
+          "2000 g White potatoes",
+          "395 g Pico de gallo",
+          "1 bag Fat-free cheddar",
+          "240 g Plain Greek yogurt",
+          "30 g Light mayonnaise",
+          "100 g Sweet relish",
+          "20 g Paprika garlic onion seasoning"
+        ]
+      }
     },
     {
       "id": "turkey-meatballs-marinara-pasta-zucchini",
@@ -6863,168 +7266,6 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/21517328/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
-      "id": "steak-rice-peppers-broccoli",
-      "name": "Steak Rice Peppers & Broccoli",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/32167344/pexels-photo-32167344.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Lean steak, rice, peppers and broccoli",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.39,
-      "priceStatus": "Fuelr estimate — not live store pricing",
-      "macros": {
-        "calories": 800,
-        "protein": 61,
-        "carbs": 88,
-        "fat": 22
-      },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
-      "ingredients": [
-        {
-          "item": "Lean sirloin steak",
-          "quantity": "6.125",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 26.63
-        },
-        {
-          "item": "Dry rice",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 13.32
-        },
-        {
-          "item": "Broccoli florets",
-          "quantity": "7",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.88
-        },
-        {
-          "item": "Bell peppers",
-          "quantity": "21",
-          "unit": "whole",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.88
-        },
-        {
-          "item": "Onions",
-          "quantity": "7",
-          "unit": "large",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.88
-        },
-        {
-          "item": "Low-sodium soy sauce",
-          "quantity": "21",
-          "unit": "tbsp",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 6.21
-        },
-        {
-          "item": "Olive oil",
-          "quantity": "14",
-          "unit": "tbsp",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 5.33
-        }
-      ],
-      "shopping": [
-        {
-          "item": "Lean sirloin steak",
-          "category": "Protein",
-          "buyQuantity": "6.125",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 28.76,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry rice",
-          "category": "Grains",
-          "buyQuantity": "7",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 14.39,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Broccoli florets",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.59,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Bell peppers",
-          "category": "Produce",
-          "buyQuantity": "21",
-          "unit": "whole",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.59,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Onions",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "large",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.59,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Low-sodium soy sauce",
-          "category": "Sauces",
-          "buyQuantity": "21",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 6.71,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Olive oil",
-          "category": "Pantry",
-          "buyQuantity": "14",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 5.76,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook rice according to package directions. Base method for Steak Rice Peppers & Broccoli.",
-        "Cook protein and vegetables separately until done and crisp-tender.",
-        "Divide rice, protein, vegetables and sauce evenly.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/32167344/",
       "photoStatus": "free-stock-photo"
     },
     {
@@ -7352,166 +7593,218 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "taco-beef-potato-bowls",
-      "name": "Taco Beef Potato Bowls",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-sweet-chili-potato-beef-bowls",
+      "name": "Sweet Chili Potato Beef Bowls",
+      "sourceName": "CookingForGains",
       "catalogCategory": "dinner",
       "photo": "https://images.pexels.com/photos/29064083/pexels-photo-29064083.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Taco beef, potatoes, peppers and corn",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.35,
-      "priceStatus": "Fuelr estimate — not live store pricing",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 3.1,
+      "checkoutTotal": 47.74,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 780,
-        "protein": 55,
-        "carbs": 81,
-        "fat": 23
+        "calories": 405,
+        "protein": 53,
+        "carbs": 30,
+        "fat": 9
       },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "93% lean ground beef",
-          "quantity": "6.125",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 20.74
-        },
-        {
-          "item": "Gold potatoes",
-          "quantity": "10.5",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 6.91
-        },
-        {
-          "item": "Bell peppers",
-          "quantity": "14",
-          "unit": "whole",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 6.91
-        },
-        {
-          "item": "Corn",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 6.91
-        },
-        {
-          "item": "Black beans",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 20.74
-        },
-        {
-          "item": "Salsa",
-          "quantity": "28",
+          "item": "96/4 lean ground beef",
+          "quantity": "112",
           "unit": "oz",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 20.19
+        },
+        {
+          "item": "Baby gold potatoes",
+          "quantity": "56",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 10.09
+        },
+        {
+          "item": "Diced tomatoes",
+          "quantity": "18.67",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.52
+        },
+        {
+          "item": "Broccolini",
+          "quantity": "37.33",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 5.05
+        },
+        {
+          "item": "Sugar-free sweet chili sauce",
+          "quantity": "466.67",
+          "unit": "g",
           "category": "Sauces",
           "note": "",
-          "usedCost": 4.84
+          "usedCost": 4.04
         },
         {
-          "item": "Shredded cheese",
-          "quantity": "14",
-          "unit": "oz",
-          "category": "Dairy",
+          "item": "Salt garlic onion pepper seasoning",
+          "quantity": "35",
+          "unit": "g",
+          "category": "Seasoning",
           "note": "",
-          "usedCost": 11.06
+          "usedCost": 1.51
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground beef",
+          "item": "96/4 lean ground beef",
           "category": "Protein",
-          "buyQuantity": "6.125",
-          "unit": "lb",
+          "buyQuantity": "112",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 22.4,
+          "checkoutCost": 22.21,
           "priceStatus": "estimated"
         },
         {
-          "item": "Gold potatoes",
+          "item": "Baby gold potatoes",
           "category": "Produce",
-          "buyQuantity": "10.5",
-          "unit": "lb",
+          "buyQuantity": "56",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.46,
+          "checkoutCost": 11.1,
           "priceStatus": "estimated"
         },
         {
-          "item": "Bell peppers",
+          "item": "Diced tomatoes",
           "category": "Produce",
-          "buyQuantity": "14",
-          "unit": "whole",
+          "buyQuantity": "18.67",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.46,
+          "checkoutCost": 2.77,
           "priceStatus": "estimated"
         },
         {
-          "item": "Corn",
+          "item": "Broccolini",
           "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "cups",
+          "buyQuantity": "37.33",
+          "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.46,
+          "checkoutCost": 5.56,
           "priceStatus": "estimated"
         },
         {
-          "item": "Black beans",
-          "category": "Protein",
-          "buyQuantity": "7",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 22.4,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Salsa",
+          "item": "Sugar-free sweet chili sauce",
           "category": "Sauces",
-          "buyQuantity": "28",
-          "unit": "oz",
+          "buyQuantity": "466.67",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.23,
+          "checkoutCost": 4.44,
           "priceStatus": "estimated"
         },
         {
-          "item": "Shredded cheese",
-          "category": "Dairy",
-          "buyQuantity": "14",
-          "unit": "oz",
+          "item": "Salt garlic onion pepper seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "35",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 11.94,
+          "checkoutCost": 1.66,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Season and cook the protein until browned and cooked through. Base method for Taco Beef Potato Bowls.",
-        "Roast or steam the starch and vegetables until tender.",
-        "Divide protein, starch and vegetables evenly so every container is complete.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Brown the lean ground beef with salt, garlic, onion and pepper seasoning.",
+        "Cube the potatoes and roast until browned and tender.",
+        "Steam the broccolini and chop it into bite-size pieces.",
+        "Combine beef, tomatoes, broccolini and potatoes, then finish with sweet chili sauce and portion evenly."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/29064083/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://ttanon.com/%40cookingforgains/video/7623854204003601677",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "cuisine": null,
+      "tags": [
+        "cookingforgains",
+        "creator-recipe",
+        "beef",
+        "potatoes",
+        "sweet chili",
+        "broccolini"
+      ],
+      "budgetTier": null,
+      "maxUpScale": 1.5,
+      "original": {
+        "servings": 6,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "96/4 lean ground beef",
+            "quantity": "48",
+            "unit": "oz",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Baby gold potatoes",
+            "quantity": "24",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Diced tomatoes",
+            "quantity": "8",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Broccolini",
+            "quantity": "16",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Sugar-free sweet chili sauce",
+            "quantity": "200",
+            "unit": "g",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Salt garlic onion pepper seasoning",
+            "quantity": "15",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "48 oz 96/4 lean ground beef",
+          "24 oz Baby gold potatoes",
+          "8 oz Diced tomatoes",
+          "16 oz Broccolini",
+          "200 g Sugar-free sweet chili sauce",
+          "15 g Salt garlic onion pepper seasoning"
+        ]
+      }
     },
     {
       "id": "chicken-sweet-potato-broccoli",
@@ -8565,173 +8858,6 @@
         "swedish-inspired",
         "gravy"
       ]
-    },
-    {
-      "id": "turkey-burger-potato-bowls-broccoli",
-      "name": "Beef Burger Potato Bowls & Broccoli",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/32390722/pexels-photo-32390722.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Turkey burger crumbles, potatoes and broccoli",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.37,
-      "priceStatus": "Fuelr estimate — not live store pricing",
-      "macros": {
-        "calories": 770,
-        "protein": 56,
-        "carbs": 73,
-        "fat": 25
-      },
-      "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
-      "ingredients": [
-        {
-          "item": "93% lean ground beef",
-          "quantity": "6.125",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 25.2
-        },
-        {
-          "item": "Gold potatoes",
-          "quantity": "12.25",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.4
-        },
-        {
-          "item": "Broccoli florets",
-          "quantity": "10.5",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.4
-        },
-        {
-          "item": "Reduced-fat cheddar",
-          "quantity": "21",
-          "unit": "oz",
-          "category": "Dairy",
-          "note": "",
-          "usedCost": 13.44
-        },
-        {
-          "item": "Pickles",
-          "quantity": "28",
-          "unit": "oz",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.4
-        },
-        {
-          "item": "Light burger sauce",
-          "quantity": "21",
-          "unit": "tbsp",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 5.88
-        },
-        {
-          "item": "Onions",
-          "quantity": "7",
-          "unit": "large",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 8.4
-        }
-      ],
-      "shopping": [
-        {
-          "item": "93% lean ground beef",
-          "category": "Protein",
-          "buyQuantity": "6.125",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 27.22,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Gold potatoes",
-          "category": "Produce",
-          "buyQuantity": "12.25",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.07,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Broccoli florets",
-          "category": "Produce",
-          "buyQuantity": "10.5",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.07,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Reduced-fat cheddar",
-          "category": "Dairy",
-          "buyQuantity": "21",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 14.52,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Pickles",
-          "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.07,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Light burger sauce",
-          "category": "Sauces",
-          "buyQuantity": "21",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 6.35,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Onions",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "large",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.07,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Season and cook the protein until browned and cooked through. Base method for Turkey Burger Potato Bowls & Broccoli.",
-        "Roast or steam the starch and vegetables until tender.",
-        "Divide protein, starch and vegetables evenly so every container is complete.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "tags": [
-        "beef",
-        "potatoes",
-        "burger bowl"
-      ],
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/32390722/",
-      "photoStatus": "free-stock-photo"
     },
     {
       "id": "bbq-beef-meatballs-macaroni",
@@ -10183,159 +10309,6 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "italian-chicken-potatoes-green-beans",
-      "name": "Italian Chicken Potatoes & Green Beans",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": "italian",
-      "tags": [
-        "italian",
-        "budget",
-        "chicken",
-        "potatoes"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/18446103/pexels-photo-18446103.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.1,
-      "checkoutTotal": 32.31,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 650,
-        "protein": 51,
-        "carbs": 66,
-        "fat": 18
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "5.25",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 13.36
-        },
-        {
-          "item": "Gold potatoes",
-          "quantity": "9",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 6.68
-        },
-        {
-          "item": "Green beans",
-          "quantity": "7",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 4.34
-        },
-        {
-          "item": "Olive oil",
-          "quantity": "14",
-          "unit": "tbsp",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 2.67
-        },
-        {
-          "item": "Garlic",
-          "quantity": "21",
-          "unit": "cloves",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 1.34
-        },
-        {
-          "item": "Italian seasoning",
-          "quantity": "10",
-          "unit": "tbsp",
-          "category": "Seasoning",
-          "note": "",
-          "usedCost": 1
-        }
-      ],
-      "shopping": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "category": "Protein",
-          "buyQuantity": "5.25",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 14.7,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Gold potatoes",
-          "category": "Produce",
-          "buyQuantity": "9",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 7.34,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Green beans",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 4.77,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Olive oil",
-          "category": "Pantry",
-          "buyQuantity": "14",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.94,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Garlic",
-          "category": "Produce",
-          "buyQuantity": "21",
-          "unit": "cloves",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 1.46,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Italian seasoning",
-          "category": "Seasoning",
-          "buyQuantity": "10",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 1.1,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook the protein until browned and cooked through. Base method for Italian Chicken Potatoes & Green Beans.",
-        "Roast or sauté the potatoes and vegetables until tender.",
-        "Divide protein, starch and vegetables evenly into containers.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/18446103/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
       "id": "chicken-pesto-penne-broccoli",
       "name": "Chicken Pesto Penne & Broccoli",
       "sourceName": "Fuelr Original",
@@ -10625,159 +10598,6 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "beef-marinara-pasta-pot",
-      "name": "Beef Marinara Pasta Pot",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": "italian",
-      "tags": [
-        "italian",
-        "budget",
-        "beef",
-        "pasta"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/34382330/pexels-photo-34382330.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.75,
-      "checkoutTotal": 42.35,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 730,
-        "protein": 44,
-        "carbs": 91,
-        "fat": 20
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "93% lean ground beef",
-          "quantity": "3.5",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 17.11
-        },
-        {
-          "item": "Dry rotini",
-          "quantity": "4.375",
-          "unit": "lb",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 8.56
-        },
-        {
-          "item": "Marinara sauce",
-          "quantity": "72",
-          "unit": "oz",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 5.13
-        },
-        {
-          "item": "Diced tomatoes",
-          "quantity": "42",
-          "unit": "oz",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 2.99
-        },
-        {
-          "item": "Spinach",
-          "quantity": "20",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 2.14
-        },
-        {
-          "item": "Parmesan cheese",
-          "quantity": "10",
-          "unit": "oz",
-          "category": "Dairy",
-          "note": "",
-          "usedCost": 2.57
-        }
-      ],
-      "shopping": [
-        {
-          "item": "93% lean ground beef",
-          "category": "Protein",
-          "buyQuantity": "3.5",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 18.82,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry rotini",
-          "category": "Grains",
-          "buyQuantity": "4.375",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.42,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Marinara sauce",
-          "category": "Sauces",
-          "buyQuantity": "72",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 5.64,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Diced tomatoes",
-          "category": "Produce",
-          "buyQuantity": "42",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.29,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Spinach",
-          "category": "Produce",
-          "buyQuantity": "20",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.35,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Parmesan cheese",
-          "category": "Dairy",
-          "buyQuantity": "10",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.83,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook the pasta just to al dente and reserve a little pasta water. Base method for Beef Marinara Pasta Pot.",
-        "Brown or cook the protein, then add vegetables and sauce.",
-        "Combine with pasta, divide evenly, and add cheese after portioning.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/34382330/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
       "id": "lasagna-bowl-skillet",
       "name": "Lasagna Bowl Skillet",
       "sourceName": "Fuelr Original",
@@ -10931,311 +10751,563 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "chicken-white-bean-tomato-pasta",
-      "name": "Chicken White Bean Tomato Pasta",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-blackened-chicken-alfredo-rigatoni",
+      "name": "Blackened Chicken Alfredo Rigatoni",
+      "sourceName": "CookingForGains",
       "catalogCategory": "lunch",
-      "cuisine": "italian",
+      "cuisine": null,
       "tags": [
-        "italian",
-        "budget",
+        "cookingforgains",
+        "creator-recipe",
         "chicken",
-        "beans",
-        "pasta"
+        "pasta",
+        "alfredo",
+        "blackened",
+        "rigatoni"
       ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
+      "budgetTier": null,
+      "maxUpScale": 1.5,
       "photo": "https://images.pexels.com/photos/9760210/pexels-photo-9760210.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.1,
-      "checkoutTotal": 32.34,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 2.7,
+      "checkoutTotal": 41.59,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 690,
-        "protein": 53,
-        "carbs": 91,
-        "fat": 10
+        "calories": 472,
+        "protein": 44,
+        "carbs": 57,
+        "fat": 9
       },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "4.375",
-          "unit": "lb",
+          "item": "Chicken breast",
+          "quantity": "1568",
+          "unit": "g",
           "category": "Protein",
           "note": "",
-          "usedCost": 12.65
+          "usedCost": 12.5
         },
         {
-          "item": "Dry pasta",
-          "quantity": "3.5",
-          "unit": "lb",
+          "item": "Rigatoni",
+          "quantity": "1045.33",
+          "unit": "g",
           "category": "Grains",
           "note": "",
-          "usedCost": 6.32
+          "usedCost": 6.25
         },
         {
-          "item": "Cannellini beans",
-          "quantity": "10.5",
-          "unit": "cups",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 4.43
-        },
-        {
-          "item": "Crushed tomatoes",
-          "quantity": "56",
-          "unit": "oz",
+          "item": "Bell peppers",
+          "quantity": "5.83",
+          "unit": "whole",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.53
+          "usedCost": 3.12
         },
         {
-          "item": "Spinach",
-          "quantity": "28",
-          "unit": "cups",
+          "item": "Minced garlic",
+          "quantity": "23.33",
+          "unit": "g",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.21
+          "usedCost": 1.25
         },
         {
-          "item": "Garlic",
-          "quantity": "21",
-          "unit": "cloves",
-          "category": "Produce",
+          "item": "Butter",
+          "quantity": "35",
+          "unit": "g",
+          "category": "Dairy",
           "note": "",
-          "usedCost": 1.26
+          "usedCost": 1.56
+        },
+        {
+          "item": "2% cottage cheese",
+          "quantity": "933.33",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 4.37
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": "210",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.12
+        },
+        {
+          "item": "Reduced-fat cream cheese",
+          "quantity": "140",
+          "unit": "g",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 2.5
+        },
+        {
+          "item": "Fat-free milk",
+          "quantity": "280",
+          "unit": "ml",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 1.56
+        },
+        {
+          "item": "Blackening seasoning",
+          "quantity": "35",
+          "unit": "g",
+          "category": "Seasoning",
+          "note": "",
+          "usedCost": 1.56
         }
       ],
       "shopping": [
         {
-          "item": "Boneless skinless chicken breast",
+          "item": "Chicken breast",
           "category": "Protein",
-          "buyQuantity": "4.375",
-          "unit": "lb",
+          "buyQuantity": "1568",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 13.91,
+          "checkoutCost": 13.75,
           "priceStatus": "estimated"
         },
         {
-          "item": "Dry pasta",
+          "item": "Rigatoni",
           "category": "Grains",
-          "buyQuantity": "3.5",
-          "unit": "lb",
+          "buyQuantity": "1045.33",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 6.96,
+          "checkoutCost": 6.88,
           "priceStatus": "estimated"
         },
         {
-          "item": "Cannellini beans",
-          "category": "Protein",
-          "buyQuantity": "10.5",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 4.87,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Crushed tomatoes",
+          "item": "Bell peppers",
           "category": "Produce",
-          "buyQuantity": "56",
-          "unit": "oz",
+          "buyQuantity": "5.83",
+          "unit": "whole",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.78,
+          "checkoutCost": 3.43,
           "priceStatus": "estimated"
         },
         {
-          "item": "Spinach",
+          "item": "Minced garlic",
           "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.44,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Garlic",
-          "category": "Produce",
-          "buyQuantity": "21",
-          "unit": "cloves",
+          "buyQuantity": "23.33",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
           "checkoutCost": 1.38,
           "priceStatus": "estimated"
+        },
+        {
+          "item": "Butter",
+          "category": "Dairy",
+          "buyQuantity": "35",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.72,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "2% cottage cheese",
+          "category": "Dairy",
+          "buyQuantity": "933.33",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.81,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Parmesan cheese",
+          "category": "Dairy",
+          "buyQuantity": "210",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.43,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Reduced-fat cream cheese",
+          "category": "Dairy",
+          "buyQuantity": "140",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.75,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Fat-free milk",
+          "category": "Dairy",
+          "buyQuantity": "280",
+          "unit": "ml",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.72,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Blackening seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "35",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.72,
+          "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the pasta just to al dente and reserve a little pasta water. Base method for Chicken White Bean Tomato Pasta.",
-        "Brown or cook the protein, then add vegetables and sauce.",
-        "Combine with pasta, divide evenly, and add cheese after portioning.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Cook the rigatoni until al dente, reserving a little pasta water.",
+        "Season the chicken generously with blackening seasoning, cook through and dice.",
+        "Sauté the peppers and garlic in a little butter. Blend cottage cheese, Parmesan, cream cheese and milk until smooth.",
+        "Warm the Alfredo mixture with the peppers, then toss in the chicken and rigatoni. Portion evenly."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/9760210/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://ttanon.com/%40cookingforgains/video/7662256258803666190",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "original": {
+        "servings": 12,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "Chicken breast",
+            "quantity": "1344",
+            "unit": "g",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Rigatoni",
+            "quantity": "896",
+            "unit": "g",
+            "category": "Grains",
+            "note": ""
+          },
+          {
+            "item": "Bell peppers",
+            "quantity": "5",
+            "unit": "whole",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Minced garlic",
+            "quantity": "20",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Butter",
+            "quantity": "30",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "2% cottage cheese",
+            "quantity": "800",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Parmesan cheese",
+            "quantity": "180",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Reduced-fat cream cheese",
+            "quantity": "120",
+            "unit": "g",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Fat-free milk",
+            "quantity": "240",
+            "unit": "ml",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Blackening seasoning",
+            "quantity": "30",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "1344 g Chicken breast",
+          "896 g Rigatoni",
+          "5 whole Bell peppers",
+          "20 g Minced garlic",
+          "30 g Butter",
+          "800 g 2% cottage cheese",
+          "180 g Parmesan cheese",
+          "120 g Reduced-fat cream cheese",
+          "240 ml Fat-free milk",
+          "30 g Blackening seasoning"
+        ]
+      }
     },
     {
-      "id": "cheesy-beef-spinach-rigatoni",
-      "name": "Cheesy Beef & Spinach Rigatoni",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-cheesy-beef-alfredo-bowls",
+      "name": "Cheesy Beef Alfredo Bowls",
+      "sourceName": "CookingForGains",
       "catalogCategory": "dinner",
-      "cuisine": "italian",
+      "cuisine": null,
       "tags": [
-        "italian",
-        "budget",
+        "cookingforgains",
+        "creator-recipe",
         "beef",
-        "pasta"
+        "pasta",
+        "alfredo",
+        "cheesy"
       ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
+      "budgetTier": null,
+      "maxUpScale": 1.5,
       "photo": "https://images.pexels.com/photos/19193027/pexels-photo-19193027.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.85,
-      "checkoutTotal": 43.88,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 3.05,
+      "checkoutTotal": 46.98,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 760,
-        "protein": 47,
-        "carbs": 89,
-        "fat": 23
+        "calories": 481,
+        "protein": 46,
+        "carbs": 40,
+        "fat": 15
       },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "93% lean ground beef",
-          "quantity": "3.5",
+          "item": "96/4 lean ground beef",
+          "quantity": "4.2",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 16.8
+          "usedCost": 17.08
         },
         {
-          "item": "Dry rigatoni",
-          "quantity": "4.375",
-          "unit": "lb",
+          "item": "Frozen peas and carrots",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 4.27
+        },
+        {
+          "item": "Protein pasta",
+          "quantity": "1.4",
+          "unit": "box",
           "category": "Grains",
           "note": "",
-          "usedCost": 8.4
+          "usedCost": 8.54
         },
         {
-          "item": "Marinara sauce",
-          "quantity": "64",
+          "item": "Alfredo sauce",
+          "quantity": "1.4",
+          "unit": "cup",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 3.42
+        },
+        {
+          "item": "Red pasta sauce",
+          "quantity": "33.6",
           "unit": "oz",
           "category": "Sauces",
           "note": "",
-          "usedCost": 4.62
+          "usedCost": 3.42
         },
         {
-          "item": "Spinach",
-          "quantity": "28",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 2.94
-        },
-        {
-          "item": "Part-skim mozzarella",
-          "quantity": "28",
-          "unit": "oz",
+          "item": "Reduced-fat shredded cheddar blend",
+          "quantity": "11.2",
+          "unit": "servings",
           "category": "Dairy",
           "note": "",
-          "usedCost": 5.04
+          "usedCost": 4.27
         },
         {
-          "item": "Parmesan cheese",
-          "quantity": "8",
-          "unit": "oz",
-          "category": "Dairy",
+          "item": "Garlic onion salt pepper seasoning",
+          "quantity": "33.6",
+          "unit": "g",
+          "category": "Seasoning",
           "note": "",
-          "usedCost": 2.1
+          "usedCost": 1.71
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground beef",
+          "item": "96/4 lean ground beef",
           "category": "Protein",
-          "buyQuantity": "3.5",
+          "buyQuantity": "4.2",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 18.48,
+          "checkoutCost": 18.79,
           "priceStatus": "estimated"
         },
         {
-          "item": "Dry rigatoni",
-          "category": "Grains",
-          "buyQuantity": "4.375",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.24,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Marinara sauce",
-          "category": "Sauces",
-          "buyQuantity": "64",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 5.08,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Spinach",
+          "item": "Frozen peas and carrots",
           "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.23,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Part-skim mozzarella",
-          "category": "Dairy",
-          "buyQuantity": "28",
+          "buyQuantity": "42",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.54,
+          "checkoutCost": 4.7,
           "priceStatus": "estimated"
         },
         {
-          "item": "Parmesan cheese",
-          "category": "Dairy",
-          "buyQuantity": "8",
+          "item": "Protein pasta",
+          "category": "Grains",
+          "buyQuantity": "1.4",
+          "unit": "box",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 9.39,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Alfredo sauce",
+          "category": "Sauces",
+          "buyQuantity": "1.4",
+          "unit": "cup",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.76,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Red pasta sauce",
+          "category": "Sauces",
+          "buyQuantity": "33.6",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.31,
+          "checkoutCost": 3.76,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Reduced-fat shredded cheddar blend",
+          "category": "Dairy",
+          "buyQuantity": "11.2",
+          "unit": "servings",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.7,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Garlic onion salt pepper seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "33.6",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.88,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the pasta just to al dente and reserve a little pasta water. Base method for Cheesy Beef & Spinach Rigatoni.",
-        "Brown or cook the protein, then add vegetables and sauce.",
-        "Combine with pasta, divide evenly, and add cheese after portioning.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Brown the lean beef with garlic, onion, salt and pepper. Add the peas and carrots and cook until tender.",
+        "Boil the protein pasta and drain.",
+        "Add the pasta, Alfredo sauce, red sauce and shredded cheese to the beef and vegetables.",
+        "Stir until creamy and evenly combined, then divide into meal-prep containers."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/19193027/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://ttanon.com/%40cookingforgains/video/7706204366902005005",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "original": {
+        "servings": 10,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "96/4 lean ground beef",
+            "quantity": "3",
+            "unit": "lb",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Frozen peas and carrots",
+            "quantity": "30",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Protein pasta",
+            "quantity": "1",
+            "unit": "box",
+            "category": "Grains",
+            "note": ""
+          },
+          {
+            "item": "Alfredo sauce",
+            "quantity": "1",
+            "unit": "cup",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Red pasta sauce",
+            "quantity": "24",
+            "unit": "oz",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Reduced-fat shredded cheddar blend",
+            "quantity": "8",
+            "unit": "servings",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Garlic onion salt pepper seasoning",
+            "quantity": "24",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "3 lb 96/4 lean ground beef",
+          "30 oz Frozen peas and carrots",
+          "1 box Protein pasta",
+          "1 cup Alfredo sauce",
+          "24 oz Red pasta sauce",
+          "8 servings Reduced-fat shredded cheddar blend",
+          "24 g Garlic onion salt pepper seasoning"
+        ]
+      }
     },
     {
       "id": "chicken-parmesan-rice-bowls",
@@ -11391,560 +11463,485 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "creamy-tomato-chicken-pasta",
-      "name": "Creamy Tomato Chicken Pasta",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-spicy-pepper-jack-chicken-alfredo",
+      "name": "Spicy Pepper Jack Chicken Alfredo Pasta",
+      "sourceName": "CookingForGains",
       "catalogCategory": "lunch",
-      "cuisine": "italian",
+      "cuisine": null,
       "tags": [
-        "italian",
-        "budget",
+        "cookingforgains",
+        "creator-recipe",
         "chicken",
-        "pasta"
+        "pasta",
+        "alfredo",
+        "pepper jack",
+        "spicy"
       ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
+      "budgetTier": null,
+      "maxUpScale": 1.5,
       "photo": "https://images.pexels.com/photos/5192427/pexels-photo-5192427.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.1,
-      "checkoutTotal": 32.34,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 2.85,
+      "checkoutTotal": 43.9,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 720,
-        "protein": 55,
-        "carbs": 87,
-        "fat": 16
+        "calories": 545,
+        "protein": 56,
+        "carbs": 49,
+        "fat": 13
       },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "5.25",
+          "item": "99% lean ground chicken",
+          "quantity": "6",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 13.36
+          "usedCost": 15.96
         },
         {
-          "item": "Dry pasta",
-          "quantity": "4.375",
-          "unit": "lb",
+          "item": "Protein pasta",
+          "quantity": "2",
+          "unit": "box",
           "category": "Grains",
           "note": "",
-          "usedCost": 6.68
+          "usedCost": 7.98
         },
         {
-          "item": "Crushed tomatoes",
-          "quantity": "56",
+          "item": "Bell peppers",
+          "quantity": "12",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 3.99
+        },
+        {
+          "item": "Creamy Alfredo sauce",
+          "quantity": "2",
+          "unit": "jar",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 3.99
+        },
+        {
+          "item": "Sliced jalapeños",
+          "quantity": "32",
           "unit": "oz",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.67
+          "usedCost": 2.79
         },
         {
-          "item": "Light cream cheese",
-          "quantity": "16",
-          "unit": "oz",
+          "item": "Pepper jack cheese",
+          "quantity": "14",
+          "unit": "slices",
           "category": "Dairy",
           "note": "",
-          "usedCost": 2.67
+          "usedCost": 3.99
         },
         {
-          "item": "Spinach",
-          "quantity": "28",
-          "unit": "cups",
-          "category": "Produce",
+          "item": "Salt pepper garlic seasoning",
+          "quantity": "20",
+          "unit": "g",
+          "category": "Seasoning",
           "note": "",
-          "usedCost": 2.34
-        },
-        {
-          "item": "Parmesan cheese",
-          "quantity": "8",
-          "unit": "oz",
-          "category": "Dairy",
-          "note": "",
-          "usedCost": 1.67
+          "usedCost": 1.2
         }
       ],
       "shopping": [
         {
-          "item": "Boneless skinless chicken breast",
+          "item": "99% lean ground chicken",
           "category": "Protein",
-          "buyQuantity": "5.25",
+          "buyQuantity": "6",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 14.7,
+          "checkoutCost": 17.56,
           "priceStatus": "estimated"
         },
         {
-          "item": "Dry pasta",
+          "item": "Protein pasta",
           "category": "Grains",
-          "buyQuantity": "4.375",
-          "unit": "lb",
+          "buyQuantity": "2",
+          "unit": "box",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.35,
+          "checkoutCost": 8.78,
           "priceStatus": "estimated"
         },
         {
-          "item": "Crushed tomatoes",
+          "item": "Bell peppers",
           "category": "Produce",
-          "buyQuantity": "56",
-          "unit": "oz",
+          "buyQuantity": "12",
+          "unit": "whole",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.94,
+          "checkoutCost": 4.39,
           "priceStatus": "estimated"
         },
         {
-          "item": "Light cream cheese",
-          "category": "Dairy",
-          "buyQuantity": "16",
-          "unit": "oz",
+          "item": "Creamy Alfredo sauce",
+          "category": "Sauces",
+          "buyQuantity": "2",
+          "unit": "jar",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.94,
+          "checkoutCost": 4.39,
           "priceStatus": "estimated"
         },
         {
-          "item": "Spinach",
+          "item": "Sliced jalapeños",
           "category": "Produce",
-          "buyQuantity": "28",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.57,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Parmesan cheese",
-          "category": "Dairy",
-          "buyQuantity": "8",
+          "buyQuantity": "32",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.84,
+          "checkoutCost": 3.07,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Pepper jack cheese",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "slices",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.39,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Salt pepper garlic seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "20",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.32,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the pasta just to al dente and reserve a little pasta water. Base method for Creamy Tomato Chicken Pasta.",
-        "Brown or cook the protein, then add vegetables and sauce.",
-        "Combine with pasta, divide evenly, and add cheese after portioning.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Brown the ground chicken with salt, pepper and garlic seasoning. Add diced bell peppers partway through and cook until tender.",
+        "Cook the protein pasta according to the package directions and drain it.",
+        "Stir the pasta, drained jalapeños, Alfredo sauce and pepper jack into the chicken and peppers over low heat until creamy.",
+        "Divide evenly into meal-prep containers, cool, then refrigerate or freeze."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/5192427/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://www.youtube.com/watch?v=ztmQfICQnmQ",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "original": {
+        "servings": 7,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "99% lean ground chicken",
+            "quantity": "3",
+            "unit": "lb",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Protein pasta",
+            "quantity": "1",
+            "unit": "box",
+            "category": "Grains",
+            "note": ""
+          },
+          {
+            "item": "Bell peppers",
+            "quantity": "6",
+            "unit": "whole",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Creamy Alfredo sauce",
+            "quantity": "1",
+            "unit": "jar",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Sliced jalapeños",
+            "quantity": "16",
+            "unit": "oz",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Pepper jack cheese",
+            "quantity": "7",
+            "unit": "slices",
+            "category": "Dairy",
+            "note": ""
+          },
+          {
+            "item": "Salt pepper garlic seasoning",
+            "quantity": "10",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "3 lb 99% lean ground chicken",
+          "1 box Protein pasta",
+          "6 whole Bell peppers",
+          "1 jar Creamy Alfredo sauce",
+          "16 oz Sliced jalapeños",
+          "7 slices Pepper jack cheese",
+          "10 g Salt pepper garlic seasoning"
+        ]
+      }
     },
     {
-      "id": "budget-chicken-rice-broccoli-pot",
-      "name": "Budget Chicken Rice & Broccoli Pot",
-      "sourceName": "Fuelr Original",
+      "id": "cfg-hot-honey-sweet-potato-beef-bowls",
+      "name": "Hot Honey Sweet Potato Beef Bowls",
+      "sourceName": "CookingForGains",
       "catalogCategory": "dinner",
       "cuisine": null,
       "tags": [
-        "budget",
-        "chicken",
-        "rice"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/30635714/pexels-photo-30635714.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.85,
-      "checkoutTotal": 28.48,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 630,
-        "protein": 50,
-        "carbs": 82,
-        "fat": 10
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "5.25",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 12.79
-        },
-        {
-          "item": "Dry rice",
-          "quantity": "5.25",
-          "unit": "cups",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 6.4
-        },
-        {
-          "item": "Broccoli florets",
-          "quantity": "7",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 3.83
-        },
-        {
-          "item": "Low-sodium soy sauce",
-          "quantity": "14",
-          "unit": "tbsp",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 1.6
-        },
-        {
-          "item": "Garlic",
-          "quantity": "21",
-          "unit": "cloves",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 1.28
-        }
-      ],
-      "shopping": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "category": "Protein",
-          "buyQuantity": "5.25",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 14.07,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry rice",
-          "category": "Grains",
-          "buyQuantity": "5.25",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 7.04,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Broccoli florets",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 4.21,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Low-sodium soy sauce",
-          "category": "Sauces",
-          "buyQuantity": "14",
-          "unit": "tbsp",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 1.75,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Garlic",
-          "category": "Produce",
-          "buyQuantity": "21",
-          "unit": "cloves",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 1.41,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook the rice and fluff it before portioning. Base method for Budget Chicken Rice & Broccoli Pot.",
-        "Cook the protein, then add the vegetables and sauce ingredients.",
-        "Divide rice and the protein mixture evenly across containers.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/30635714/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
-      "id": "budget-ground-beef-rice-beans",
-      "name": "Ground Beef Rice & Beans",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": null,
-      "tags": [
-        "budget",
+        "cookingforgains",
+        "creator-recipe",
         "beef",
-        "rice",
-        "beans"
+        "sweet potatoes",
+        "hot honey",
+        "asparagus"
       ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/31282323/pexels-photo-31282323.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.45,
-      "checkoutTotal": 37.74,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 690,
-        "protein": 42,
-        "carbs": 85,
-        "fat": 19
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "93% lean ground beef",
-          "quantity": "3.5",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 15.59
-        },
-        {
-          "item": "Dry rice",
-          "quantity": "5.25",
-          "unit": "cups",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 7.8
-        },
-        {
-          "item": "Black beans",
-          "quantity": "10.5",
-          "unit": "cups",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 5.46
-        },
-        {
-          "item": "Corn",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 3.12
-        },
-        {
-          "item": "Salsa",
-          "quantity": "28",
-          "unit": "oz",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 2.34
-        }
-      ],
-      "shopping": [
-        {
-          "item": "93% lean ground beef",
-          "category": "Protein",
-          "buyQuantity": "3.5",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 17.15,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry rice",
-          "category": "Grains",
-          "buyQuantity": "5.25",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 8.58,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Black beans",
-          "category": "Protein",
-          "buyQuantity": "10.5",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 6.01,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Corn",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.43,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Salsa",
-          "category": "Sauces",
-          "buyQuantity": "28",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.57,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook the rice and fluff it before portioning. Base method for Ground Beef Rice & Beans.",
-        "Cook the protein, then add the vegetables and sauce ingredients.",
-        "Divide rice and the protein mixture evenly across containers.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/31282323/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
-      "id": "budget-ground-beef-potato-skillet",
-      "name": "Ground Beef Potato Skillet",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": null,
-      "tags": [
-        "budget",
-        "beef",
-        "potatoes"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
+      "budgetTier": null,
+      "maxUpScale": 1.5,
       "photo": "https://images.pexels.com/photos/40915760/pexels-photo-40915760.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
       "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.5,
-      "checkoutTotal": 38.5,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
+      "portion": "High-protein meal-prep serving",
+      "costPerMeal": 3,
+      "checkoutTotal": 46.2,
+      "priceStatus": "Fuelr Aldi-style estimate; creator macros from public post",
       "macros": {
-        "calories": 680,
-        "protein": 39,
-        "carbs": 70,
-        "fat": 23
+        "calories": 445,
+        "protein": 44,
+        "carbs": 54,
+        "fat": 8
       },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
+      "macrosStatus": "Macros reported in the creator's public recipe post; exact values can vary by brand and portioning.",
+      "optimizationNote": "CookingForGains creator recipe adapted into Fuelr for 7/14-meal scaling, grocery planning, and personal budget targets.",
       "ingredients": [
         {
-          "item": "93% lean ground beef",
+          "item": "Sweet potatoes",
+          "quantity": "2975",
+          "unit": "g",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 9.44
+        },
+        {
+          "item": "Asparagus",
+          "quantity": "1225",
+          "unit": "g",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 4.72
+        },
+        {
+          "item": "96/4 lean ground beef",
           "quantity": "3.5",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 17.07
+          "usedCost": 18.88
         },
         {
-          "item": "Gold potatoes",
-          "quantity": "10",
-          "unit": "lb",
-          "category": "Produce",
+          "item": "Sugar-free ketchup",
+          "quantity": "1.75",
+          "unit": "cup",
+          "category": "Sauces",
           "note": "",
-          "usedCost": 8.54
+          "usedCost": 2.83
         },
         {
-          "item": "Green beans",
-          "quantity": "5.25",
-          "unit": "lb",
-          "category": "Produce",
+          "item": "Brown sugar substitute",
+          "quantity": "87.5",
+          "unit": "g",
+          "category": "Pantry",
           "note": "",
-          "usedCost": 4.27
+          "usedCost": 1.42
         },
         {
-          "item": "Onions",
-          "quantity": "4",
-          "unit": "large",
-          "category": "Produce",
+          "item": "Hot honey",
+          "quantity": "87.5",
+          "unit": "g",
+          "category": "Sauces",
           "note": "",
-          "usedCost": 2.13
+          "usedCost": 2.83
         },
         {
-          "item": "Shredded cheddar",
-          "quantity": "14",
-          "unit": "oz",
-          "category": "Dairy",
+          "item": "Garlic paprika onion seasoning",
+          "quantity": "31.5",
+          "unit": "g",
+          "category": "Seasoning",
           "note": "",
-          "usedCost": 2.99
+          "usedCost": 1.89
         }
       ],
       "shopping": [
         {
-          "item": "93% lean ground beef",
+          "item": "Sweet potatoes",
+          "category": "Produce",
+          "buyQuantity": "2975",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 10.38,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Asparagus",
+          "category": "Produce",
+          "buyQuantity": "1225",
+          "unit": "g",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.19,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "96/4 lean ground beef",
           "category": "Protein",
           "buyQuantity": "3.5",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 18.78,
+          "checkoutCost": 20.77,
           "priceStatus": "estimated"
         },
         {
-          "item": "Gold potatoes",
-          "category": "Produce",
-          "buyQuantity": "10",
-          "unit": "lb",
+          "item": "Sugar-free ketchup",
+          "category": "Sauces",
+          "buyQuantity": "1.75",
+          "unit": "cup",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.39,
+          "checkoutCost": 3.11,
           "priceStatus": "estimated"
         },
         {
-          "item": "Green beans",
-          "category": "Produce",
-          "buyQuantity": "5.25",
-          "unit": "lb",
+          "item": "Brown sugar substitute",
+          "category": "Pantry",
+          "buyQuantity": "87.5",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 4.7,
+          "checkoutCost": 1.56,
           "priceStatus": "estimated"
         },
         {
-          "item": "Onions",
-          "category": "Produce",
-          "buyQuantity": "4",
-          "unit": "large",
+          "item": "Hot honey",
+          "category": "Sauces",
+          "buyQuantity": "87.5",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.34,
+          "checkoutCost": 3.11,
           "priceStatus": "estimated"
         },
         {
-          "item": "Shredded cheddar",
-          "category": "Dairy",
-          "buyQuantity": "14",
-          "unit": "oz",
+          "item": "Garlic paprika onion seasoning",
+          "category": "Seasoning",
+          "buyQuantity": "31.5",
+          "unit": "g",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.29,
+          "checkoutCost": 2.08,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the protein until browned and cooked through. Base method for Ground Beef Potato Skillet.",
-        "Roast or sauté the potatoes and vegetables until tender.",
-        "Divide protein, starch and vegetables evenly into containers.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Cube the sweet potatoes and roast them with the asparagus until tender and browned.",
+        "Brown the lean ground beef with garlic, paprika and onion seasoning.",
+        "Combine the cooked beef, sweet potatoes and asparagus in a large pan.",
+        "Add the ketchup-style sauce and hot honey, toss well, and divide into meal-prep containers."
       ],
       "scaleFactor": 1,
       "mealType": "main",
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/40915760/",
-      "photoStatus": "free-stock-photo"
+      "photoStatus": "free-stock-photo",
+      "sourceUrl": "https://www.youtube.com/watch?v=Obuf_lXOJn0",
+      "creatorHandle": "@cookingforgains_",
+      "creatorAttribution": "Adapted from a public CookingForGains meal-prep post. Fuelr scales quantities and grocery estimates.",
+      "original": {
+        "servings": 8,
+        "portion": "creator meal-prep serving",
+        "sourceIngredients": [
+          {
+            "item": "Sweet potatoes",
+            "quantity": "1700",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "Asparagus",
+            "quantity": "700",
+            "unit": "g",
+            "category": "Produce",
+            "note": ""
+          },
+          {
+            "item": "96/4 lean ground beef",
+            "quantity": "2",
+            "unit": "lb",
+            "category": "Protein",
+            "note": ""
+          },
+          {
+            "item": "Sugar-free ketchup",
+            "quantity": "1",
+            "unit": "cup",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Brown sugar substitute",
+            "quantity": "50",
+            "unit": "g",
+            "category": "Pantry",
+            "note": ""
+          },
+          {
+            "item": "Hot honey",
+            "quantity": "50",
+            "unit": "g",
+            "category": "Sauces",
+            "note": ""
+          },
+          {
+            "item": "Garlic paprika onion seasoning",
+            "quantity": "18",
+            "unit": "g",
+            "category": "Seasoning",
+            "note": ""
+          }
+        ],
+        "ingredients": [
+          "1700 g Sweet potatoes",
+          "700 g Asparagus",
+          "2 lb 96/4 lean ground beef",
+          "1 cup Sugar-free ketchup",
+          "50 g Brown sugar substitute",
+          "50 g Hot honey",
+          "18 g Garlic paprika onion seasoning"
+        ]
+      }
     },
     {
       "id": "honey-bbq-chicken-rice-bowls",
@@ -12421,293 +12418,6 @@
       "photoSource": "Pexels",
       "photoLicense": "Pexels free use",
       "photoSourceUrl": "https://www.pexels.com/photo/24738519/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
-      "id": "budget-beef-macaroni-tomato",
-      "name": "Beef Macaroni & Tomato Pot",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": null,
-      "tags": [
-        "budget",
-        "beef",
-        "pasta"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/6287520/pexels-photo-6287520.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 2.35,
-      "checkoutTotal": 36.2,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 700,
-        "protein": 41,
-        "carbs": 87,
-        "fat": 20
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "93% lean ground beef",
-          "quantity": "3.5",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 14.95
-        },
-        {
-          "item": "Dry elbow macaroni",
-          "quantity": "4.375",
-          "unit": "lb",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 7.48
-        },
-        {
-          "item": "Crushed tomatoes",
-          "quantity": "56",
-          "unit": "oz",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 2.99
-        },
-        {
-          "item": "Tomato sauce",
-          "quantity": "42",
-          "unit": "oz",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 2.99
-        },
-        {
-          "item": "Onions",
-          "quantity": "4",
-          "unit": "large",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 1.87
-        },
-        {
-          "item": "Shredded cheddar",
-          "quantity": "14",
-          "unit": "oz",
-          "category": "Dairy",
-          "note": "",
-          "usedCost": 2.62
-        }
-      ],
-      "shopping": [
-        {
-          "item": "93% lean ground beef",
-          "category": "Protein",
-          "buyQuantity": "3.5",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 16.45,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry elbow macaroni",
-          "category": "Grains",
-          "buyQuantity": "4.375",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 8.23,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Crushed tomatoes",
-          "category": "Produce",
-          "buyQuantity": "56",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.29,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Tomato sauce",
-          "category": "Sauces",
-          "buyQuantity": "42",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.29,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Onions",
-          "category": "Produce",
-          "buyQuantity": "4",
-          "unit": "large",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.06,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Shredded cheddar",
-          "category": "Dairy",
-          "buyQuantity": "14",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.88,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook the pasta just to al dente and reserve a little pasta water. Base method for Beef Macaroni & Tomato Pot.",
-        "Brown or cook the protein, then add vegetables and sauce.",
-        "Combine with pasta, divide evenly, and add cheese after portioning.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/6287520/",
-      "photoStatus": "free-stock-photo"
-    },
-    {
-      "id": "budget-chicken-rice-green-bean-casserole",
-      "name": "Creamy Chicken Rice Casserole",
-      "sourceName": "Fuelr Original",
-      "catalogCategory": "dinner",
-      "cuisine": null,
-      "tags": [
-        "budget",
-        "chicken",
-        "rice",
-        "casserole"
-      ],
-      "budgetTier": "bulk",
-      "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/5956831/pexels-photo-5956831.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "servings": 14,
-      "portion": "Large budget-focused meal-prep portion",
-      "costPerMeal": 1.9,
-      "checkoutTotal": 29.26,
-      "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
-      "macros": {
-        "calories": 640,
-        "protein": 49,
-        "carbs": 79,
-        "fat": 12
-      },
-      "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
-      "ingredients": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "4.375",
-          "unit": "lb",
-          "category": "Protein",
-          "note": "",
-          "usedCost": 12.67
-        },
-        {
-          "item": "Dry rice",
-          "quantity": "5.25",
-          "unit": "cups",
-          "category": "Grains",
-          "note": "",
-          "usedCost": 6.33
-        },
-        {
-          "item": "Frozen peas and carrots",
-          "quantity": "7",
-          "unit": "lb",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 3.48
-        },
-        {
-          "item": "Low-sodium chicken broth",
-          "quantity": "10",
-          "unit": "cups",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 1.9
-        },
-        {
-          "item": "Reduced-fat cheddar and light cream cheese",
-          "quantity": "14",
-          "unit": "oz",
-          "category": "Dairy",
-          "note": "",
-          "usedCost": 2.22
-        }
-      ],
-      "shopping": [
-        {
-          "item": "Boneless skinless chicken breast",
-          "category": "Protein",
-          "buyQuantity": "4.375",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 13.94,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Dry rice",
-          "category": "Grains",
-          "buyQuantity": "5.25",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 6.96,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Frozen peas and carrots",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.82,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Low-sodium chicken broth",
-          "category": "Pantry",
-          "buyQuantity": "10",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.09,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Reduced-fat cheddar and light cream cheese",
-          "category": "Dairy",
-          "buyQuantity": "14",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.45,
-          "priceStatus": "estimated"
-        }
-      ],
-      "instructions": [
-        "Cook any pasta or rice until just underdone and cook the protein separately. Base method for Chicken Rice & Green Bean Casserole.",
-        "Combine all components in a large baking dish and top with the measured cheese.",
-        "Bake until hot and set, then cool slightly before dividing into equal portions.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
-      ],
-      "scaleFactor": 1,
-      "mealType": "main",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/5956831/",
       "photoStatus": "free-stock-photo"
     },
     {
@@ -14034,15 +13744,16 @@
     "recipeCount": 60,
     "counts": {
       "breakfast": 20,
-      "lunch": 20,
-      "dinner": 20
+      "lunch": 30,
+      "dinner": 30
     },
-    "builtInTotal": 90,
-    "note": "60 Fuelr Original recipes plus featured recipes. Prices and macros are estimates and dynamically adapt in the app.",
+    "builtInTotal": 82,
+    "note": "20 breakfast, 30 lunch, 30 dinner, plus featured creator recipes. Creator-attributed recipes link to public source posts.",
     "budgetBulkCount": 20,
     "italianCount": 16,
     "realPhotoCount": 82,
-    "varietyUpdate": "Familiar college-friendly comfort foods; no curry or coconut meals in the built-in catalog."
+    "varietyUpdate": "Familiar college-friendly comfort foods; no curry or coconut meals in the built-in catalog.",
+    "creatorRecipes": 8
   },
   "photoLibrary": {
     "provider": "Pexels",
