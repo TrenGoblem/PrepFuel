@@ -94,6 +94,12 @@ const recipeBudgetFactor = r => {
   return ratio>1 ? Math.min(ratio,maxUp) : ratio;
 };
 const recipeBatchFactor = (r,count) => (Number(count)/Number(r?.servings||14))*recipeBudgetFactor(r);
+const effectiveRecipeCostPerMeal = r => {
+  const base=Number(r?.costPerMeal);
+  return Number.isFinite(base) && base>0 ? base*recipeBudgetFactor(r) : mealTarget();
+};
+const recipeUsedCost = (r,count) => effectiveRecipeCostPerMeal(r)*Number(count||0);
+
 const macroFor = (r,key) => {
   const v=Number(r?.macros?.[key]);
   if(!Number.isFinite(v)) return r?.macros?.[key] ?? null;
@@ -1629,7 +1635,7 @@ function renderRecipeDetail(r){
   const factor=recipeBatchFactor(r,count);
   const ingredients=(r.ingredients||[]).map(i=>scaledIngredient(i,factor));
   const steps=r.instructions||[];
-  const batchUsed=mealTarget()*count;
+  const batchUsed=recipeUsedCost(r,count);
   const type=recipeMealType(r);
   const buttons=WEEKLY_MEAL_OPTIONS.map(n=>{
     const disabled=n>target || !recipeBatchAllowed(r,n);
@@ -1686,7 +1692,7 @@ function renderGrocery(){
   const entries=selectedEntries();
   const total=plannedMeals();
   const target=weeklyMealTarget();
-  const usedTotal=entries.reduce((sum,x)=>sum+mealTarget()*x.count,0);
+  const usedTotal=entries.reduce((sum,x)=>sum+recipeUsedCost(x.recipe,x.count),0);
   const checkoutTotal=entries.reduce((sum,x)=>sum+scaledCheckoutTotal(x.recipe,x.count),0);
   return `<section class="page-intro">
       <div class="eyebrow">Combined grocery run</div>
@@ -1699,7 +1705,7 @@ function renderGrocery(){
       <article><span>Checkout estimate</span><strong>${money(checkoutTotal)}</strong><small>full packages can vary</small></article>
     </section>
     ${entries.length?entries.map(x=>`<section class="section grocery-recipe-block">
-      <div class="section-head clean-head"><div><h2>${esc(x.recipe.name)}</h2><p>${x.count} meals · ${money(mealTarget()*x.count)} used-cost target</p></div><span class="soft-pill">${x.count} meals</span></div>
+      <div class="section-head clean-head"><div><h2>${esc(x.recipe.name)}</h2><p>${x.count} meals · ${money(recipeUsedCost(x.recipe,x.count))} estimated used cost</p></div><span class="soft-pill">${x.count} meals</span></div>
       ${groceryRows(x.recipe,x.count)}
     </section>`).join(''):`<div class="empty clean-empty"><div class="empty-orb light">✓</div><div class="eyebrow">Nothing to shop yet</div><h3>Build your ${target}-meal week.</h3><p>${planExamples(target)} — the combined grocery list will build itself here.</p><button class="btn primary" data-go="recipes">Choose meals</button></div>`}`;
 }
