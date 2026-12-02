@@ -97,3 +97,13 @@ Users can add recipes in three ways:
 3. Enter the recipe manually.
 
 Imported recipes are always shown in the same detailed editor before saving so the user can review servings, ingredients, directions, meal type, cost, macros, and photo.
+
+
+## Favorites and value cookbook
+
+Fuelr supports per-account recipe Favorites. Favorites sync through Supabase and can be filtered directly in the cookbook.
+
+The built-in cookbook also includes:
+- Italian meal-prep recipes
+- Budget Bulk recipes designed around low-cost staples such as chicken, rice, pasta, potatoes, beans and eggs
+- Aldi-first grocery assumptions with all prices clearly treated as estimates because store pricing varies by location
