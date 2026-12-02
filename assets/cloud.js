@@ -49,7 +49,11 @@
 
     async signUp(email, password) {
       if (!client) throw new Error("Fuelr cloud is not configured.");
-      return client.auth.signUp({ email, password });
+      return client.auth.signUp({
+        email,
+        password,
+        options: { emailRedirectTo: "https://trengoblem.github.io/PrepFuel/" }
+      });
     },
 
     async signIn(email, password) {
@@ -100,6 +104,39 @@
 
       if (error) throw error;
       return data;
+    },
+
+    async listFavorites() {
+      if (!client || !this.user) return [];
+      const { data, error } = await client
+        .from("recipe_favorites")
+        .select("recipe_key")
+        .eq("user_id", this.user.id)
+        .order("created_at", { ascending: true });
+      if (error) throw error;
+      return (data || []).map(row => row.recipe_key).filter(Boolean);
+    },
+
+    async setFavorite(recipeKey, favorite) {
+      if (!client || !this.user) return;
+      const key = String(recipeKey || "").trim();
+      if (!key) return;
+      if (favorite) {
+        const { error } = await client
+          .from("recipe_favorites")
+          .upsert(
+            { user_id: this.user.id, recipe_key: key },
+            { onConflict: "user_id,recipe_key" }
+          );
+        if (error) throw error;
+      } else {
+        const { error } = await client
+          .from("recipe_favorites")
+          .delete()
+          .eq("user_id", this.user.id)
+          .eq("recipe_key", key);
+        if (error) throw error;
+      }
     },
 
     async listRecipes() {
