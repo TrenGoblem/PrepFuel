@@ -107,3 +107,8 @@ The built-in cookbook also includes:
 - Italian meal-prep recipes
 - Budget Bulk recipes designed around low-cost staples such as chicken, rice, pasta, potatoes, beans and eggs
 - Aldi-first grocery assumptions with all prices clearly treated as estimates because store pricing varies by location
+
+
+## Craveable menu variety
+
+Fuelr's built-in cookbook intentionally avoids making every meal a generic protein + rice combination. The catalog includes recognizable meal formats and flavor profiles such as Korean-inspired beef bowls, shawarma, carnitas, Cajun pasta, ravioli, tikka masala, buffalo, pesto, fajita, BBQ, garlic-Parmesan, Greek/Mediterranean and Italian comfort meals. Fuelr adapts these dishes for meal prep and budget scaling while preserving the basic structure of the actual dish.
