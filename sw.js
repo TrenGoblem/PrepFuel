@@ -1,4 +1,4 @@
-const CACHE='fuelr-v35-budget-favorites-release';
+const CACHE='fuelr-v36-real-food-photos';
 const SHELL=['./','index.html','assets/styles.css','assets/app.js','assets/cloud-config.js','assets/cloud.js','assets/schools.js','assets/meal-placeholder.svg','assets/icon.svg','manifest.webmanifest',
 'data/recipes.json','data/starter-breakfast.json',
 'data/starter-lunch-1.json','data/starter-lunch-2.json','data/starter-lunch-3.json','data/starter-lunch-4.json',
