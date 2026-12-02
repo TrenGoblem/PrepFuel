@@ -8734,159 +8734,159 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "chicken-curry-rice-peas-carrots",
-      "name": "Coconut Curry Chicken & Rice",
+      "id": "bbq-beef-meatballs-macaroni",
+      "name": "BBQ Beef Meatballs & Macaroni",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "photo": "https://images.pexels.com/photos/32056777/pexels-photo-32056777.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
+      "photo": "images/fuelr-dinner.svg",
       "servings": 14,
       "portion": "Chicken curry, rice, peas and carrots",
-      "costPerMeal": 5.58,
-      "checkoutTotal": 84.4,
+      "costPerMeal": 2.85,
+      "checkoutTotal": 43.91,
       "priceStatus": "Fuelr estimate — not live store pricing",
       "macros": {
         "calories": 760,
-        "protein": 58,
-        "carbs": 92,
-        "fat": 18
+        "protein": 48,
+        "carbs": 86,
+        "fat": 24
       },
       "macrosStatus": "Fuelr estimated macros for an athlete-oriented portion; verify against exact brands and package labels.",
-      "optimizationNote": "Fuelr Original starter recipe built around protein, training carbohydrates and produce. Fuelr dynamically rescales the full recipe to your meal cap and selected batch size.",
+      "optimizationNote": "Fuelr Original comfort-food meal prep: BBQ beef meatballs with macaroni for a familiar, filling high-protein meal.",
       "ingredients": [
         {
-          "item": "Boneless skinless chicken breast",
-          "quantity": "6.125",
+          "item": "93% lean ground beef",
+          "quantity": "5.25",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 27.74
+          "usedCost": 15.8
         },
         {
-          "item": "Dry rice",
-          "quantity": "7",
+          "item": "Dry elbow macaroni",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 7.9
+        },
+        {
+          "item": "BBQ sauce",
+          "quantity": "36",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 3.95
+        },
+        {
+          "item": "Eggs",
+          "quantity": "14",
+          "unit": "large",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 3.16
+        },
+        {
+          "item": "Breadcrumbs",
+          "quantity": "3.5",
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 13.87
+          "usedCost": 2.77
         },
         {
-          "item": "Bell peppers",
-          "quantity": "7",
-          "unit": "cups",
-          "category": "Produce",
+          "item": "Shredded cheddar",
+          "quantity": "18",
+          "unit": "oz",
+          "category": "Dairy",
           "note": "",
-          "usedCost": 9.25
+          "usedCost": 3.16
         },
         {
-          "item": "Spinach",
-          "quantity": "3.5",
+          "item": "Green beans",
+          "quantity": "5.25",
           "unit": "lb",
           "category": "Produce",
           "note": "",
-          "usedCost": 9.25
-        },
-        {
-          "item": "Light coconut milk",
-          "quantity": "56",
-          "unit": "oz",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 5.55
-        },
-        {
-          "item": "Curry paste or powder",
-          "quantity": "14",
-          "unit": "tbsp",
-          "category": "Seasoning",
-          "note": "",
-          "usedCost": 3.24
-        },
-        {
-          "item": "Spinach",
-          "quantity": "28",
-          "unit": "cups",
-          "category": "Produce",
-          "note": "",
-          "usedCost": 9.25
+          "usedCost": 3.16
         }
       ],
       "shopping": [
         {
-          "item": "Boneless skinless chicken breast",
+          "item": "93% lean ground beef",
           "category": "Protein",
-          "buyQuantity": "6.125",
+          "buyQuantity": "5.25",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 29.96,
+          "checkoutCost": 17.38,
           "priceStatus": "estimated"
         },
         {
-          "item": "Dry rice",
+          "item": "Dry elbow macaroni",
           "category": "Grains",
-          "buyQuantity": "7",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 14.98,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Bell peppers",
-          "category": "Produce",
-          "buyQuantity": "7",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 9.99,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Spinach",
-          "category": "Produce",
-          "buyQuantity": "3.5",
+          "buyQuantity": "4.375",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.99,
+          "checkoutCost": 8.69,
           "priceStatus": "estimated"
         },
         {
-          "item": "Light coconut milk",
-          "category": "Pantry",
-          "buyQuantity": "56",
+          "item": "BBQ sauce",
+          "category": "Sauces",
+          "buyQuantity": "36",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 5.99,
+          "checkoutCost": 4.35,
           "priceStatus": "estimated"
         },
         {
-          "item": "Curry paste or powder",
-          "category": "Seasoning",
+          "item": "Eggs",
+          "category": "Protein",
           "buyQuantity": "14",
-          "unit": "tbsp",
+          "unit": "large",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.5,
+          "checkoutCost": 3.48,
           "priceStatus": "estimated"
         },
         {
-          "item": "Spinach",
-          "category": "Produce",
-          "buyQuantity": "28",
+          "item": "Breadcrumbs",
+          "category": "Grains",
+          "buyQuantity": "3.5",
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 9.99,
+          "checkoutCost": 3.05,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Shredded cheddar",
+          "category": "Dairy",
+          "buyQuantity": "18",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.48,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Green beans",
+          "category": "Produce",
+          "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.48,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Brown the protein with aromatics and seasonings. Base method for Chicken Curry Rice Peas & Carrots.",
-        "Add beans, vegetables and liquid ingredients and simmer until flavors come together.",
-        "Cook the rice or starch separately if listed, then portion evenly with the stew.",
-        "Cool cooked components before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Mix the ground beef with eggs and breadcrumbs, form into meatballs, and bake or pan-sear until cooked through.",
+        "Cook the macaroni just to al dente and drain well.",
+        "Coat the meatballs with BBQ sauce, divide with macaroni and green beans, and add cheddar after portioning.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
       "mealType": "main",
@@ -8895,11 +8895,13 @@
       "photoSourceUrl": "https://www.pexels.com/photo/32056777/",
       "photoStatus": "free-stock-photo",
       "tags": [
-        "chicken",
-        "rice",
-        "curry",
-        "coconut"
-      ]
+        "beef",
+        "meatballs",
+        "pasta",
+        "bbq"
+      ],
+      "cuisine": null,
+      "budgetTier": null
     },
     {
       "id": "salmon-potatoes-asparagus",
@@ -11945,41 +11947,41 @@
       "photoStatus": "free-stock-photo"
     },
     {
-      "id": "budget-turkey-rice-peas",
-      "name": "Jerk Chicken Rice & Peas",
+      "id": "honey-bbq-chicken-rice-bowls",
+      "name": "Honey BBQ Chicken Rice Bowls",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
-      "cuisine": "caribbean",
+      "cuisine": null,
       "tags": [
         "budget",
         "chicken",
         "rice",
-        "jamaican-inspired"
+        "bbq"
       ],
       "budgetTier": "bulk",
       "maxUpScale": 1.6,
-      "photo": "https://images.pexels.com/photos/24778216/pexels-photo-24778216.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
+      "photo": "images/fuelr-budget.svg",
       "servings": 14,
       "portion": "Large budget-focused meal-prep portion",
       "costPerMeal": 1.95,
-      "checkoutTotal": 30.03,
+      "checkoutTotal": 30.04,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
-        "calories": 640,
-        "protein": 48,
-        "carbs": 84,
-        "fat": 10
+        "calories": 680,
+        "protein": 50,
+        "carbs": 89,
+        "fat": 12
       },
       "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Budget Bulk recipe designed to maximize filling food volume per dollar using inexpensive staples and a solid protein base. Fuelr can scale it to your selected batch and personal meal cap.",
+      "optimizationNote": "Budget Bulk chicken and rice meal with a sweet-smoky BBQ flavor, beans and corn for extra food volume without pushing cost too high.",
       "ingredients": [
         {
-          "item": "Lean ground chicken",
+          "item": "Boneless skinless chicken breast",
           "quantity": "4.375",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 13.32
+          "usedCost": 11.03
         },
         {
           "item": "Dry rice",
@@ -11987,42 +11989,58 @@
           "unit": "cups",
           "category": "Grains",
           "note": "",
-          "usedCost": 6.67
+          "usedCost": 5.52
         },
         {
-          "item": "Kidney beans",
+          "item": "BBQ sauce",
+          "quantity": "28",
+          "unit": "oz",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 2.76
+        },
+        {
+          "item": "Honey",
+          "quantity": "10",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 1.38
+        },
+        {
+          "item": "Corn",
           "quantity": "7",
           "unit": "cups",
           "category": "Produce",
           "note": "",
-          "usedCost": 3
+          "usedCost": 2.21
         },
         {
-          "item": "Light coconut milk",
-          "quantity": "3.5",
-          "unit": "lb",
+          "item": "Black beans",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 2.76
+        },
+        {
+          "item": "Bell peppers",
+          "quantity": "7",
+          "unit": "whole",
           "category": "Produce",
           "note": "",
-          "usedCost": 2.33
-        },
-        {
-          "item": "Jerk seasoning",
-          "quantity": "10",
-          "unit": "cups",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 2
+          "usedCost": 1.65
         }
       ],
       "shopping": [
         {
-          "item": "Lean ground chicken",
+          "item": "Boneless skinless chicken breast",
           "category": "Protein",
           "buyQuantity": "4.375",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 14.64,
+          "checkoutCost": 12.13,
           "priceStatus": "estimated"
         },
         {
@@ -12032,45 +12050,65 @@
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 7.34,
+          "checkoutCost": 6.07,
           "priceStatus": "estimated"
         },
         {
-          "item": "Kidney beans",
+          "item": "BBQ sauce",
+          "category": "Sauces",
+          "buyQuantity": "28",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.04,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Honey",
+          "category": "Pantry",
+          "buyQuantity": "10",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.52,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Corn",
           "category": "Produce",
           "buyQuantity": "7",
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.3,
+          "checkoutCost": 2.43,
           "priceStatus": "estimated"
         },
         {
-          "item": "Light coconut milk",
-          "category": "Produce",
-          "buyQuantity": "3.5",
-          "unit": "lb",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 2.56,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Jerk seasoning",
-          "category": "Pantry",
-          "buyQuantity": "10",
+          "item": "Black beans",
+          "category": "Protein",
+          "buyQuantity": "7",
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.19,
+          "checkoutCost": 3.04,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Bell peppers",
+          "category": "Produce",
+          "buyQuantity": "7",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.81,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the rice and fluff it before portioning. Base method for Turkey Rice & Peas Pot.",
-        "Cook the protein, then add the vegetables and sauce ingredients.",
-        "Divide rice and the protein mixture evenly across containers.",
-        "Cool before sealing containers. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Season and cook the chicken until browned and fully cooked, then chop or slice it.",
+        "Cook the rice and warm the beans, corn and peppers.",
+        "Mix BBQ sauce with a little honey, coat the chicken, and divide everything evenly into meal containers.",
+        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
       ],
       "scaleFactor": 1,
       "mealType": "main",
@@ -13639,150 +13677,186 @@
       "mealType": "main"
     },
     {
-      "id": "chicken-tikka-masala-rice",
-      "name": "Chicken Tikka Masala & Rice",
+      "id": "smothered-pork-chops-mashed-potatoes",
+      "name": "Smothered Pork Chops & Mashed Potatoes",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
-      "cuisine": "indian-inspired",
+      "cuisine": null,
       "tags": [
-        "chicken",
-        "rice",
-        "tikka masala",
-        "indian-inspired"
+        "pork",
+        "potatoes",
+        "comfort-food",
+        "gravy"
       ],
-      "budgetTier": "bulk",
+      "budgetTier": null,
       "maxUpScale": 1.6,
-      "photo": "images/fuelr-budget.svg",
+      "photo": "images/fuelr-dinner.svg",
       "servings": 14,
       "portion": "Fuelr meal-prep portion",
-      "costPerMeal": 2.45,
-      "checkoutTotal": 37.74,
+      "costPerMeal": 2.75,
+      "checkoutTotal": 42.37,
       "priceStatus": "Fuelr Aldi-style estimate — local prices vary",
       "macros": {
         "calories": 740,
-        "protein": 53,
-        "carbs": 88,
-        "fat": 19
+        "protein": 50,
+        "carbs": 70,
+        "fat": 26
       },
       "macrosStatus": "Fuelr estimated macros; verify exact brands and package labels.",
-      "optimizationNote": "Fuelr Original recipe designed around the real structure and flavor of the dish, then adapted for meal prep, cost and portion scaling.",
+      "optimizationNote": "Fuelr Original comfort-food meal prep built around pork chops, mashed potatoes, green beans and a light onion gravy.",
       "ingredients": [
         {
-          "item": "Boneless skinless chicken thighs",
+          "item": "Boneless pork chops",
           "quantity": "5.25",
           "unit": "lb",
           "category": "Protein",
           "note": "",
-          "usedCost": 15.08
+          "usedCost": 15.88
         },
         {
-          "item": "Dry basmati rice",
+          "item": "Gold potatoes",
+          "quantity": "10.5",
+          "unit": "lb",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 7.94
+        },
+        {
+          "item": "Green beans",
           "quantity": "5.25",
+          "unit": "lb",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 3.18
+        },
+        {
+          "item": "Onions",
+          "quantity": "5",
+          "unit": "large",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 2.38
+        },
+        {
+          "item": "Low-sodium chicken broth",
+          "quantity": "10",
           "unit": "cups",
-          "category": "Grains",
+          "category": "Pantry",
           "note": "",
-          "usedCost": 7.54
+          "usedCost": 2.78
         },
         {
-          "item": "Tikka masala sauce",
-          "quantity": "56",
-          "unit": "oz",
-          "category": "Sauces",
-          "note": "",
-          "usedCost": 5.28
-        },
-        {
-          "item": "Plain Greek yogurt",
-          "quantity": "28",
-          "unit": "oz",
+          "item": "Milk",
+          "quantity": "7",
+          "unit": "cups",
           "category": "Dairy",
           "note": "",
-          "usedCost": 3.02
+          "usedCost": 2.78
         },
         {
-          "item": "Spinach",
-          "quantity": "20",
+          "item": "Flour",
+          "quantity": "2",
           "unit": "cups",
-          "category": "Produce",
+          "category": "Pantry",
           "note": "",
-          "usedCost": 2.26
+          "usedCost": 1.59
         },
         {
-          "item": "Garlic",
+          "item": "Butter",
           "quantity": "14",
-          "unit": "cloves",
-          "category": "Produce",
+          "unit": "tbsp",
+          "category": "Dairy",
           "note": "",
-          "usedCost": 1.13
+          "usedCost": 1.98
         }
       ],
       "shopping": [
         {
-          "item": "Boneless skinless chicken thighs",
+          "item": "Boneless pork chops",
           "category": "Protein",
           "buyQuantity": "5.25",
           "unit": "lb",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 16.59,
+          "checkoutCost": 17.47,
           "priceStatus": "estimated"
         },
         {
-          "item": "Dry basmati rice",
-          "category": "Grains",
+          "item": "Gold potatoes",
+          "category": "Produce",
+          "buyQuantity": "10.5",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 8.73,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Green beans",
+          "category": "Produce",
           "buyQuantity": "5.25",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.5,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Onions",
+          "category": "Produce",
+          "buyQuantity": "5",
+          "unit": "large",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.62,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Low-sodium chicken broth",
+          "category": "Pantry",
+          "buyQuantity": "10",
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 8.29,
+          "checkoutCost": 3.06,
           "priceStatus": "estimated"
         },
         {
-          "item": "Tikka masala sauce",
-          "category": "Sauces",
-          "buyQuantity": "56",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 5.81,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Plain Greek yogurt",
+          "item": "Milk",
           "category": "Dairy",
-          "buyQuantity": "28",
-          "unit": "oz",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 3.32,
-          "priceStatus": "estimated"
-        },
-        {
-          "item": "Spinach",
-          "category": "Produce",
-          "buyQuantity": "20",
+          "buyQuantity": "7",
           "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 2.49,
+          "checkoutCost": 3.06,
           "priceStatus": "estimated"
         },
         {
-          "item": "Garlic",
-          "category": "Produce",
-          "buyQuantity": "14",
-          "unit": "cloves",
+          "item": "Flour",
+          "category": "Pantry",
+          "buyQuantity": "2",
+          "unit": "cups",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 1.24,
+          "checkoutCost": 1.75,
+          "priceStatus": "estimated"
+        },
+        {
+          "item": "Butter",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.18,
           "priceStatus": "estimated"
         }
       ],
       "instructions": [
-        "Cook the protein for Chicken Tikka Masala & Rice until browned and fully cooked.",
-        "Prepare the starch according to package directions and cook any vegetables until tender-crisp.",
-        "Add the signature sauce or seasonings, combine as appropriate, and divide evenly into containers.",
-        "Cool before sealing. Refrigerate portions for the next 3–4 days and freeze later portions if needed."
+        "Season and sear the pork chops until browned, then finish cooking gently so they stay tender.",
+        "Cook and mash the potatoes with milk and a little butter.",
+        "Cook onions, broth and a small amount of flour into a light pan gravy, then spoon it over the pork chops.",
+        "Serve with green beans, cool before sealing, and refrigerate or freeze later portions promptly."
       ],
       "scaleFactor": 1,
       "mealType": "main"
@@ -13968,7 +14042,7 @@
     "budgetBulkCount": 20,
     "italianCount": 16,
     "realPhotoCount": 82,
-    "varietyUpdate": "Expanded recognizable flavor profiles and everyday college/gym meals."
+    "varietyUpdate": "Familiar college-friendly comfort foods; no curry or coconut meals in the built-in catalog."
   },
   "photoLibrary": {
     "provider": "Pexels",
