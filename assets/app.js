@@ -19,6 +19,7 @@ const storedUserRecipes = JSON.parse(localStorage.getItem('fuelr_user_recipes') 
 const legacySelected = localStorage.getItem('pf_selected_recipe') || '';
 const savedTab = localStorage.getItem('pf_tab') || 'home';
 const storedSchedule = JSON.parse(localStorage.getItem('fuelr_week_schedule') || '{}');
+const storedFavorites = JSON.parse(localStorage.getItem('fuelr_favorites') || '[]');
 const normalizeTab = tab => {
   if(tab==='week') return 'prep';
   if(tab==='you') return 'settings';
@@ -57,6 +58,9 @@ const state = {
   onboardingStep: 0,
   addRecipeMode: false,
   importDraft: null,
+  favorites: Array.isArray(storedFavorites) ? [...new Set(storedFavorites.map(String))] : [],
+  recipeView: localStorage.getItem('fuelr_recipe_view') || 'all',
+  recipeSearch: '',
   lastSync: localStorage.getItem('pf_last_sync') || '',
   detailId: '',
   cloud: { ready:false, session:null, user:null, mode:'signin', error:'', message:'' }
@@ -132,6 +136,21 @@ function schoolSelectOptions(selectedId=state.profile.schoolId){
 
 function saveProfile(){ localStorage.setItem('fuelr_profile', JSON.stringify(state.profile)); }
 function saveUserRecipes(){ localStorage.setItem('fuelr_user_recipes', JSON.stringify(state.userRecipes)); }
+function saveFavorites(){ localStorage.setItem('fuelr_favorites', JSON.stringify(state.favorites)); }
+const isFavorite = id => state.favorites.includes(String(id));
+function toggleFavorite(id){
+  const key=String(id||'');
+  if(!key) return;
+  const was=isFavorite(key);
+  state.favorites=was ? state.favorites.filter(x=>x!==key) : [...state.favorites,key];
+  saveFavorites();
+  if(cloudSignedIn() && window.FuelrCloud?.setFavorite){
+    window.FuelrCloud.setFavorite(key,!was).catch(err=>console.warn('Fuelr favorite sync:',err));
+  }
+  showToast(was?'Removed from favorites':'Added to favorites');
+  render();
+}
+
 function applySchoolTheme(){
   const s=currentSchool();
   const root=document.documentElement;
@@ -289,6 +308,19 @@ async function loadCloudUserData(){
     const rows=await window.FuelrCloud.listRecipes();
     state.userRecipes=(rows||[]).map(mapCloudRecipe);
     state.recipes=[...state.catalogRecipes,...state.userRecipes];
+
+    if(window.FuelrCloud.listFavorites){
+      const localFavorites=[...state.favorites];
+      const favoriteMigrationKey='fuelr_local_favorites_migrated_'+state.cloud.user.id;
+      let cloudFavorites=await window.FuelrCloud.listFavorites();
+      if(localFavorites.length && localStorage.getItem(favoriteMigrationKey)!=='1'){
+        await Promise.all(localFavorites.map(id=>window.FuelrCloud.setFavorite(id,true)));
+        cloudFavorites=[...new Set([...cloudFavorites,...localFavorites])];
+        localStorage.setItem(favoriteMigrationKey,'1');
+      }
+      state.favorites=[...new Set((cloudFavorites||[]).map(String))];
+      saveFavorites();
+    }
 
     // Remap any pre-account local recipe IDs to their new cloud UUIDs.
     const remapped={};
@@ -983,6 +1015,7 @@ function recipeCard(r){
         <span class="meal-tag">${selected?count+' MEALS THIS WEEK':type==='breakfast'?'BREAKFAST':'LUNCH / DINNER'}</span>
         <span class="meal-cost">${money(mealTarget())}/meal target</span>
       </div>
+      <button class="recipe-heart ${isFavorite(r.id)?'active':''}" data-favorite-id="${esc(r.id)}" aria-label="${isFavorite(r.id)?'Remove from favorites':'Add to favorites'}">♥</button>
     </div>
     <div class="meal-card-copy">
       <div class="meal-card-label">FUELR OPTIMIZED · ${type==='breakfast'?'BREAKFAST':'LUNCH / DINNER'}</div>
@@ -1016,6 +1049,7 @@ function compactCookbookCard(r){
     return '<button class="'+(count===n?'active':'')+'" data-plan-id="'+esc(r.id)+'" data-plan-count="'+n+'" '+(disabled?'disabled aria-disabled="true"':'')+'>'+n+'</button>';
   }).join('');
   return '<article class="compact-recipe-card '+(selected?'selected':'')+'" data-recipe="'+esc(r.id)+'">'+
+    '<button class="compact-favorite '+(isFavorite(r.id)?'active':'')+'" data-favorite-id="'+esc(r.id)+'" aria-label="'+(isFavorite(r.id)?'Remove from favorites':'Add to favorites')+'">♥</button>'+
     '<img class="compact-recipe-photo" src="'+photo+'" alt="'+esc(r.name)+'" onerror="this.src=\'assets/meal-placeholder.svg\'">'+
     '<div class="compact-recipe-body">'+
       '<div class="compact-recipe-kicker">'+category+'</div>'+
@@ -1098,11 +1132,20 @@ function renderRecipes(){
   const target=weeklyMealTarget();
   const remaining=Math.max(0,target-total);
   const query=(state.recipeSearch||'').trim().toLowerCase();
+  const view=['all','favorites','italian','budget'].includes(state.recipeView)?state.recipeView:'all';
   const matchesQuery=r=>{
-    if(!query) return true;
-    const text=((r.name||'')+' '+(r.portion||'')+' '+(r.sourceName||'')+' '+(r.catalogCategory||'')).toLowerCase();
-    return text.includes(query);
+    const tags=Array.isArray(r.tags)?r.tags.join(' '):'';
+    const text=((r.name||'')+' '+(r.portion||'')+' '+(r.sourceName||'')+' '+(r.catalogCategory||'')+' '+tags).toLowerCase();
+    const queryMatch=!query || text.includes(query);
+    const viewMatch=view==='all'
+      || (view==='favorites' && isFavorite(r.id))
+      || (view==='italian' && (r.cuisine==='italian' || (r.tags||[]).includes('italian')))
+      || (view==='budget' && r.budgetTier==='bulk');
+    return queryMatch && viewMatch;
   };
+  const favoriteCount=state.recipes.filter(r=>isFavorite(r.id)).length;
+  const italianCount=state.recipes.filter(r=>r.cuisine==='italian' || (r.tags||[]).includes('italian')).length;
+  const budgetCount=state.recipes.filter(r=>r.budgetTier==='bulk').length;
 
   const breakfast=state.recipes.filter(r=>recipeMealType(r)==='breakfast' && matchesQuery(r));
   const lunch=state.recipes.filter(r=>recipeMealType(r)!=='breakfast' && r.catalogCategory==='lunch' && matchesQuery(r));
@@ -1130,6 +1173,12 @@ function renderRecipes(){
     '</section>'+
     '<section class="cookbook-toolbar compact-cookbook-toolbar">'+
       '<div class="cookbook-search"><span>⌕</span><input id="recipeSearch" value="'+esc(state.recipeSearch||'')+'" placeholder="Search all recipes..."></div>'+
+      '<div class="cookbook-quick-filters">'+
+        '<button class="'+(view==='all'?'active':'')+'" data-recipe-view="all">All</button>'+
+        '<button class="'+(view==='favorites'?'active':'')+'" data-recipe-view="favorites">♥ Favorites <b>'+favoriteCount+'</b></button>'+
+        '<button class="'+(view==='italian'?'active':'')+'" data-recipe-view="italian">Italian <b>'+italianCount+'</b></button>'+
+        '<button class="'+(view==='budget'?'active':'')+'" data-recipe-view="budget">Budget Bulk <b>'+budgetCount+'</b></button>'+
+      '</div>'+
     '</section>'+
     '<section class="plan-status-bar compact-plan-status">'+
       '<div><span class="plan-status-label">WEEKLY PLAN</span><strong>'+total+'/'+target+' meals</strong></div>'+
@@ -1586,7 +1635,7 @@ function renderRecipeDetail(r){
       </div>
       <div class="detail-copy">
         <div class="eyebrow">Fuelr optimized · ${type==='breakfast'?'Breakfast':'Lunch / Dinner'}</div>
-        <h1>${esc(r.name)}</h1>
+        <div class="detail-title-row"><h1>${esc(r.name)}</h1><button class="detail-favorite ${isFavorite(r.id)?'active':''}" data-favorite-id="${esc(r.id)}">♥ ${isFavorite(r.id)?'Favorited':'Favorite'}</button></div>
         <p>${r.optimizationNote?esc(r.optimizationNote):'Optimized toward your current meal cap while protecting quality, protein, carbs and useful food volume.'}</p>
         <div class="meal-count-actions detail-count-actions" aria-label="Choose meal count">${buttons}</div>
         <div class="optimize-strip">
@@ -1925,8 +1974,10 @@ function bindDynamic(){
   document.getElementById('authSubmit')?.addEventListener('click',submitAuth);
   app.querySelectorAll('[data-sign-out]').forEach(el=>el.addEventListener('click',signOutCloud));
   app.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>setTab(el.dataset.go)));
-  app.querySelectorAll('[data-recipe]').forEach(el=>el.addEventListener('click',e=>{ if(e.target.closest('[data-plan-id],[data-clear-plan]')) return; state.detailId=el.dataset.recipe;render();window.scrollTo({top:0,behavior:'smooth'});}));
+  app.querySelectorAll('[data-recipe]').forEach(el=>el.addEventListener('click',e=>{ if(e.target.closest('[data-plan-id],[data-clear-plan],[data-favorite-id]')) return; state.detailId=el.dataset.recipe;render();window.scrollTo({top:0,behavior:'smooth'});}));
   app.querySelectorAll('[data-plan-id]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();setMealPlan(el.dataset.planId,Number(el.dataset.planCount));}));
+  app.querySelectorAll('[data-favorite-id]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();toggleFavorite(el.dataset.favoriteId);}));
+  app.querySelectorAll('[data-recipe-view]').forEach(el=>el.addEventListener('click',()=>{state.recipeView=el.dataset.recipeView||'all';localStorage.setItem('fuelr_recipe_view',state.recipeView);render();}));
   app.querySelectorAll('[data-clear-plan]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();clearMealPlan(el.dataset.clearPlan);}));
   app.querySelectorAll('[data-check]').forEach(el=>el.addEventListener('change',()=>{state.checked[el.dataset.check]=el.checked;localStorage.setItem('pf_checked',JSON.stringify(state.checked));render();scheduleCloudWeekSave();}));
   app.querySelectorAll('[data-prep-meal-id]').forEach(el=>el.addEventListener('click',()=>togglePrepMeal(el.dataset.prepMealId,Number(el.dataset.prepMealIndex))));
