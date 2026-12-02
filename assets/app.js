@@ -313,9 +313,13 @@ async function loadCloudUserData(){
     state.recipes=[...state.catalogRecipes,...state.userRecipes];
 
     if(window.FuelrCloud.listFavorites){
-      const localFavorites=[...state.favorites];
+      const remapFavoriteId=id=>{
+        const migrated=state.userRecipes.find(r=>r.clientSourceId===id);
+        return String(migrated?.id || id);
+      };
+      const localFavorites=[...state.favorites].map(remapFavoriteId);
       const favoriteMigrationKey='fuelr_local_favorites_migrated_'+state.cloud.user.id;
-      let cloudFavorites=await window.FuelrCloud.listFavorites();
+      let cloudFavorites=(await window.FuelrCloud.listFavorites()).map(remapFavoriteId);
       if(localFavorites.length && localStorage.getItem(favoriteMigrationKey)!=='1'){
         await Promise.all(localFavorites.map(id=>window.FuelrCloud.setFavorite(id,true)));
         cloudFavorites=[...new Set([...cloudFavorites,...localFavorites])];
