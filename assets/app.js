@@ -59,7 +59,7 @@ const state = {
   addRecipeMode: false,
   importDraft: null,
   favorites: Array.isArray(storedFavorites) ? [...new Set(storedFavorites.map(String))] : [],
-  recipeView: localStorage.getItem('fuelr_recipe_view') || 'all',
+  recipeView: localStorage.getItem('fuelr_recipe_view') === 'favorites' ? 'favorites' : 'all',
   recipeSearch: '',
   lastSync: localStorage.getItem('pf_last_sync') || '',
   detailId: '',
@@ -1180,20 +1180,15 @@ function renderRecipes(){
   const target=weeklyMealTarget();
   const remaining=Math.max(0,target-total);
   const query=(state.recipeSearch||'').trim().toLowerCase();
-  const view=['all','favorites','italian','budget'].includes(state.recipeView)?state.recipeView:'all';
+  const view=state.recipeView==='favorites'?'favorites':'all';
   const matchesQuery=r=>{
     const tags=Array.isArray(r.tags)?r.tags.join(' '):'';
     const text=((r.name||'')+' '+(r.portion||'')+' '+(r.sourceName||'')+' '+(r.catalogCategory||'')+' '+tags).toLowerCase();
     const queryMatch=!query || text.includes(query);
-    const viewMatch=view==='all'
-      || (view==='favorites' && isFavorite(r.id))
-      || (view==='italian' && (r.cuisine==='italian' || (r.tags||[]).includes('italian')))
-      || (view==='budget' && r.budgetTier==='bulk');
+    const viewMatch=view==='all' || isFavorite(r.id);
     return queryMatch && viewMatch;
   };
   const favoriteCount=state.recipes.filter(r=>isFavorite(r.id)).length;
-  const italianCount=state.recipes.filter(r=>r.cuisine==='italian' || (r.tags||[]).includes('italian')).length;
-  const budgetCount=state.recipes.filter(r=>r.budgetTier==='bulk').length;
 
   const breakfast=state.recipes.filter(r=>recipeMealType(r)==='breakfast' && matchesQuery(r));
   const lunch=state.recipes.filter(r=>recipeMealType(r)!=='breakfast' && r.catalogCategory==='lunch' && matchesQuery(r));
@@ -1222,10 +1217,8 @@ function renderRecipes(){
     '<section class="cookbook-toolbar compact-cookbook-toolbar">'+
       '<div class="cookbook-search"><span>⌕</span><input id="recipeSearch" value="'+esc(state.recipeSearch||'')+'" placeholder="Search all recipes..."></div>'+
       '<div class="cookbook-quick-filters">'+
-        '<button class="'+(view==='all'?'active':'')+'" data-recipe-view="all">All</button>'+
+        '<button class="'+(view==='all'?'active':'')+'" data-recipe-view="all">Recipes</button>'+
         '<button class="'+(view==='favorites'?'active':'')+'" data-recipe-view="favorites">♥ Favorites <b>'+favoriteCount+'</b></button>'+
-        '<button class="'+(view==='italian'?'active':'')+'" data-recipe-view="italian">Italian <b>'+italianCount+'</b></button>'+
-        '<button class="'+(view==='budget'?'active':'')+'" data-recipe-view="budget">Budget Bulk <b>'+budgetCount+'</b></button>'+
       '</div>'+
     '</section>'+
     '<section class="plan-status-bar compact-plan-status">'+
