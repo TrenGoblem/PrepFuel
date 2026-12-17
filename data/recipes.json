@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "updatedAt": "2026-12-16",
   "optimizationPolicy": {
     "weeklyMealOptions": [
@@ -16120,24 +16120,20 @@
     },
     {
       "id": "turkey-chili-rice-bowls",
-      "name": "Ground Beef Chili & Rice",
+      "name": "Smoky Ground Beef & Rice Skillet",
       "sourceName": "Fuelr Original",
       "catalogCategory": "dinner",
       "mealType": "main",
       "servings": 14,
-      "portion": "Complete meal with frozen green beans",
-      "photo": "https://images.pexels.com/photos/7111387/pexels-photo-7111387.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
-      "photoSource": "Pexels",
-      "photoLicense": "Pexels free use",
-      "photoSourceUrl": "https://www.pexels.com/photo/7111387/",
-      "photoStatus": "Existing illustrative photo; exact dish may differ",
-      "costPerMeal": 2.18,
-      "checkoutTotal": 34.25,
+      "portion": "Seasoned beef, black beans and rice with green beans",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 2,
+      "checkoutTotal": 31.43,
       "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
       "macros": {
-        "calories": 764,
+        "calories": 737,
         "protein": 29,
-        "carbs": 101,
+        "carbs": 95,
         "fat": 24
       },
       "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
@@ -16169,11 +16165,11 @@
         },
         {
           "item": "Crushed tomatoes",
-          "quantity": "56",
+          "quantity": "14",
           "unit": "oz",
           "category": "Pantry",
           "note": "",
-          "usedCost": 3.36
+          "usedCost": 0.84
         },
         {
           "item": "Yellow onion",
@@ -16274,11 +16270,11 @@
         {
           "item": "Crushed tomatoes",
           "category": "Pantry",
-          "buyQuantity": "56",
+          "buyQuantity": "14",
           "unit": "oz",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 3.76,
+          "checkoutCost": 0.94,
           "priceStatus": "estimated; actual package sizes and prices vary"
         },
         {
@@ -16363,12 +16359,12 @@
         }
       ],
       "instructions": [
-        "Cook dry rice according to package directions.",
-        "Brown ground beef, breaking it up, until it reaches 160°F; drain excess grease.",
-        "Add onion, garlic, tomatoes, beans and spices; simmer 25 minutes. Serve over rice.",
-        "Steam green beans 5–7 minutes until tender-crisp. Pack as a side with each serving.",
-        "Divide evenly into the selected number of portions.",
-        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); keep refrigerated at 40°F or below for 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+        "Cook rice according to package directions and drain the black beans.",
+        "Brown ground beef to 160°F, breaking it up, then drain excess grease.",
+        "Soften diced onion and garlic in oil. Add beef, drained beans, crushed tomatoes, chili powder, cumin, salt and pepper. Cook uncovered until thick and nearly dry.",
+        "Fold in cooked rice and toss until evenly seasoned.",
+        "Steam green beans 5–7 minutes and pack alongside each portion.",
+        "Divide evenly among containers. Refrigerate within 2 hours (1 hour above 90°F); refrigerate at 40°F or below for 3–4 days and freeze later portions. Reheat to 165°F."
       ],
       "scaleFactor": 1,
       "maxUpScale": 1.6,
@@ -17974,21 +17970,21 @@
     },
     {
       "id": "chicken-egg-ramen",
-      "name": "Chicken & Egg Ramen",
+      "name": "Chicken & Egg Stir-Fried Ramen",
       "sourceName": "Fuelr Original",
       "catalogCategory": "lunch",
       "mealType": "main",
       "servings": 14,
-      "portion": "Chicken ramen with egg, carrots, garlic-ginger broth and a broccoli side",
+      "portion": "Garlic-soy chicken, scrambled egg and stir-fried noodles with steamed broccoli",
       "photo": "assets/meal-placeholder.svg",
-      "costPerMeal": 2.35,
-      "checkoutTotal": 36.8,
+      "costPerMeal": 1.96,
+      "checkoutTotal": 30.71,
       "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
       "macros": {
-        "calories": 722,
-        "protein": 51,
-        "carbs": 60,
-        "fat": 29
+        "calories": 734,
+        "protein": 50,
+        "carbs": 59,
+        "fat": 33
       },
       "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
       "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
@@ -18006,7 +18002,7 @@
           "quantity": "42",
           "unit": "oz",
           "category": "Grains",
-          "note": "Discard seasoning packet; use listed broth or sauce",
+          "note": "Discard seasoning packet; use the listed garlic-soy sauce.",
           "usedCost": 6.3
         },
         {
@@ -18018,20 +18014,12 @@
           "usedCost": 3.22
         },
         {
-          "item": "Low-sodium chicken broth",
-          "quantity": "21",
-          "unit": "cups",
-          "category": "Pantry",
-          "note": "",
-          "usedCost": 6.3
-        },
-        {
           "item": "Soy sauce",
-          "quantity": "7",
+          "quantity": "14",
           "unit": "tbsp",
           "category": "Sauces",
           "note": "",
-          "usedCost": 0.56
+          "usedCost": 1.12
         },
         {
           "item": "Garlic",
@@ -18051,11 +18039,11 @@
         },
         {
           "item": "Vegetable oil",
-          "quantity": "3.5",
+          "quantity": "7",
           "unit": "tbsp",
           "category": "Pantry",
           "note": "",
-          "usedCost": 0.32
+          "usedCost": 0.63
         },
         {
           "item": "Carrots",
@@ -18106,23 +18094,13 @@
           "priceStatus": "estimated; actual package sizes and prices vary"
         },
         {
-          "item": "Low-sodium chicken broth",
-          "category": "Pantry",
-          "buyQuantity": "21",
-          "unit": "cups",
-          "preferredStore": "Aldi",
-          "altStore": "Walmart",
-          "checkoutCost": 7.06,
-          "priceStatus": "estimated; actual package sizes and prices vary"
-        },
-        {
           "item": "Soy sauce",
           "category": "Sauces",
-          "buyQuantity": "7",
+          "buyQuantity": "14",
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 0.63,
+          "checkoutCost": 1.25,
           "priceStatus": "estimated; actual package sizes and prices vary"
         },
         {
@@ -18148,11 +18126,11 @@
         {
           "item": "Vegetable oil",
           "category": "Pantry",
-          "buyQuantity": "3.5",
+          "buyQuantity": "7",
           "unit": "tbsp",
           "preferredStore": "Aldi",
           "altStore": "Walmart",
-          "checkoutCost": 0.36,
+          "checkoutCost": 0.71,
           "priceStatus": "estimated; actual package sizes and prices vary"
         },
         {
@@ -18177,13 +18155,12 @@
         }
       ],
       "instructions": [
-        "Cook ramen noodles without the seasoning packet until just tender; drain and rinse briefly.",
-        "Slice chicken, sauté in oil with garlic and ginger until 165°F. Add broth, soy sauce and sliced carrots; simmer until carrots are tender.",
-        "Hard-boil eggs until yolks are firm, cool, peel and halve.",
-        "Pack noodles and broth separately to avoid soggy noodles. Add chicken and egg to each portion; combine with hot broth at serving. Freeze later portions of broth and chicken; refrigerate eggs separately and prepare fresh eggs for later days.",
-        "Steam broccoli for 4–6 minutes until tender-crisp; portion as a green side.",
-        "Divide the main dish and side evenly among the selected number of servings.",
-        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+        "Boil ramen noodles until just tender, discard seasoning packets and drain well.",
+        "Slice chicken and cook in half the oil in a hot skillet until 165°F; set aside.",
+        "Scramble beaten eggs in the remaining oil until fully set. Add thinly sliced carrots, garlic and ginger; stir-fry briefly.",
+        "Return chicken to the skillet, add noodles and soy sauce, and toss until evenly coated. Add only a splash of water if needed; cook until no liquid pools.",
+        "Steam broccoli 4–6 minutes and pack alongside the noodles.",
+        "Divide evenly among meal containers. Refrigerate within 2 hours (1 hour above 90°F); refrigerate at 40°F or below for 3–4 days and freeze later portions. Reheat to 165°F."
       ],
       "scaleFactor": 1,
       "maxUpScale": 1.6,
@@ -18902,9 +18879,9 @@
     "builtInTotal": 89,
     "budgetBulkCount": 85,
     "italianCount": 19,
-    "realPhotoCount": 61,
+    "realPhotoCount": 60,
     "creatorRecipes": 0,
-    "note": "Everyday original recipes with complete green sides, staple ingredients and adjustable budgets. Costs and nutrition are estimates; photos are illustrative."
+    "note": "Everyday original recipes with complete green sides, no soup-style meals, staple ingredients and adjustable budgets. Costs and nutrition are estimates; photos are illustrative."
   },
   "photoLibrary": {
     "provider": "Pexels",
