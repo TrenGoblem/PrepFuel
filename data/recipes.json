@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "updatedAt": "2026-12-16",
   "optimizationPolicy": {
     "weeklyMealOptions": [
@@ -17728,18 +17728,1179 @@
         "green-side",
         "italian"
       ]
+    },
+    {
+      "id": "orange-chicken-rice",
+      "name": "Orange Chicken & Rice",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Crispy skillet chicken, homemade orange glaze, rice and broccoli",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 1.64,
+      "checkoutTotal": 25.72,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 767,
+        "protein": 43,
+        "carbs": 112,
+        "fat": 15
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 10.89
+        },
+        {
+          "item": "Dry long-grain rice",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "Dry measure before cooking",
+          "usedCost": 2.45
+        },
+        {
+          "item": "Orange juice",
+          "quantity": "3.5",
+          "unit": "cups",
+          "category": "Beverages",
+          "note": "",
+          "usedCost": 1.4
+        },
+        {
+          "item": "Soy sauce",
+          "quantity": "14",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 1.12
+        },
+        {
+          "item": "Brown sugar",
+          "quantity": "14",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.7
+        },
+        {
+          "item": "White vinegar",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.21
+        },
+        {
+          "item": "Cornstarch",
+          "quantity": "21",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.84
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Ground ginger",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "10.5",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.95
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 3.57
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "category": "Protein",
+          "buyQuantity": "4.375",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 12.2,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Dry long-grain rice",
+          "category": "Grains",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.74,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Orange juice",
+          "category": "Beverages",
+          "buyQuantity": "3.5",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.57,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Soy sauce",
+          "category": "Sauces",
+          "buyQuantity": "14",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.25,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Brown sugar",
+          "category": "Pantry",
+          "buyQuantity": "14",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.78,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "White vinegar",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.24,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Cornstarch",
+          "category": "Pantry",
+          "buyQuantity": "21",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.94,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Ground ginger",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "10.5",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.06,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "category": "Produce",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Cook rice according to package directions.",
+        "Dice chicken and toss in two-thirds of the cornstarch. Pan-fry in oil in batches until golden and 165°F inside.",
+        "Whisk orange juice, soy sauce, brown sugar, vinegar, minced garlic, ginger and remaining cornstarch. Simmer in a saucepan, stirring until glossy and thickened.",
+        "Toss cooked chicken in the orange sauce just before portioning over rice.",
+        "Steam broccoli for 4–6 minutes until tender-crisp; portion as a green side.",
+        "Divide the main dish and side evenly among the selected number of servings.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "asian-inspired",
+        "takeout-style"
+      ]
+    },
+    {
+      "id": "chicken-egg-ramen",
+      "name": "Chicken & Egg Ramen",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Chicken ramen with egg, carrots, garlic-ginger broth and a broccoli side",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 2.35,
+      "checkoutTotal": 36.8,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 722,
+        "protein": 51,
+        "carbs": 60,
+        "fat": 29
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 10.89
+        },
+        {
+          "item": "Instant ramen noodles (without seasoning packet)",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Grains",
+          "note": "Discard seasoning packet; use listed broth or sauce",
+          "usedCost": 6.3
+        },
+        {
+          "item": "Eggs",
+          "quantity": "14",
+          "unit": "whole",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 3.22
+        },
+        {
+          "item": "Low-sodium chicken broth",
+          "quantity": "21",
+          "unit": "cups",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 6.3
+        },
+        {
+          "item": "Soy sauce",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Ground ginger",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "3.5",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.32
+        },
+        {
+          "item": "Carrots",
+          "quantity": "14",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.84
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 3.57
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "category": "Protein",
+          "buyQuantity": "4.375",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 12.2,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Instant ramen noodles (without seasoning packet)",
+          "category": "Grains",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.06,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Eggs",
+          "category": "Protein",
+          "buyQuantity": "14",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.61,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Low-sodium chicken broth",
+          "category": "Pantry",
+          "buyQuantity": "21",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.06,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Soy sauce",
+          "category": "Sauces",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Ground ginger",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.36,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Carrots",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.94,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "category": "Produce",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Cook ramen noodles without the seasoning packet until just tender; drain and rinse briefly.",
+        "Slice chicken, sauté in oil with garlic and ginger until 165°F. Add broth, soy sauce and sliced carrots; simmer until carrots are tender.",
+        "Hard-boil eggs until yolks are firm, cool, peel and halve.",
+        "Pack noodles and broth separately to avoid soggy noodles. Add chicken and egg to each portion; combine with hot broth at serving. Freeze later portions of broth and chicken; refrigerate eggs separately and prepare fresh eggs for later days.",
+        "Steam broccoli for 4–6 minutes until tender-crisp; portion as a green side.",
+        "Divide the main dish and side evenly among the selected number of servings.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "asian-inspired",
+        "takeout-style"
+      ]
+    },
+    {
+      "id": "ground-beef-ramen-stir-fry",
+      "name": "Ground Beef Ramen Stir-Fry",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Savory garlic-soy beef noodles with carrots and green beans",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 2.33,
+      "checkoutTotal": 36.52,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 781,
+        "protein": 30,
+        "carbs": 67,
+        "fat": 43
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "80% lean ground beef",
+          "quantity": "3.5",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 18.52
+        },
+        {
+          "item": "Instant ramen noodles (without seasoning packet)",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Grains",
+          "note": "Discard seasoning packet; use listed broth or sauce",
+          "usedCost": 6.3
+        },
+        {
+          "item": "Soy sauce",
+          "quantity": "14",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 1.12
+        },
+        {
+          "item": "Brown sugar",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.35
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Ground ginger",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Carrots",
+          "quantity": "14",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.84
+        },
+        {
+          "item": "Yellow onion",
+          "quantity": "1.75",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.96
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "3.5",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.32
+        },
+        {
+          "item": "Frozen green beans",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 3.36
+        }
+      ],
+      "shopping": [
+        {
+          "item": "80% lean ground beef",
+          "category": "Protein",
+          "buyQuantity": "3.5",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 20.74,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Instant ramen noodles (without seasoning packet)",
+          "category": "Grains",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 7.06,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Soy sauce",
+          "category": "Sauces",
+          "buyQuantity": "14",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.25,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Brown sugar",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.39,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Ground ginger",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Carrots",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.94,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Yellow onion",
+          "category": "Produce",
+          "buyQuantity": "1.75",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.08,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.36,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen green beans",
+          "category": "Produce",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.76,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Boil ramen without the seasoning packet until just tender and drain.",
+        "Brown beef to 160°F, breaking it up, and drain excess grease.",
+        "Sauté diced onion, carrots, garlic and ginger in oil. Stir in beef, soy sauce, brown sugar and a splash of water.",
+        "Toss the noodles with the beef and sauce over high heat until evenly coated.",
+        "Steam green beans for 5–7 minutes until tender-crisp; portion as a green side.",
+        "Divide the main dish and side evenly among the selected number of servings.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "asian-inspired",
+        "takeout-style"
+      ]
+    },
+    {
+      "id": "sesame-chicken-lo-mein",
+      "name": "Sesame Chicken Lo Mein",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Chicken and savory noodles with carrots, onions and broccoli",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 1.9,
+      "checkoutTotal": 29.78,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 753,
+        "protein": 52,
+        "carbs": 107,
+        "fat": 14
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "quantity": "4.375",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 10.89
+        },
+        {
+          "item": "Dry spaghetti",
+          "quantity": "56",
+          "unit": "oz",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 5.04
+        },
+        {
+          "item": "Soy sauce",
+          "quantity": "21",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 1.68
+        },
+        {
+          "item": "Brown sugar",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.35
+        },
+        {
+          "item": "White vinegar",
+          "quantity": "3.5",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.11
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Ground ginger",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.63
+        },
+        {
+          "item": "Sesame seeds",
+          "quantity": "14",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.84
+        },
+        {
+          "item": "Carrots",
+          "quantity": "28",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 1.68
+        },
+        {
+          "item": "Yellow onion",
+          "quantity": "1.75",
+          "unit": "whole",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.96
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 3.57
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "category": "Protein",
+          "buyQuantity": "4.375",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 12.2,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Dry spaghetti",
+          "category": "Grains",
+          "buyQuantity": "56",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.64,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Soy sauce",
+          "category": "Sauces",
+          "buyQuantity": "21",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.88,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Brown sugar",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.39,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "White vinegar",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.12,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Ground ginger",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.71,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Sesame seeds",
+          "category": "Pantry",
+          "buyQuantity": "14",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.94,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Carrots",
+          "category": "Produce",
+          "buyQuantity": "28",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.88,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Yellow onion",
+          "category": "Produce",
+          "buyQuantity": "1.75",
+          "unit": "whole",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.08,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "category": "Produce",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Boil spaghetti until al dente and drain; reserve a little pasta water.",
+        "Slice chicken thinly and sauté in oil until 165°F; remove from pan.",
+        "Stir-fry sliced carrots and onion with minced garlic and ginger. Mix soy sauce, brown sugar and vinegar.",
+        "Return chicken to pan, add noodles and sauce, toss well with a splash of reserved pasta water and finish with sesame seeds.",
+        "Steam broccoli for 4–6 minutes until tender-crisp; portion as a green side.",
+        "Divide the main dish and side evenly among the selected number of servings.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "asian-inspired",
+        "takeout-style"
+      ]
+    },
+    {
+      "id": "beef-broccoli-rice",
+      "name": "Beef & Broccoli Rice Bowl",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "dinner",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Takeout-style ground beef in savory brown sauce with rice and broccoli",
+      "photo": "assets/meal-placeholder.svg",
+      "costPerMeal": 2.09,
+      "checkoutTotal": 32.69,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 756,
+        "protein": 32,
+        "carbs": 95,
+        "fat": 27
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Budget-friendly takeout-inspired bulk recipe. Green side included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "80% lean ground beef",
+          "quantity": "3.5",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 18.52
+        },
+        {
+          "item": "Dry long-grain rice",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Grains",
+          "note": "Dry measure before cooking",
+          "usedCost": 2.45
+        },
+        {
+          "item": "Soy sauce",
+          "quantity": "21",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "",
+          "usedCost": 1.68
+        },
+        {
+          "item": "Brown sugar",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.35
+        },
+        {
+          "item": "Cornstarch",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Garlic",
+          "quantity": "14",
+          "unit": "cloves",
+          "category": "Produce",
+          "note": "",
+          "usedCost": 0.56
+        },
+        {
+          "item": "Ground ginger",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "3.5",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.32
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "quantity": "56",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 4.76
+        }
+      ],
+      "shopping": [
+        {
+          "item": "80% lean ground beef",
+          "category": "Protein",
+          "buyQuantity": "3.5",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 20.74,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Dry long-grain rice",
+          "category": "Grains",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.74,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Soy sauce",
+          "category": "Sauces",
+          "buyQuantity": "21",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.88,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Brown sugar",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.39,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Cornstarch",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic",
+          "category": "Produce",
+          "buyQuantity": "14",
+          "unit": "cloves",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.63,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Ground ginger",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.36,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "category": "Produce",
+          "buyQuantity": "56",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 5.33,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Cook rice according to package directions.",
+        "Brown ground beef to 160°F; drain excess grease.",
+        "Sauté garlic and ginger in oil. Whisk soy sauce, brown sugar and cornstarch with a splash of cold water, add to the skillet and simmer until thickened.",
+        "Toss the beef with the brown sauce and serve over rice.",
+        "Steam broccoli for 4–6 minutes until tender-crisp; portion as a green side.",
+        "Divide the main dish and side evenly among the selected number of servings.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); refrigerate at 40°F or below for up to 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "asian-inspired",
+        "takeout-style"
+      ]
     }
   ],
   "cookbook": {
     "name": "Fuelr Everyday Bulk Cookbook",
-    "recipeCount": 84,
+    "recipeCount": 89,
     "counts": {
       "breakfast": 20,
-      "lunch": 32,
-      "dinner": 32
+      "lunch": 34,
+      "dinner": 35
     },
-    "builtInTotal": 84,
-    "budgetBulkCount": 80,
+    "builtInTotal": 89,
+    "budgetBulkCount": 85,
     "italianCount": 19,
     "realPhotoCount": 61,
     "creatorRecipes": 0,
