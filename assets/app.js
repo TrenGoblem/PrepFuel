@@ -72,6 +72,11 @@ const syncBtn = document.getElementById('syncBtn');
 const toast = document.getElementById('toast');
 const money = v => '$' + Number(v || 0).toFixed(2);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
+const budgetPeriodFactor = (period,weeks) => period==='semester' ? 2 : period==='monthly' ? weeks/(52/12) : 1;
+const budgetPeriodPreference = () => ['year','semester','monthly'].includes(localStorage.getItem('fuelr_budget_period')) ? localStorage.getItem('fuelr_budget_period') : 'year';
+const budgetPeriodOptions = () => [['year','School year'],['semester','Semester'],['monthly','Monthly']].map(([id,label])=>`<option value="${id}" ${budgetPeriodPreference()===id?'selected':''}>${label}</option>`).join('');
+const displayBudget = () => Math.round(state.settings.schoolYearBudget / budgetPeriodFactor(budgetPeriodPreference(),state.settings.academicWeeks)*100)/100;
+const annualBudgetFromInput = (amount,period,weeks) => Math.round(amount*budgetPeriodFactor(period,weeks)*100)/100;
 const mealTarget = () => state.settings.schoolYearBudget / (state.settings.academicWeeks * state.settings.mealsPerWeek);
 const weeklyBudget = () => mealTarget() * state.settings.mealsPerWeek;
 const plannedYear = () => weeklyBudget() * state.settings.academicWeeks;
@@ -1555,7 +1560,7 @@ function renderYou(){
     <section class="settings-card you-settings">
       <div class="settings-card-head"><span class="summary-icon blue">01</span><div><h3>Food system</h3><p>Change the numbers that drive Fuelr</p></div></div>
       <div class="field"><label>Prepared meals each week</label><div class="weekly-meal-selector">${weeklyButtons}</div><small>7 = one/day · 14 = two/day · 21 = three/day. You can still split the week across multiple recipes.</small></div>
-      <div class="split"><div class="field"><label>School-year budget</label><input id="sBudget" type="number" step="1" value="${state.settings.schoolYearBudget}"></div><div class="field"><label>Academic weeks</label><input id="sWeeks" type="number" step="1" value="${state.settings.academicWeeks}"></div></div>
+      <div class="split"><div class="field"><label>Food budget</label><input id="sBudget" type="number" min="0.01" step="0.01" value="${displayBudget()}"><select id="sBudgetPeriod" aria-label="Budget period">${budgetPeriodOptions()}</select><small>Semester = half the academic year; monthly = average 4.33 weeks.</small></div><div class="field"><label>Academic weeks</label><input id="sWeeks" type="number" step="1" value="${state.settings.academicWeeks}"></div></div>
       <div class="split"><div class="field"><label>Preferred store</label><input id="sStore" value="${esc(state.settings.preferredStore)}"></div><div class="field"><label>Backup store</label><input id="sAlt" value="${esc(state.settings.altStore)}"></div></div>
       <div class="derived-cap"><span>Calculated meal cap</span><strong>${money(mealTarget())}</strong><small>${money(state.settings.schoolYearBudget)} ÷ ${state.settings.academicWeeks} weeks ÷ ${target} meals</small></div>
       <button id="saveSettings" class="btn primary full save-settings">Save my Fuelr</button>
@@ -1604,7 +1609,7 @@ function renderOnboarding(){
 
   if(step===3) return shell(`<div class="onboard-copy"><div class="eyebrow">03 · Budget + stores</div><h1>Give every dollar a <span class="accent">job.</span></h1><p>Fuelr divides your budget across the ${weeklyMealTarget()} prepared meals you selected each week.</p></div>
     <div class="onboard-card">
-      <div class="field"><label>School-year food budget</label><div class="money-input"><span>$</span><input id="obBudget" type="number" value="${state.settings.schoolYearBudget}"></div></div>
+      <div class="field"><label>Food budget</label><div class="money-input"><span>$</span><input id="obBudget" type="number" min="0.01" step="0.01" value="${displayBudget()}"></div><select id="obBudgetPeriod" aria-label="Budget period">${budgetPeriodOptions()}</select><small>Choose any amount and budget period.</small></div>
       <div class="field"><label>Academic weeks</label><input id="obWeeks" type="number" value="${state.settings.academicWeeks}"></div>
       <div class="split"><div class="field"><label>Preferred store</label><input id="obStore" value="${esc(state.settings.preferredStore)}"></div><div class="field"><label>Backup store</label><input id="obAlt" value="${esc(state.settings.altStore)}"></div></div>
       <div class="onboard-result"><span>CURRENT TARGET</span><strong id="obMealTargetPreview">${money(mealTarget())}</strong><small>per meal · ${weeklyMealTarget()} prepared meals each week</small></div>
@@ -1941,7 +1946,7 @@ function renderSettings(){
 
       <div class="settings-card">
         <div class="settings-card-head"><span class="summary-icon dark">02</span><div><h3>Budget + stores</h3><p>Controls recipe optimization and grocery planning</p></div></div>
-        <div class="split"><div class="field"><label>School-year budget</label><input id="sBudget" type="number" step="1" value="${state.settings.schoolYearBudget}"></div><div class="field"><label>Academic weeks</label><input id="sWeeks" type="number" step="1" value="${state.settings.academicWeeks}"></div></div>
+        <div class="split"><div class="field"><label>Food budget</label><input id="sBudget" type="number" min="0.01" step="0.01" value="${displayBudget()}"><select id="sBudgetPeriod" aria-label="Budget period">${budgetPeriodOptions()}</select><small>Semester = half the academic year; monthly = average 4.33 weeks.</small></div><div class="field"><label>Academic weeks</label><input id="sWeeks" type="number" step="1" value="${state.settings.academicWeeks}"></div></div>
         <div class="split"><div class="field"><label>Preferred store</label><input id="sStore" value="${esc(state.settings.preferredStore)}"></div><div class="field"><label>Backup store</label><input id="sAlt" value="${esc(state.settings.altStore)}"></div></div>
       </div>
 
@@ -2054,6 +2059,7 @@ function bindDynamic(){
     if(el.dataset.budgetPreset==='semester-saver'){
       state.settings.schoolYearBudget=1000;
       state.settings.academicWeeks=32;
+      localStorage.setItem('fuelr_budget_period','semester');
       saveSettings();
       persistProfileToCloud();
       showToast('Budget set to $500 per 16-week semester');
@@ -2061,20 +2067,40 @@ function bindDynamic(){
     }
   }));
   app.querySelectorAll('[data-goal]').forEach(el=>el.addEventListener('click',()=>{state.profile.goal=el.dataset.goal;saveProfile();render();}));
+  function bindBudgetPeriod(prefix){
+    const input=document.getElementById(prefix+'Budget');
+    const select=document.getElementById(prefix+'BudgetPeriod');
+    if(!input||!select) return;
+    let previous=select.value;
+    select.addEventListener('change',()=>{
+      const weeks=Number(document.getElementById(prefix+'Weeks')?.value)||state.settings.academicWeeks;
+      const amount=Number(input.value);
+      if(amount>0) input.value=(annualBudgetFromInput(amount,previous,weeks)/budgetPeriodFactor(select.value,weeks)).toFixed(2);
+      previous=select.value;
+      if(prefix==='ob') refreshOnboardBudget();
+    });
+  }
   const refreshOnboardBudget=()=>{
     const budget=Number(document.getElementById('obBudget')?.value)||state.settings.schoolYearBudget;
     const weeks=Number(document.getElementById('obWeeks')?.value)||state.settings.academicWeeks;
     const preview=document.getElementById('obMealTargetPreview');
-    if(preview) preview.textContent=money(budget/(weeks*weeklyMealTarget()));
+    const annual=annualBudgetFromInput(budget,document.getElementById('obBudgetPeriod')?.value||'year',weeks);
+    if(preview) preview.textContent=money(annual/(weeks*weeklyMealTarget()));
   };
+  bindBudgetPeriod('ob'); bindBudgetPeriod('s');
   document.getElementById('obBudget')?.addEventListener('input',refreshOnboardBudget);
   document.getElementById('obWeeks')?.addEventListener('input',refreshOnboardBudget);
   app.querySelectorAll('[data-ob-back]').forEach(el=>el.addEventListener('click',()=>{state.onboardingStep=Math.max(0,state.onboardingStep-1);render();}));
   app.querySelectorAll('[data-ob-next]').forEach(el=>el.addEventListener('click',()=>{
     if(state.onboardingStep===1 && !state.profile.schoolId){ showToast('Choose a school or Fuelr theme'); return; }
     if(state.onboardingStep===3){
-      state.settings.schoolYearBudget=Number(document.getElementById('obBudget')?.value)||DEFAULTS.schoolYearBudget;
-      state.settings.academicWeeks=Number(document.getElementById('obWeeks')?.value)||DEFAULTS.academicWeeks;
+      const amount=Number(document.getElementById('obBudget')?.value);
+      const period=document.getElementById('obBudgetPeriod')?.value||'year';
+      const weeks=Number(document.getElementById('obWeeks')?.value);
+      if(!(amount>0&&weeks>0)){showToast('Enter a positive budget and week count');return;}
+      state.settings.academicWeeks=weeks;
+      state.settings.schoolYearBudget=annualBudgetFromInput(amount,period,weeks);
+      localStorage.setItem('fuelr_budget_period',period);
       state.settings.preferredStore=document.getElementById('obStore')?.value||'Aldi';
       state.settings.altStore=document.getElementById('obAlt')?.value||'Walmart';
       saveSettings(); saveProfile();
@@ -2099,8 +2125,13 @@ function bindDynamic(){
 
   const save=document.getElementById('saveSettings');
   if(save) save.addEventListener('click',()=>{
-    state.settings.schoolYearBudget=Number(document.getElementById('sBudget')?.value)||DEFAULTS.schoolYearBudget;
-    state.settings.academicWeeks=Number(document.getElementById('sWeeks')?.value)||DEFAULTS.academicWeeks;
+    const amount=Number(document.getElementById('sBudget')?.value);
+    const period=document.getElementById('sBudgetPeriod')?.value||'year';
+    const weeks=Number(document.getElementById('sWeeks')?.value);
+    if(!(amount>0&&weeks>0)){showToast('Enter a positive budget and week count');return;}
+    state.settings.academicWeeks=weeks;
+    state.settings.schoolYearBudget=annualBudgetFromInput(amount,period,weeks);
+    localStorage.setItem('fuelr_budget_period',period);
     state.settings.mealsPerWeek=WEEKLY_MEAL_OPTIONS.includes(Number(state.settings.mealsPerWeek))?Number(state.settings.mealsPerWeek):DEFAULTS.mealsPerWeek;
     state.settings.preferredStore=document.getElementById('sStore')?.value||'Aldi';
     state.settings.altStore=document.getElementById('sAlt')?.value||'Walmart';
