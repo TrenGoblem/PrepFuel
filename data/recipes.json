@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "updatedAt": "2026-12-16",
   "optimizationPolicy": {
     "weeklyMealOptions": [
@@ -8993,6 +8993,271 @@
       ]
     },
     {
+      "id": "buffalo-chicken-mac-cheese",
+      "name": "Buffalo Chicken Mac & Cheese",
+      "sourceName": "Fuelr Original",
+      "catalogCategory": "lunch",
+      "mealType": "main",
+      "servings": 14,
+      "portion": "Creamy buffalo chicken macaroni with a steamed broccoli side",
+      "photo": "https://images.pexels.com/photos/4371845/pexels-photo-4371845.jpeg?auto=compress&cs=tinysrgb&w=900&h=600&fit=crop",
+      "photoSource": "Pexels",
+      "photoLicense": "Pexels free use",
+      "photoSourceUrl": "https://www.pexels.com/photo/4371845/",
+      "photoStatus": "Existing illustrative photo; exact dish may differ",
+      "costPerMeal": 1.8,
+      "checkoutTotal": 28.27,
+      "priceStatus": "Illustrative Aldi-style used-cost estimate, not live store pricing; checkout cost approximate",
+      "macros": {
+        "calories": 776,
+        "protein": 51,
+        "carbs": 79,
+        "fat": 31
+      },
+      "macrosStatus": "Calculated from approximate ingredient nutrition; actual brands, drained fat and portions vary.",
+      "optimizationNote": "Bulk staple recipe with measured ingredients. Green sides are included in cost and nutrition. Adjustable bulk portions; use your own budget.",
+      "ingredients": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "quantity": "3.5",
+          "unit": "lb",
+          "category": "Protein",
+          "note": "",
+          "usedCost": 8.72
+        },
+        {
+          "item": "Dry elbow macaroni",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Grains",
+          "note": "",
+          "usedCost": 3.78
+        },
+        {
+          "item": "Milk",
+          "quantity": "7",
+          "unit": "cups",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 1.4
+        },
+        {
+          "item": "Cheddar cheese",
+          "quantity": "14",
+          "unit": "oz",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 3.22
+        },
+        {
+          "item": "Butter",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Dairy",
+          "note": "",
+          "usedCost": 0.84
+        },
+        {
+          "item": "All-purpose flour",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.14
+        },
+        {
+          "item": "Salt",
+          "quantity": "1.75",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.02
+        },
+        {
+          "item": "Black pepper",
+          "quantity": "1.75",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.12
+        },
+        {
+          "item": "Vegetable oil",
+          "quantity": "7",
+          "unit": "tbsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.63
+        },
+        {
+          "item": "Buffalo wing sauce",
+          "quantity": "21",
+          "unit": "tbsp",
+          "category": "Sauces",
+          "note": "Adjust heat to taste",
+          "usedCost": 2.52
+        },
+        {
+          "item": "Garlic powder",
+          "quantity": "3.5",
+          "unit": "tsp",
+          "category": "Pantry",
+          "note": "",
+          "usedCost": 0.28
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "quantity": "42",
+          "unit": "oz",
+          "category": "Produce",
+          "note": "Included green side",
+          "usedCost": 3.57
+        }
+      ],
+      "shopping": [
+        {
+          "item": "Boneless skinless chicken breast",
+          "category": "Protein",
+          "buyQuantity": "3.5",
+          "unit": "lb",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 9.77,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Dry elbow macaroni",
+          "category": "Grains",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4.23,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Milk",
+          "category": "Dairy",
+          "buyQuantity": "7",
+          "unit": "cups",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 1.57,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Cheddar cheese",
+          "category": "Dairy",
+          "buyQuantity": "14",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 3.61,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Butter",
+          "category": "Dairy",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.94,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "All-purpose flour",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.16,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Salt",
+          "category": "Pantry",
+          "buyQuantity": "1.75",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.02,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Black pepper",
+          "category": "Pantry",
+          "buyQuantity": "1.75",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.13,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Vegetable oil",
+          "category": "Pantry",
+          "buyQuantity": "7",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.71,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Buffalo wing sauce",
+          "category": "Sauces",
+          "buyQuantity": "21",
+          "unit": "tbsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 2.82,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Garlic powder",
+          "category": "Pantry",
+          "buyQuantity": "3.5",
+          "unit": "tsp",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 0.31,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        },
+        {
+          "item": "Frozen broccoli florets",
+          "category": "Produce",
+          "buyQuantity": "42",
+          "unit": "oz",
+          "preferredStore": "Aldi",
+          "altStore": "Walmart",
+          "checkoutCost": 4,
+          "priceStatus": "estimated; actual package sizes and prices vary"
+        }
+      ],
+      "instructions": [
+        "Cook elbow macaroni in boiling water until al dente; drain and reserve a little pasta water.",
+        "Dice chicken breast, season with garlic powder, salt and black pepper, and cook in vegetable oil until the thickest pieces reach 165°F.",
+        "Melt butter in a saucepan, whisk in flour for 1 minute, then gradually whisk in milk. Simmer until thickened. Remove from heat and stir in cheddar until melted.",
+        "Stir buffalo wing sauce into the cheese sauce, then fold in the chicken and macaroni. Add reserved pasta water as needed for a creamy texture.",
+        "Steam broccoli for 4–6 minutes until tender-crisp. Divide the macaroni and broccoli equally among meal containers.",
+        "Refrigerate or freeze within 2 hours of cooking (1 hour above 90°F); keep refrigerated at 40°F or below for 3–4 days, freeze later portions, and reheat cooked leftovers to 165°F."
+      ],
+      "scaleFactor": 1,
+      "maxUpScale": 1.6,
+      "portionMode": "bulk",
+      "budgetTier": "bulk",
+      "tags": [
+        "simple",
+        "meal-prep",
+        "green-side",
+        "buffalo",
+        "chicken",
+        "mac-and-cheese"
+      ]
+    },
+    {
       "id": "chicken-bacon-ranch-wraps",
       "name": "Chicken, Bacon & Cheese Wrap",
       "sourceName": "Fuelr Original",
@@ -17467,16 +17732,16 @@
   ],
   "cookbook": {
     "name": "Fuelr Everyday Bulk Cookbook",
-    "recipeCount": 83,
+    "recipeCount": 84,
     "counts": {
       "breakfast": 20,
-      "lunch": 31,
+      "lunch": 32,
       "dinner": 32
     },
-    "builtInTotal": 83,
-    "budgetBulkCount": 79,
+    "builtInTotal": 84,
+    "budgetBulkCount": 80,
     "italianCount": 19,
-    "realPhotoCount": 60,
+    "realPhotoCount": 61,
     "creatorRecipes": 0,
     "note": "Everyday original recipes with complete green sides, staple ingredients and adjustable budgets. Costs and nutrition are estimates; photos are illustrative."
   },
