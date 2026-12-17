@@ -91,6 +91,10 @@ const recipeBudgetFactor = r => {
   if(!Number.isFinite(base) || base<=0) return 1;
   const ratio=mealTarget()/base;
   const maxUp=Number(r?.maxUpScale)||1.6;
+  // A complete sandwich/wrap cannot be scaled into a fraction of a serving.
+  if(r?.portionMode==='fixed') return 1;
+  // Bulk meals can grow with the budget, but retain at least 80% of the base portion.
+  if(r?.portionMode==='bulk') return Math.max(0.8,Math.min(ratio,maxUp));
   return ratio>1 ? Math.min(ratio,maxUp) : ratio;
 };
 const recipeBatchFactor = (r,count) => (Number(count)/Number(r?.servings||14))*recipeBudgetFactor(r);
@@ -1026,7 +1030,7 @@ function recipeCard(r){
       <img src="${photo}" alt="${esc(r.name)}" onerror="this.src='assets/meal-placeholder.svg'">
       <div class="meal-photo-top">
         <span class="meal-tag">${selected?count+' MEALS THIS WEEK':type==='breakfast'?'BREAKFAST':'LUNCH / DINNER'}</span>
-        <span class="meal-cost">${money(mealTarget())}/meal target</span>
+        <span class="meal-cost">${money(effectiveRecipeCostPerMeal(r))}/meal est.</span>
       </div>
       <button class="recipe-heart ${isFavorite(r.id)?'active':''}" data-favorite-id="${esc(r.id)}" aria-label="${isFavorite(r.id)?'Remove from favorites':'Add to favorites'}">♥</button>
     </div>
@@ -1070,7 +1074,7 @@ function compactCookbookCard(r){
       '<div class="compact-recipe-meta">'+
         (protein?'<span><b>'+esc(protein)+'g</b> P</span>':'')+
         (calories?'<span><b>'+esc(calories)+'</b> cal</span>':'')+
-        (r.budgetTier==='bulk'?'<span class="value-cost"><b>'+money(r.costPerMeal)+'</b> base</span>':'')+
+        '<span class="value-cost"><b>'+money(effectiveRecipeCostPerMeal(r))+'</b> est.</span>'+
       '</div>'+
       '<div class="compact-recipe-footer">'+
         '<div class="compact-plan-buttons">'+planButtons+'</div>'+
@@ -1503,7 +1507,7 @@ function renderWeekPlan(){
   const target=weeklyMealTarget();
   return `<section class="week-plan-card">
     <div class="week-plan-head"><div><span>THIS WEEK</span><h2>${total}/${target} meals planned</h2></div><strong>${money(weeklyBudget())}</strong></div>
-    ${entries.length?entries.map((x,i)=>`<div class="week-plan-recipe"><div class="week-letter">${String.fromCharCode(65+i)}</div><div><strong>${esc(x.recipe.name)}</strong><small>${x.count} meals · ${money(mealTarget()*x.count)} used-cost target</small></div><span>${x.count}</span></div>`).join(''):`<div class="week-empty"><h3>Build this week first.</h3><p>Your target is ${target} meals: ${planExamples(target)}.</p></div>`}
+    ${entries.length?entries.map((x,i)=>`<div class="week-plan-recipe"><div class="week-letter">${String.fromCharCode(65+i)}</div><div><strong>${esc(x.recipe.name)}</strong><small>${x.count} meals · ${money(recipeUsedCost(x.recipe,x.count))} estimated used cost</small></div><span>${x.count}</span></div>`).join(''):`<div class="week-empty"><h3>Build this week first.</h3><p>Your target is ${target} meals: ${planExamples(target)}.</p></div>`}
     <button class="btn primary full" data-go="recipes">${total?'Edit meal choices':'Choose meals'}</button>
   </section>`;
 }
@@ -1665,13 +1669,13 @@ function renderRecipeDetail(r){
           <strong>${money(mealTarget())}</strong>
           <small>${money(batchUsed)} used-cost target for ${count} meals</small>
         </div>
-        <div class="scale-explain"><span>LIVE BUDGET ADJUSTMENT</span><strong>×${recipeBudgetFactor(r).toFixed(2)}</strong><small>Fuelr scales the stored recipe to your personal meal cap, then scales every listed ingredient to 7, 14, or 21 meals — including salt, spices, oils and sauces.</small></div>
+        <div class="scale-explain"><span>LIVE BUDGET ADJUSTMENT</span><strong>×${recipeBudgetFactor(r).toFixed(2)}</strong><small>${r.portionMode==='fixed'?'This complete sandwich, wrap or breakfast stays at one serving per meal.':r.portionMode==='bulk'?'Bulk portions adjust with your budget between 80% and 160% of the base recipe. All ingredients, including the green side, scale together.':'Fuelr scales ingredients toward your personal meal cap and batch size.'}</small></div>
         ${r.original?`<div class="source-compare">
           <div><span>SOURCE</span><strong>${esc(r.original.servings)} servings</strong><small>${r.original.portion?esc(r.original.portion):'original recipe'}</small></div>
           <div class="compare-arrow">→</div>
           <div><span>FUELR</span><strong>${count} meals</strong><small>${esc(r.portion||'optimized portion')}</small></div>
         </div>`:''}
-        <div class="detail-price">${money(mealTarget())} <small>/ meal target · ${r.budgetTier==='bulk'?'base recipe estimate '+money(r.costPerMeal)+' / meal · ':''}${esc(r.priceStatus||'estimated')}</small></div>
+        <div class="detail-price">${money(effectiveRecipeCostPerMeal(r))} <small>/ estimated meal · budget ${money(mealTarget())} · ${esc(r.priceStatus||'estimated')}</small></div>${effectiveRecipeCostPerMeal(r)>mealTarget()+0.005?'<div class="notice">This meal exceeds your per-meal budget at a practical portion. Pair it with a cheaper batch or choose a lower-cost recipe.</div>':''}
         <div class="macro-grid clean-macros">
           <div class="macro"><strong>${esc(macroFor(r,'calories') ?? '—')}</strong><small>Calories</small></div>
           <div class="macro"><strong>${esc(macroFor(r,'protein') ?? '—')}${macroFor(r,'protein')?'g':''}</strong><small>Protein</small></div>
@@ -1709,9 +1713,10 @@ function renderGrocery(){
     </section>
     <section class="grocery-summary">
       <article><span>Meals planned</span><strong>${total}/${target}</strong><small>${entries.length?planShape()+' meal batches':'choose meals first'}</small></article>
-      <article><span>Used-cost target</span><strong>${money(usedTotal)}</strong><small>meal ingredients only</small></article>
+      <article><span>Estimated used cost</span><strong>${money(usedTotal)}</strong><small>weekly budget ${money(weeklyBudget())}</small></article>
       <article><span>Checkout estimate</span><strong>${money(checkoutTotal)}</strong><small>full packages can vary</small></article>
     </section>
+    ${usedTotal>weeklyBudget()+0.005?`<div class="notice">Estimated ingredient cost is ${money(usedTotal-weeklyBudget())} over your weekly budget. Choose a cheaper batch or adjust the budget.</div>`:''}
     ${entries.length?entries.map(x=>`<section class="section grocery-recipe-block">
       <div class="section-head clean-head"><div><h2>${esc(x.recipe.name)}</h2><p>${x.count} meals · ${money(recipeUsedCost(x.recipe,x.count))} estimated used cost</p></div><span class="soft-pill">${x.count} meals</span></div>
       ${groceryRows(x.recipe,x.count)}
@@ -1887,14 +1892,14 @@ function renderBudget(){
       </div>
     </section>
     <section class="semester-saver-card">
-      <div><span>BUDGET MODE</span><h3>$500 semester example</h3><p>A 16-week semester at $500 is about $31.25/week. At 14 prepared meals/week, that is about $2.23 per meal — exactly what the Budget Bulk cookbook is built to support.</p></div>
+      <div><span>BUDGET MODE</span><h3>$500 semester example</h3><p>A 16-week semester at $500 is about $31.25/week. At 14 prepared meals/week, that is about $2.23 per meal. This optional preset is just an example; set any budget and week count in Settings.</p></div>
       <button data-budget-preset="semester-saver">Use $500 / semester</button>
     </section>
     <section class="section"><div class="card budget-breakdown"><div class="card-body">
       <div class="budget-row"><div class="name">Weekly target</div><div class="amount">${weeklyMeals} meals</div><small>${weeklyMealDescription(weeklyMeals)}. Valid batch combinations: ${planExamples(weeklyMeals)}.</small></div>
       <div class="budget-row"><div class="name">Dynamic recipe target</div><div class="amount">${money(target)}/meal</div><small>Fuelr adjusts optimized recipe quantities when the user's weekly meal count changes.</small></div>
-      <div class="budget-row"><div class="name">Budget Bulk range</div><div class="amount">$1.85–$2.95</div><small>Base used-cost estimates for the new value-focused recipes before any personal scaling.</small></div>
-      <div class="budget-row"><div class="name">Optimization rule</div><div class="amount">smart scale</div><small>Fuelr scales recipes down when needed and caps upward scaling on very cheap recipes so portions get bigger without becoming unrealistic.</small></div>
+      <div class="budget-row"><div class="name">Budget Bulk cookbook</div><div class="amount">Value meals</div><small>Compare estimated meal costs; prioritize rice, pasta, chicken, ground beef and frozen greens.</small></div>
+      <div class="budget-row"><div class="name">Optimization rule</div><div class="amount">smart scale</div><small>Bulk recipes scale within practical portion limits; sandwiches and wraps stay whole. Estimates above your cap are shown rather than hidden.</small></div>
     </div></div></section>`;
 }
 
