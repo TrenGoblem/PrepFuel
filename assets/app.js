@@ -63,7 +63,7 @@ const state = {
   recipeSearch: '',
   lastSync: localStorage.getItem('pf_last_sync') || '',
   detailId: '',
-  cloud: { ready:false, session:null, user:null, mode:'signin', error:'', message:'' }
+  cloud: { ready:false, session:null, user:null, mode:'signin', error:'', message:'', email:'', recovery:false }
 };
 
 const app = document.getElementById('app');
@@ -541,7 +541,8 @@ async function initCloud(){
     state.cloud.ready=true;
     state.cloud.session=result.session||null;
     state.cloud.user=result.user||null;
-    if(state.cloud.session) await loadCloudUserData();
+    state.cloud.recovery=Boolean(window.FuelrCloud.recovery && state.cloud.session);
+    if(state.cloud.session && !state.cloud.recovery) await loadCloudUserData();
   }catch(err){
     state.cloud.ready=true;
     state.cloud.error='Cloud connection failed. Refresh and try again.';
@@ -553,7 +554,8 @@ async function initCloud(){
       state.cloud.user=e.detail?.user||null;
       state.cloud.error='';
       state.cloud.message='';
-      if(state.cloud.session) await loadCloudUserData();
+      state.cloud.recovery=Boolean(e.detail?.recovery && state.cloud.session);
+      if(state.cloud.session && !state.cloud.recovery) await loadCloudUserData();
       render();
     });
   }
@@ -562,21 +564,25 @@ async function initCloud(){
 
 function renderAuthGate(){
   const signup=state.cloud.mode==='signup';
+  const reset=state.cloud.mode==='reset';
+  const recovery=state.cloud.recovery;
+  if(recovery) return `<div class="auth-shell"><div class="auth-mark">FR</div><div class="eyebrow">Fuelr account</div><h1>Set a new password.</h1><div class="auth-card"><div class="field"><label>New password</label><input id="authPassword" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters"></div><div class="field"><label>Confirm new password</label><input id="authConfirmPassword" type="password" autocomplete="new-password"></div>${state.cloud.error?`<div class="auth-message error">${esc(state.cloud.error)}</div>`:''}<button class="btn primary full" id="authUpdatePassword">Save new password</button></div></div>`;
   return `<div class="auth-shell">
     <div class="auth-mark">FR</div>
     <div class="eyebrow">Fuelr account</div>
-    <h1>${signup?'Create your':'Welcome'} <span class="accent">Fuelr.</span></h1>
-    <p>${signup?'Your recipes, school theme, weekly plan and prep progress will follow you across devices.':'Sign in to your personal food system.'}</p>
+    <h1>${reset?'Reset your password.':signup?'Create your':'Welcome'} ${reset?'':'<span class="accent">Fuelr.</span>'}</h1>
+    <p>${reset?'Enter your account email to request a secure password reset link.':signup?'Your recipes, school theme, weekly plan and prep progress will follow you across devices.':'Sign in to your personal food system.'}</p>
     <div class="auth-card">
       <div class="auth-switch">
-        <button class="${!signup?'active':''}" data-auth-mode="signin">Sign in</button>
+        <button class="${!signup&&!reset?'active':''}" data-auth-mode="signin">Sign in</button>
         <button class="${signup?'active':''}" data-auth-mode="signup">Create account</button>
       </div>
-      <div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
-      <div class="field"><label>Password</label><input id="authPassword" type="password" autocomplete="${signup?'new-password':'current-password'}" placeholder="At least 6 characters"></div>
+      <div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="email" value="${esc(state.cloud.email)}" placeholder="you@example.com"></div>
+      ${reset?'':`<div class="field"><label>Password</label><input id="authPassword" type="password" autocomplete="${signup?'new-password':'current-password'}" placeholder="At least 6 characters"></div>`}
       ${state.cloud.error?`<div class="auth-message error">${esc(state.cloud.error)}</div>`:''}
       ${state.cloud.message?`<div class="auth-message">${esc(state.cloud.message)}</div>`:''}
-      <button class="btn primary full auth-submit" id="authSubmit">${signup?'Create my Fuelr':'Sign in'}</button>
+      <button class="btn primary full auth-submit" id="authSubmit">${reset?'Send reset link':signup?'Create my Fuelr':'Sign in'}</button>
+      ${reset?'<button class="link-btn" data-auth-mode="signin">Back to sign in</button>':'<button class="link-btn" data-auth-mode="reset">Forgot password?</button>'}
       <small class="auth-footnote">Fuelr uses secure account authentication. Your private recipes remain tied to your account.</small>
     </div>
   </div>`;
@@ -585,11 +591,21 @@ function renderAuthGate(){
 async function submitAuth(){
   const email=document.getElementById('authEmail')?.value.trim();
   const password=document.getElementById('authPassword')?.value||'';
+  state.cloud.email=email||'';
+  if(state.cloud.mode==='reset'){
+    if(!email || !email.includes('@')){state.cloud.error='Enter your account email.';render();return;}
+    state.cloud.error=''; state.cloud.message='';
+    const button=document.getElementById('authSubmit'); if(button) button.disabled=true;
+    try{const result=await window.FuelrCloud.resetPassword(email);if(result?.error)throw result.error;state.cloud.message='If this email is eligible, a reset link will be sent. Check spam or junk as well.';}
+    catch(err){state.cloud.error=err?.message||'Could not request a reset link.';}
+    render();return;
+  }
   if(!email || password.length<6){
     state.cloud.error='Enter a valid email and a password with at least 6 characters.';
     render(); return;
   }
   state.cloud.error=''; state.cloud.message='';
+  const button=document.getElementById('authSubmit'); if(button) button.disabled=true;
   try{
     const result=state.cloud.mode==='signup'
       ? await window.FuelrCloud.signUp(email,password)
@@ -602,14 +618,23 @@ async function submitAuth(){
       await loadCloudUserData();
       render();
     }else if(state.cloud.mode==='signup'){
-      state.cloud.message='Account created. Check your email if confirmation is required, then sign in.';
+      state.cloud.message='If a new account can be created, a confirmation email will be sent. Already registered? Sign in or use Forgot password.';
       state.cloud.mode='signin';
       render();
     }
   }catch(err){
-    state.cloud.error=err?.message||'Could not sign in.';
+    state.cloud.error=err?.code==='invalid_credentials'?'Email or password is incorrect. Try again or use Forgot password.':err?.message||'Could not sign in.';
     render();
   }
+}
+
+async function submitNewPassword(){
+  const password=document.getElementById('authPassword')?.value||'';
+  const confirm=document.getElementById('authConfirmPassword')?.value||'';
+  if(password.length<8 || password!==confirm){state.cloud.error='Use at least 8 characters and make sure both passwords match.';render();return;}
+  const button=document.getElementById('authUpdatePassword'); if(button) button.disabled=true;
+  try{const result=await window.FuelrCloud.updatePassword(password);if(result?.error)throw result.error;window.FuelrCloud.recovery=false;state.cloud.recovery=false;state.cloud.error='';await loadCloudUserData();render();showToast('Password updated');}
+  catch(err){state.cloud.error=err?.message||'Could not update password.';render();}
 }
 
 async function signOutCloud(){
@@ -1979,7 +2004,7 @@ function render(){
     app.innerHTML='<div class="cloud-loading"><div class="auth-mark">FR</div><strong>Connecting Fuelr…</strong></div>';
     return;
   }
-  if(cloudEnabled() && !cloudSignedIn()){
+  if(cloudEnabled() && (!cloudSignedIn() || state.cloud.recovery)){
     nav.classList.add('hidden');
     topbar?.classList.add('onboarding-mode');
     app.innerHTML=renderAuthGate();
@@ -2007,8 +2032,9 @@ function render(){
 }
 
 function bindDynamic(){
-  app.querySelectorAll('[data-auth-mode]').forEach(el=>el.addEventListener('click',()=>{state.cloud.mode=el.dataset.authMode;state.cloud.error='';state.cloud.message='';render();}));
+  app.querySelectorAll('[data-auth-mode]').forEach(el=>el.addEventListener('click',()=>{state.cloud.email=document.getElementById('authEmail')?.value.trim()||state.cloud.email;state.cloud.mode=el.dataset.authMode;state.cloud.error='';state.cloud.message='';render();}));
   document.getElementById('authSubmit')?.addEventListener('click',submitAuth);
+  document.getElementById('authUpdatePassword')?.addEventListener('click',submitNewPassword);
   app.querySelectorAll('[data-sign-out]').forEach(el=>el.addEventListener('click',signOutCloud));
   app.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>setTab(el.dataset.go)));
   app.querySelectorAll('[data-recipe]').forEach(el=>el.addEventListener('click',e=>{ if(e.target.closest('[data-plan-id],[data-clear-plan],[data-favorite-id]')) return; state.detailId=el.dataset.recipe;render();window.scrollTo({top:0,behavior:'smooth'});}));
