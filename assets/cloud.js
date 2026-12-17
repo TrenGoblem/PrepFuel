@@ -26,6 +26,7 @@
     client,
     session: null,
     user: null,
+    recovery: /(?:^|[&#])type=recovery(?:&|$)/.test(window.location.hash),
 
     async init() {
       if (!client) return { configured: false, session: null, user: null };
@@ -35,11 +36,12 @@
       this.user = this.session?.user || null;
 
       client.auth.onAuthStateChange((_event, session) => {
+        if (_event === 'PASSWORD_RECOVERY') this.recovery = true;
         this.session = session || null;
         this.user = session?.user || null;
         window.dispatchEvent(
           new CustomEvent("fuelr-auth-change", {
-            detail: { session: this.session, user: this.user }
+            detail: { session: this.session, user: this.user, event: _event, recovery: this.recovery }
           })
         );
       });
@@ -59,6 +61,16 @@
     async signIn(email, password) {
       if (!client) throw new Error("Fuelr cloud is not configured.");
       return client.auth.signInWithPassword({ email, password });
+    },
+
+    async resetPassword(email) {
+      if (!client) throw new Error('Fuelr cloud is not configured.');
+      return client.auth.resetPasswordForEmail(email, {redirectTo:'https://trengoblem.github.io/PrepFuel/'});
+    },
+
+    async updatePassword(password) {
+      if (!client || !this.session) throw new Error('Open a valid password reset link first.');
+      return client.auth.updateUser({password});
     },
 
     async signOut() {
